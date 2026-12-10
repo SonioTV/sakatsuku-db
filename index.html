@@ -10,13 +10,15 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 
 <title>サカつく2026攻略DB｜選手・フォメコン検索＆攻略情報</title>
-  <meta name="description" content="サカつく2026の攻略・データベースサイト。実際のプレイと検証データをもとに、フォーメーションコンボ検索、選手図鑑、SP選手評価、総合力ランキング、育成・期限付き移籍・ガチャ攻略などを掲載しています。">
+  <meta name="description" content="サカつく2026の攻略データベース。実際のプレイと検証データをもとに、選手図鑑、SP選手評価、総合力ランキング、フォーメーションコンボ検索、スキル・特徴・アクセサリー一覧、育成・期限付き移籍・ガチャ攻略を掲載しています。">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <link rel="canonical" href="https://sakatsuku2026-db.com/">
   <meta property="og:title" content="サカつく2026攻略DB｜選手・フォメコン検索＆攻略情報">
-  <meta property="og:description" content="サカつく2026の攻略・データベースサイト。実際のプレイと検証データをもとに、フォーメーションコンボ検索、選手図鑑、SP選手評価、総合力ランキング、育成・期限付き移籍・ガチャ攻略などを掲載しています。">
+  <meta property="og:description" content="サカつく2026の攻略データベース。実際のプレイと検証データをもとに、選手図鑑、SP選手評価、総合力ランキング、フォーメーションコンボ検索、スキル・特徴・アクセサリー一覧、育成・期限付き移籍・ガチャ攻略を掲載しています。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sakatsuku2026-db.com/">
+  <meta property="og:site_name" content="サカつく2026攻略DB">
+  <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary">
 
 <meta name="keywords" content="サカつく2026,コンボ,攻略,選手,フォーメーション,データベース,最強,ポリシー,ランキング,ガチャ,リセマラ">
@@ -1235,12 +1237,18 @@
 
 .quick-links{
     display:grid;
-    grid-template-columns:repeat(12,1fr);
+    grid-template-columns:repeat(5,minmax(0,1fr));
     gap:0;
-    margin:10px 0 20px;
+    max-width:892px; /* .wrap の920pxから左右padding各14pxを除いた幅 */
+    margin:10px auto 20px;
+    width:calc(100% - 28px);
 }
 
-.quick-links a{
+.quick-links a,
+.quick-links .quick-link-pending{
+    min-width:0;
+    text-align:center;
+    overflow-wrap:anywhere;
     display:flex;
     align-items:center;
     justify-content:center;
@@ -1254,24 +1262,25 @@
     transition:0.2s;
 }
 
+.quick-links .quick-link-pending{background:#f0f1f4;color:#777;cursor:default;}
+
 .quick-links a:hover{
     background:#f5f5f5;
 }
 
 /* タブレット・小型PCではボタンの幅を確保する */
-@media (min-width:769px) and (max-width:1599px){
-    .quick-links{grid-template-columns:repeat(6,minmax(0,1fr))}
-    .quick-links a{min-width:0;text-align:center}
+@media (min-width:769px){
+    .quick-links a, .quick-links .quick-link-pending{min-width:0;text-align:center}
 }
 
 /* スマホ */
 @media (max-width:768px){
 
     .quick-links{
-        grid-template-columns:repeat(4,1fr);
+        grid-template-columns:repeat(4,minmax(0,1fr));
     }
 
-    .quick-links a{
+    .quick-links a, .quick-links .quick-link-pending{
         min-height:25px;
         font-size:12px;
     }
@@ -1688,8 +1697,8 @@
   .wrap{padding:8px 10px 64px}
   h1{margin:8px 0 6px;font-size:25px}
   .site-banner{padding:4px 8px 0}
-  .quick-links{margin:4px 8px 6px}
-  .quick-links a{min-height:38px;padding:7px 3px;font-size:11px;line-height:1.15}
+  .quick-links{width:auto;max-width:none;margin:4px 8px 6px}
+  .quick-links a, .quick-links .quick-link-pending{min-height:38px;padding:7px 3px;font-size:11px;line-height:1.15}
   .topUtilityLinks{
     display:grid;
     grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);
@@ -1783,7 +1792,6 @@
   }
 }
 @media (max-width:370px){
-  .quick-links{grid-template-columns:repeat(3,1fr)}
   #policyGrid.imgGrid,#playerPolicyGrid.imgGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .compactGuideGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -1822,7 +1830,8 @@
 .managerNoteToolCard,
 .certificationExamToolCard,
 .diceSugorokuToolCard,
-.specialTrainingToolCard{
+.specialTrainingToolCard,
+.accessoryToolCard{
   min-height:82px;
   display:flex;
   flex-direction:column;
@@ -1856,7 +1865,8 @@
 .managerNoteToolCard .managerNoteToolTitle,
 .diceSugorokuToolCard .diceSugorokuToolTitle,
 .certificationExamToolCard .certificationExamToolTitle,
-.specialTrainingToolCard .specialTrainingToolTitle{
+.specialTrainingToolCard .specialTrainingToolTitle,
+.accessoryToolCard .accessoryToolTitle{
   font-size:18px;
   font-weight:900;
   line-height:1.25;
@@ -1864,7 +1874,8 @@
 .managerNoteToolCard .managerNoteToolSub,
 .diceSugorokuToolCard .diceSugorokuToolSub,
 .certificationExamToolCard .certificationExamToolSub,
-.specialTrainingToolCard .specialTrainingToolSub{
+.specialTrainingToolCard .specialTrainingToolSub,
+.accessoryToolCard .accessoryToolSub{
   font-size:12px;
   font-weight:800;
   line-height:1.35;
@@ -1873,6 +1884,12 @@
 .diceSugorokuToolCard .diceSugorokuToolSub{color:#557382}
 .certificationExamToolCard .certificationExamToolSub{color:#557382}
 .specialTrainingToolCard .specialTrainingToolSub{color:#7a6740}
+.accessoryToolCard{
+  border-color:rgba(109,60,160,.28);
+  background:linear-gradient(135deg,#fbf7ff,#f1e8fb);
+  color:#653b91;
+}
+.accessoryToolCard .accessoryToolSub{color:#705a83}
 @media (max-width:480px){
   .toolBannerGrid{gap:7px}
   .toolBannerCard{padding:3px;border-radius:11px}
@@ -1880,15 +1897,18 @@
   .managerNoteToolCard,
   .diceSugorokuToolCard,
   .certificationExamToolCard,
-  .specialTrainingToolCard{min-height:68px;padding:9px 7px}
+  .specialTrainingToolCard,
+  .accessoryToolCard{min-height:68px;padding:9px 7px}
   .managerNoteToolCard .managerNoteToolTitle,
   .diceSugorokuToolCard .diceSugorokuToolTitle,
   .certificationExamToolCard .certificationExamToolTitle,
-  .specialTrainingToolCard .specialTrainingToolTitle{font-size:15px}
+  .specialTrainingToolCard .specialTrainingToolTitle,
+  .accessoryToolCard .accessoryToolTitle{font-size:15px}
   .managerNoteToolCard .managerNoteToolSub,
   .diceSugorokuToolCard .diceSugorokuToolSub,
   .certificationExamToolCard .certificationExamToolSub,
-  .specialTrainingToolCard .specialTrainingToolSub{font-size:10.5px}
+  .specialTrainingToolCard .specialTrainingToolSub,
+  .accessoryToolCard .accessoryToolSub{font-size:10.5px}
 }
 
 
@@ -1901,7 +1921,7 @@
     margin:14px 0 14px;
   }
 
-  .quick-links a{
+  .quick-links a, .quick-links .quick-link-pending{
     font-size:16px;
     padding:14px 6px;
   }
@@ -2002,7 +2022,7 @@
 @media (max-width:768px){
   .wrap{padding:9px 10px 64px}
   h1{margin:10px 0 8px;font-size:28px}
-  .quick-links a{min-height:40px;padding:8px 3px;font-size:12px;line-height:1.2}
+  .quick-links a, .quick-links .quick-link-pending{min-height:40px;padding:8px 3px;font-size:12px;line-height:1.2}
   .homeLead{margin:6px 0 11px;padding:10px 11px;font-size:13px;line-height:1.6}
   .homeLatest .sectionTitle{font-size:20px}
   .homeLatestTitle{font-size:12.5px;line-height:1.45}
@@ -2197,7 +2217,7 @@
     display:block;
     position:fixed;
     left:max(18px, calc(50vw - 670px));
-    top:400px; /* JSで「主要コンテンツ12項目」の直下から追尾する */
+    top:400px; /* JSで「主要コンテンツ15項目」の直下から追尾する */
     visibility:hidden; /* タイトル画像の読み込みが完了するまで誤った位置で表示しない */
     z-index:18;
     width:190px;
@@ -2292,7 +2312,7 @@
 @media (min-width:769px){
   body{font-size:18px}
   h1{font-size:40px}
-  .quick-links a{font-size:17px}
+  .quick-links a, .quick-links .quick-link-pending{font-size:17px}
   .topUtilityLinks a{min-height:48px;font-size:18px}
   .homeLead{font-size:17px}
   .homeLatest .sectionTitle{font-size:28px}
@@ -2398,7 +2418,7 @@
   "@type": "WebSite",
   "name": "サカつく2026攻略DB",
   "url": "https://sakatsuku2026-db.com/",
-  "description": "サカつく2026の攻略情報、選手データベース、フォーメーションコンボ検索、選手評価、ランキング、各種シミュレーターを提供する攻略サイト。"
+  "description": "サカつく2026の攻略データベース。実際のプレイと検証データをもとに、選手図鑑、SP選手評価、総合力ランキング、フォーメーションコンボ検索、スキル・特徴・アクセサリー一覧、育成・期限付き移籍・ガチャ攻略を掲載しています。"
 }
 </script>
 
@@ -2407,7 +2427,11 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "サカつく2026攻略DB",
-  "url": "https://sakatsuku2026-db.com/"
+  "url": "https://sakatsuku2026-db.com/",
+  "sameAs": [
+    "https://www.youtube.com/channel/UCROtbE7z4zRAdzBy-xdEiNw",
+    "https://x.com/Dice_Ke_sun"
+  ]
 }
 </script>
 
@@ -2428,6 +2452,9 @@
     <a href="strongest_team_simulation.html">最強チームSim</a>
     <a href="reroll_method_timing.html">リセマラ</a>
     <a href="special_training_tool_guide.html" aria-label="特練カードツールの使い方">特練カード</a>
+    <a href="accessory_list.html">アクセサリー一覧</a>
+    <a href="skill_list.html">スキル一覧</a>
+    <a href="trait_list.html">特徴一覧</a>
   </nav>
 
   <aside class="databaseNav pcDatabaseNav" aria-label="データベースから探す">
@@ -2477,31 +2504,31 @@
     <div class="homeManualAdSlot" data-home-ad-pos="after-featured"></div>
 
     <h1>サカつく2026攻略DB</h1>
-    <div class="homeLead">実際のゲームプレイと検証データをもとに、選手評価・育成・フォーメーションコンボなどを攻略。記事で確認し、データベースや検索ツールですぐ比較できます。</div>
+    <div class="homeLead">実際のゲームプレイと検証データをもとに、選手評価・育成・フォーメーションコンボなどを攻略。スキル・特徴・アクセサリー一覧も活用し、データベースや検索ツールで比較できます。</div>
 
 
 <div class="card homeLatest">
   <h2 class="sectionTitle">最新の攻略記事</h2>
   <div class="homeLatestList" id="homeLatestList" aria-live="polite">
-    <a class="homeLatestItem" href="20261014_pickup_sp_scout_review.html">
-      <img class="homeLatestThumb" src="img/articles/20261014_pickup_sp_scout_review/top.png" alt="【サカつく2026】ムービング強化が止まらない!?新SP「イブラヒマ・コナテ」のピックアップSP選手スカウトは引くべき？新SP選手4名を徹底評価" decoding="async" loading="lazy" data-fallback-src="img/articles/top.png">
-      <div class="homeLatestDate">2026/10/14</div>
-      <div class="homeLatestTitle">【サカつく2026】ムービング強化が止まらない!?新SP「イブラヒマ・コナテ」のピックアップSP選手スカウトは引くべき？新SP選手4名を徹底評価</div>
+    <a class="homeLatestItem" href="20261111_pickup_sp_scout_review.html">
+      <img class="homeLatestThumb" src="img/articles/20261111_pickup_sp_scout_review/top.png" alt="ラファエル・レオン、ブルーノ・フェルナンデス、ベルナルド・シウバ、ヌーノ・メンデスのスカウト評価" decoding="async" loading="lazy" data-fallback-src="img/articles/top.png">
+      <div class="homeLatestDate">2026/11/11</div>
+      <div class="homeLatestTitle">【サカつく2026】カウンター強化が止まらない!?新SP「ラファエル・レオン」のピックアップSP選手スカウトは引くべき？新SP選手4名を徹底評価</div>
     </a>
-    <a class="homeLatestItem" href="20261007_certification_exam_2_answers.html">
-      <img class="homeLatestThumb" src="img/articles/20261007_certification_exam_2_answers/day1_questions.png" alt="【サカつく2026】第2回サカつく検定の答え・正解まとめ｜1日目～7日目" decoding="async" loading="lazy" data-fallback-src="img/articles/category_event.png">
-      <div class="homeLatestDate">2026/10/07</div>
-      <div class="homeLatestTitle">【サカつく2026】第2回サカつく検定の答え・正解まとめ｜1日目～7日目</div>
+    <a class="homeLatestItem" href="20261104_certification_exam_3_answers.html">
+      <img class="homeLatestThumb" src="img/articles/20261014_certification_exam_3_answers/day1_questions.png" alt="【サカつく2026】第3回サカつく検定の答え・正解まとめ｜1日目～7日目" decoding="async" loading="lazy" data-fallback-src="img/articles/category_event.png">
+      <div class="homeLatestDate">2026/11/04</div>
+      <div class="homeLatestTitle">【サカつく2026】第3回サカつく検定の答え・正解まとめ｜1日目～7日目</div>
     </a>
-    <a class="homeLatestItem" href="20260930_premium_sp_scout_review.html">
-      <img class="homeLatestThumb" src="img/articles/20260930_premium_sp_scout_review/top.png" alt="【サカつく2026】約4ヶ月ぶりのムービング超強化!!新SP「キリアン・エンバペ」は引くべき？プレミアムSP選手スカウト評価" decoding="async" loading="lazy" data-fallback-src="img/articles/top.png">
-      <div class="homeLatestDate">2026/09/30</div>
-      <div class="homeLatestTitle">【サカつく2026】約4ヶ月ぶりのムービング超強化!!新SP「キリアン・エンバペ」は引くべき？プレミアムSP選手スカウト評価</div>
+    <a class="homeLatestItem" href="20261028_premium_sp_scout_review.html">
+      <img class="homeLatestThumb" src="img/articles/20261028_premium_sp_scout_review/top.png" alt="クリスティアーノ・ロナウドらポルトガル代表SP選手4名のプレミアムSP選手スカウト評価" decoding="async" loading="lazy" data-fallback-src="img/articles/top.png">
+      <div class="homeLatestDate">2026/10/28</div>
+      <div class="homeLatestTitle">【サカつく2026】今度はポルトガルでカウンター強化!?新SP「クリスティアーノ・ロナウド」のプレミアムSP選手スカウトは引くべき？新SP選手4名を徹底評価</div>
     </a>
-    <a class="homeLatestItem" href="sakatsuku_tv11_ver2.3_update_summary.html">
-      <img class="homeLatestThumb" src="img/articles/sakatsuku_tv11_renamed_images/top.png" alt="【サカつくTV #11】Ver2.3アップデート情報まとめ｜ロードマップ・WPS・BOXガチャ・新ガチャ" decoding="async" loading="lazy" data-fallback-src="img/articles/category_info.png">
-      <div class="homeLatestDate">2026/09/29</div>
-      <div class="homeLatestTitle">【サカつくTV #11】Ver2.3アップデート情報まとめ｜ロードマップ・WPS・BOXガチャ・新ガチャ</div>
+    <a class="homeLatestItem" href="sakatsuku_tv12_ver2_4_update_summary.html">
+      <img class="homeLatestThumb" src="img/articles/sakatsuku_tv12_renamed_images/top.png" alt="【サカつくTV #12】Ver2.4アップデートまとめ｜選抜登録・アクセサリー改善・WPS・新サカつくモード" decoding="async" loading="lazy" data-fallback-src="img/articles/category_info.png">
+      <div class="homeLatestDate">2026/10/27</div>
+      <div class="homeLatestTitle">【サカつくTV #12】Ver2.4アップデートまとめ｜選抜登録・アクセサリー改善・WPS・新サカつくモード</div>
     </a>
   </div>
   <a href="articles.html" class="homeLatestMore">攻略記事をもっと見る →</a>
@@ -2666,24 +2693,24 @@
   <!-- ===== タブ1：コンボ検索 ===== -->
   <section id="panelCombo" class="panel">
     <div class="card">
-      <div class="sectionTitle">フォーメーションコンボ検索</div>
+      <div class="sectionTitle" role="heading" aria-level="2">フォーメーションコンボ検索</div>
       <div class="note">
         検索したい選手の情報を入力してください<br/>
         ※ポジションは赤適正の場所を全て選択してください。
       </div>
 
-      <div class="sectionTitle" style="font-size:22px;margin-top:2px;">【ポリシー】</div>
+      <div class="sectionTitle" style="font-size:22px;margin-top:2px;" role="heading" aria-level="3">【ポリシー】</div>
       <div id="policyGrid" class="imgGrid" aria-label="policy grid"></div>
 
-      <div class="sectionTitle" style="font-size:22px;margin-top:10px;">【ポジション（複数可）】</div>
+      <div class="sectionTitle" style="font-size:22px;margin-top:10px;" role="heading" aria-level="3">【ポジション（複数可）】</div>
       <div class="posWrap">
         <div id="posBoard" class="posBoard" aria-label="position board"></div>
       </div>
 
-      <div class="sectionTitle" style="font-size:22px;margin-top:14px;">【プレイスタイル】</div>
+      <div class="sectionTitle" style="font-size:22px;margin-top:14px;" role="heading" aria-level="3">【プレイスタイル】</div>
       <div id="playStyleGrid" class="imgGrid" aria-label="playstyle grid"></div>
 
-      <div class="sectionTitle" style="font-size:22px;margin-top:10px;">【プレイスタイルのLv選択】</div>
+      <div class="sectionTitle" style="font-size:22px;margin-top:10px;" role="heading" aria-level="3">【プレイスタイルのLv選択】</div>
       <div id="lvBoard" class="lvBoard" aria-label="lv board"></div>
 
 <div class="comboBtnRow">
@@ -2707,9 +2734,9 @@
   <!-- ===== タブ2：選手検索（コンボから） ===== -->
   <section id="panelPlayer" class="panel active">
     <div class="card">
-      <div class="sectionTitle">コンボから選手を探す</div>
+      <div class="sectionTitle" role="heading" aria-level="2">コンボから選手を探す</div>
 
-      <div class="sectionTitle" style="font-size:24px;margin-bottom:6px;">ランクを選択（複数可）</div>
+      <div class="sectionTitle" style="font-size:24px;margin-bottom:6px;" role="heading" aria-level="3">ランクを選択（複数可）</div>
       <div class="centerBlock">
         <div id="rankBoard" class="rankBoard" aria-label="rank board">
           <div class="rankTile gold" data-rank="金">金</div>
@@ -2720,13 +2747,13 @@
       </div>
 
       
-      <div class="sectionTitle" style="font-size:24px;margin-top:10px;margin-bottom:6px;">ポリシーを選択</div>
+      <div class="sectionTitle" style="font-size:24px;margin-top:10px;margin-bottom:6px;" role="heading" aria-level="3">ポリシーを選択</div>
       <div class="centerBlock">
         <div id="playerPolicyGrid" class="imgGrid" aria-label="player policy grid"></div>
         <div class="note" style="margin-top:6px;">※未選択の場合は「すべて」を表示します</div>
       </div>
 
-      <div class="sectionTitle" style="font-size:24px;margin-top:10px;margin-bottom:6px;">フォーメーションを選択</div>
+      <div class="sectionTitle" style="font-size:24px;margin-top:10px;margin-bottom:6px;" role="heading" aria-level="3">フォーメーションを選択</div>
       <div class="centerBlock">
         <select id="formationSelect" class="bigSelect" aria-label="フォーメーションで絞り込む">
           <option value="">すべてのフォーメーション</option>
@@ -2734,12 +2761,12 @@
         <div class="playerFacetNote">※ランク・ポリシーと連動して候補を絞り込みます</div>
       </div>
 
-<div class="sectionTitle" style="font-size:24px;margin-top:12px;">フォーメーションコンボを選択</div>
+<div class="sectionTitle" style="font-size:24px;margin-top:12px;" role="heading" aria-level="3">フォーメーションコンボを選択</div>
       <div class="centerBlock">
         <select id="comboSelect" class="bigSelect"></select>
       </div>
 
-      <div class="sectionTitle" style="font-size:24px;margin-top:14px;margin-bottom:6px;">表示選手</div>
+      <div class="sectionTitle" style="font-size:24px;margin-top:14px;margin-bottom:6px;" role="heading" aria-level="3">表示選手</div>
       <div class="playerAvailabilityBoard" role="radiogroup" aria-label="表示選手">
         <label class="playerAvailabilityOption">
           <input type="radio" name="playerAvailability" value="all" checked>
@@ -2751,7 +2778,7 @@
         </label>
       </div>
 
-      <div class="sectionTitle" style="font-size:22px;margin-top:12px;margin-bottom:6px;">国籍で絞り込む</div>
+      <div class="sectionTitle" style="font-size:22px;margin-top:12px;margin-bottom:6px;" role="heading" aria-level="3">国籍で絞り込む</div>
       <div class="centerBlock">
         <select id="playerNationalitySelect" class="bigSelect" aria-label="表示選手を国籍で絞り込む">
           <option value="">すべての国籍</option>
@@ -2831,6 +2858,18 @@
     <a class="toolBannerCard managerNoteToolCard" href="manager_note.html">
       <span class="managerNoteToolTitle">📘 監督ノート</span>
       <span class="managerNoteToolSub">ゲーム内マニュアルを分類・キーワードから検索</span>
+    </a>
+    <a class="toolBannerCard accessoryToolCard" href="accessory_list.html">
+      <span class="accessoryToolTitle">💍 アクセサリー一覧</span>
+      <span class="accessoryToolSub">アクセサリーの情報を確認</span>
+    </a>
+    <a class="toolBannerCard certificationExamToolCard" href="skill_list.html">
+      <span class="certificationExamToolTitle">⚡ スキル一覧</span>
+      <span class="certificationExamToolSub">ランク・カテゴリー・所持選手を検索</span>
+    </a>
+    <a class="toolBannerCard managerNoteToolCard" href="trait_list.html">
+      <span class="managerNoteToolTitle">📋 特徴一覧</span>
+      <span class="managerNoteToolSub">ランク・発動条件・所持選手を検索</span>
     </a>
   </div>
 </div>
@@ -2918,7 +2957,7 @@
 
 <!-- ===== SNSリンク ===== -->
 <div class="card" style="margin-bottom:20px;">
-  <div class="sectionTitle" style="text-align:left;">SNS関連</div>
+  <div class="sectionTitle" style="text-align:left;" role="heading" aria-level="2">SNS関連</div>
 
   <!-- 自分 -->
   <div class="note" style="margin-top:4px;">ソニオTV</div>
@@ -3082,7 +3121,7 @@ document.addEventListener("click", (e)=>{
   openPlayerSearchPanel();
 });
 
-/* PC左サイド「データから探す」：画像の読込後も位置を補正し、12項目の下から追尾 */
+/* PC左サイド「データから探す」：画像の読込後も位置を補正し、15項目の下から追尾 */
 function setupPcDatabaseNavPosition(){
   const nav = document.querySelector(".pcDatabaseNav");
   const quickLinks = document.querySelector(".quick-links");

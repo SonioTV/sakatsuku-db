@@ -1,0 +1,1307 @@
+[
+  {
+    "id": "SK0002",
+    "name": "アンストッパブルショット",
+    "rank": "金",
+    "category": "シュート",
+    "playerIds": [
+      "P0232",
+      "P0396",
+      "P0405",
+      "P0449"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "SK0005",
+    "name": "カッティングエッジ",
+    "rank": "金",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0397",
+      "P0454"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0071",
+    "name": "ギフトタッチ",
+    "rank": "金",
+    "category": "トラップ",
+    "playerIds": [
+      "P0458"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0066",
+    "name": "クリティカルウェッジ",
+    "rank": "金",
+    "category": "パス",
+    "playerIds": [
+      "P0450"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0063",
+    "name": "ショックウェーブ",
+    "rank": "金",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0436",
+      "P0461"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0073",
+    "name": "テレグノシス",
+    "rank": "金",
+    "category": "パス",
+    "playerIds": [
+      "P0462"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0061",
+    "name": "ベルベットパス",
+    "rank": "金",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0420",
+      "P0425"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0043",
+    "name": "上空の覇者",
+    "rank": "金",
+    "category": "シュート",
+    "playerIds": [
+      "P0406",
+      "P0427"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0069",
+    "name": "予測不能",
+    "rank": "金",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0456"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0068",
+    "name": "妙なる調べ",
+    "rank": "金",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0455"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0072",
+    "name": "幻惑の疾走",
+    "rank": "金",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0459"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0059",
+    "name": "流星の弾道",
+    "rank": "金",
+    "category": "シュート",
+    "playerIds": [
+      "P0416",
+      "P0460"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0067",
+    "name": "演出のアーティスト",
+    "rank": "金",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0451"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0029",
+    "name": "逆襲の初動",
+    "rank": "金",
+    "category": "パスカット",
+    "playerIds": [
+      "P0417",
+      "P0466"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0075",
+    "name": "難攻不落",
+    "rank": "金",
+    "category": "セービング",
+    "playerIds": [
+      "P0468"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0064",
+    "name": "驚異の弾道",
+    "rank": "金",
+    "category": "ロングシュート",
+    "playerIds": [
+      "P0437"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0001",
+    "name": "3Dパス",
+    "rank": "銀",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0381",
+      "P0418"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0065",
+    "name": "エリアの格闘家",
+    "rank": "銀",
+    "category": "コンタクト",
+    "playerIds": [
+      "P0441",
+      "P0452",
+      "P0467"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0003",
+    "name": "エレガントセーブ",
+    "rank": "銀",
+    "category": "セービング",
+    "playerIds": [
+      "P0011",
+      "P0201",
+      "P0223",
+      "P0373",
+      "P0386",
+      "P0412",
+      "P0419",
+      "P0439"
+    ],
+    "holderCount": 8
+  },
+  {
+    "id": "SK0004",
+    "name": "オープンスペースの演出家",
+    "rank": "銀",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0392"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0006",
+    "name": "キラーパス",
+    "rank": "銀",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0229"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0008",
+    "name": "コントロールショット",
+    "rank": "銀",
+    "category": "シュート",
+    "playerIds": [
+      "P0006",
+      "P0208",
+      "P0211",
+      "P0224",
+      "P0376",
+      "P0378",
+      "P0410",
+      "P0413",
+      "P0423",
+      "P0431"
+    ],
+    "holderCount": 10
+  },
+  {
+    "id": "SK0007",
+    "name": "ゴールへ導くトラップ",
+    "rank": "銀",
+    "category": "トラップ",
+    "playerIds": [
+      "P0007",
+      "P0218"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0012",
+    "name": "シャペウトラップ",
+    "rank": "銀",
+    "category": "トラップ",
+    "playerIds": [
+      "P0008"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0013",
+    "name": "シルキーパス",
+    "rank": "銀",
+    "category": "パス",
+    "playerIds": [
+      "P0167"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0011",
+    "name": "ジャックナイフ",
+    "rank": "銀",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0161",
+      "P0228",
+      "P0233",
+      "P0379",
+      "P0403",
+      "P0408",
+      "P0421",
+      "P0433",
+      "P0444"
+    ],
+    "holderCount": 9
+  },
+  {
+    "id": "SK0014",
+    "name": "スリップビート",
+    "rank": "銀",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0009",
+      "P0172",
+      "P0206",
+      "P0214",
+      "P0230",
+      "P0380",
+      "P0389",
+      "P0414",
+      "P0432"
+    ],
+    "holderCount": 9
+  },
+  {
+    "id": "SK0015",
+    "name": "ダイナミックタックル",
+    "rank": "銀",
+    "category": "タックル",
+    "playerIds": [
+      "P0180"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0016",
+    "name": "チェーンカッター",
+    "rank": "銀",
+    "category": "タックル",
+    "playerIds": [
+      "P0197",
+      "P0205",
+      "P0212",
+      "P0398",
+      "P0404",
+      "P0434",
+      "P0442"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "SK0017",
+    "name": "テクニカルドリブル",
+    "rank": "銀",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0014",
+      "P0018",
+      "P0024",
+      "P0026",
+      "P0181",
+      "P0199"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0062",
+    "name": "ドリブンパス",
+    "rank": "銀",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0435"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0070",
+    "name": "ビルドアップドライブ",
+    "rank": "銀",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0457"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0018",
+    "name": "ピンポイントクロス",
+    "rank": "銀",
+    "category": "パス",
+    "playerIds": [
+      "P0015"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0019",
+    "name": "ファストフィード",
+    "rank": "銀",
+    "category": "ロングパス",
+    "playerIds": [
+      "P0164",
+      "P0177"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0020",
+    "name": "ルミナストラップ",
+    "rank": "銀",
+    "category": "トラップ",
+    "playerIds": [
+      "P0235",
+      "P0402"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0021",
+    "name": "ロングキャノン",
+    "rank": "銀",
+    "category": "ロングシュート",
+    "playerIds": [
+      "P0010",
+      "P0196",
+      "P0390",
+      "P0409"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "SK0036",
+    "name": "仕上げのスパイス",
+    "rank": "銀",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0234",
+      "P0374"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0037",
+    "name": "仕上げの起点",
+    "rank": "銀",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0166"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0035",
+    "name": "冴え渡るインターセプト",
+    "rank": "銀",
+    "category": "パスカット",
+    "playerIds": [
+      "P0182",
+      "P0194",
+      "P0385"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0044",
+    "name": "切り裂くドリブル",
+    "rank": "銀",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0017",
+      "P0019"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0042",
+    "name": "勝機を生み出すフィード",
+    "rank": "銀",
+    "category": "ロングパス",
+    "playerIds": [
+      "P0165",
+      "P0170",
+      "P0222",
+      "P0225"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "SK0054",
+    "name": "反撃のパスカット",
+    "rank": "銀",
+    "category": "パスカット",
+    "playerIds": [
+      "P0021",
+      "P0027",
+      "P0168",
+      "P0178",
+      "P0203",
+      "P0393"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0057",
+    "name": "変速ギア",
+    "rank": "銀",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0209",
+      "P0216",
+      "P0231",
+      "P0372",
+      "P0377",
+      "P0445"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0050",
+    "name": "奪還",
+    "rank": "銀",
+    "category": "タックル",
+    "playerIds": [
+      "P0236",
+      "P0382",
+      "P0401",
+      "P0422",
+      "P0426",
+      "P0446"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0022",
+    "name": "安定したパスワーク",
+    "rank": "銀",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0022",
+      "P0226"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0030",
+    "name": "強引な中央突破",
+    "rank": "銀",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0179",
+      "P0188"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0023",
+    "name": "意外性のあるミドルパス",
+    "rank": "銀",
+    "category": "パス",
+    "playerIds": [
+      "P0023",
+      "P0191"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0038",
+    "name": "指令のロングフィード",
+    "rank": "銀",
+    "category": "ロングパス",
+    "playerIds": [
+      "P0163"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0051",
+    "name": "敵陣を切り裂くパス",
+    "rank": "銀",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0187",
+      "P0207"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0060",
+    "name": "楔のパス",
+    "rank": "銀",
+    "category": "パス",
+    "playerIds": [
+      "P0193"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0074",
+    "name": "極上のショートパス",
+    "rank": "銀",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0464"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0053",
+    "name": "点で合わせるシュート",
+    "rank": "銀",
+    "category": "シュート",
+    "playerIds": [
+      "P0186",
+      "P0202"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0041",
+    "name": "熟練のインターセプト",
+    "rank": "銀",
+    "category": "パスカット",
+    "playerIds": [
+      "P0025",
+      "P0198",
+      "P0210",
+      "P0221",
+      "P0443",
+      "P0447"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0047",
+    "name": "狙いすましたシュート",
+    "rank": "銀",
+    "category": "シュート",
+    "playerIds": [
+      "P0012",
+      "P0016",
+      "P0175",
+      "P0185",
+      "P0189"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "SK0027",
+    "name": "確信のロングシュート",
+    "rank": "銀",
+    "category": "ロングシュート",
+    "playerIds": [
+      "P0174",
+      "P0190",
+      "P0227"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0045",
+    "name": "絶好の楔",
+    "rank": "銀",
+    "category": "パス",
+    "playerIds": [
+      "P0215",
+      "P0448"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0026",
+    "name": "華麗なる一閃",
+    "rank": "銀",
+    "category": "パス",
+    "playerIds": [
+      "P0171",
+      "P0200",
+      "P0463"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0025",
+    "name": "華麗なトラップ",
+    "rank": "銀",
+    "category": "トラップ",
+    "playerIds": [
+      "P0013",
+      "P0176"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0032",
+    "name": "迎撃のインターセプト",
+    "rank": "銀",
+    "category": "パスカット",
+    "playerIds": [
+      "P0219",
+      "P0220",
+      "P0438"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0028",
+    "name": "逆襲",
+    "rank": "銀",
+    "category": "タックル",
+    "playerIds": [
+      "P0204",
+      "P0213",
+      "P0465"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0040",
+    "name": "遮断のアクション",
+    "rank": "銀",
+    "category": "パスカット",
+    "playerIds": [
+      "P0375",
+      "P0383",
+      "P0391",
+      "P0399"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "SK0024",
+    "name": "鋭角的なタックル",
+    "rank": "銀",
+    "category": "タックル",
+    "playerIds": [
+      "P0028",
+      "P0173",
+      "P0183",
+      "P0192",
+      "P0384"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "SK0031",
+    "name": "驚異的なセービング",
+    "rank": "銀",
+    "category": "セービング",
+    "playerIds": [
+      "P0029",
+      "P0184",
+      "P0195"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0033",
+    "name": "高速クロス",
+    "rank": "銀",
+    "category": "パス",
+    "playerIds": [
+      "P0020"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0034",
+    "name": "魂のワンタッチ",
+    "rank": "銀",
+    "category": "シュート",
+    "playerIds": [
+      "P0162",
+      "P0217",
+      "P0388",
+      "P0407",
+      "P0411",
+      "P0428"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0058",
+    "name": "魔術師の弾道",
+    "rank": "銀",
+    "category": "シュート",
+    "playerIds": [
+      "P0160"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "SK0009",
+    "name": "コントロールトラップ",
+    "rank": "銅",
+    "category": "トラップ",
+    "playerIds": [
+      "P0030",
+      "P0035",
+      "P0037",
+      "P0064",
+      "P0343",
+      "P0360",
+      "P0368"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "SK0010",
+    "name": "コントロールフィード",
+    "rank": "銅",
+    "category": "ロングパス",
+    "playerIds": [
+      "P0053",
+      "P0077",
+      "P0084",
+      "P0090",
+      "P0126",
+      "P0269",
+      "P0294",
+      "P0310"
+    ],
+    "holderCount": 8
+  },
+  {
+    "id": "SK0015",
+    "name": "ダイナミックタックル",
+    "rank": "銅",
+    "category": "タックル",
+    "playerIds": [
+      "P0047",
+      "P0074",
+      "P0139",
+      "P0141",
+      "P0254",
+      "P0329"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0017",
+    "name": "テクニカルドリブル",
+    "rank": "銅",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0001",
+      "P0049",
+      "P0054",
+      "P0055",
+      "P0067",
+      "P0080",
+      "P0109",
+      "P0111",
+      "P0137",
+      "P0151",
+      "P0158",
+      "P0250",
+      "P0275",
+      "P0280",
+      "P0300",
+      "P0301",
+      "P0337",
+      "P0345",
+      "P0350",
+      "P0354",
+      "P0355",
+      "P0369"
+    ],
+    "holderCount": 22
+  },
+  {
+    "id": "SK0019",
+    "name": "ファストフィード",
+    "rank": "銅",
+    "category": "ロングパス",
+    "playerIds": [
+      "P0069",
+      "P0094",
+      "P0105",
+      "P0315",
+      "P0364"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "SK0035",
+    "name": "冴え渡るインターセプト",
+    "rank": "銅",
+    "category": "パスカット",
+    "playerIds": [
+      "P0038",
+      "P0046",
+      "P0051",
+      "P0059",
+      "P0063",
+      "P0068",
+      "P0087",
+      "P0103",
+      "P0116",
+      "P0123",
+      "P0124",
+      "P0138",
+      "P0148",
+      "P0157",
+      "P0241",
+      "P0267",
+      "P0271",
+      "P0288",
+      "P0295",
+      "P0325",
+      "P0353",
+      "P0363"
+    ],
+    "holderCount": 22
+  },
+  {
+    "id": "SK0044",
+    "name": "切り裂くドリブル",
+    "rank": "銅",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0002",
+      "P0048",
+      "P0072",
+      "P0086",
+      "P0099",
+      "P0136",
+      "P0245",
+      "P0248",
+      "P0253",
+      "P0257",
+      "P0258",
+      "P0277",
+      "P0296",
+      "P0306",
+      "P0308",
+      "P0309",
+      "P0340",
+      "P0346",
+      "P0357",
+      "P0358",
+      "P0370"
+    ],
+    "holderCount": 21
+  },
+  {
+    "id": "SK0054",
+    "name": "反撃のパスカット",
+    "rank": "銅",
+    "category": "パスカット",
+    "playerIds": [
+      "P0122",
+      "P0149",
+      "P0263",
+      "P0283",
+      "P0289",
+      "P0453"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0055",
+    "name": "奮戦のタックル",
+    "rank": "銅",
+    "category": "タックル",
+    "playerIds": [
+      "P0305",
+      "P0323",
+      "P0367",
+      "P0440"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "SK0056",
+    "name": "奮戦のパスカット",
+    "rank": "銅",
+    "category": "パスカット",
+    "playerIds": [
+      "P0243",
+      "P0265",
+      "P0327",
+      "P0344",
+      "P0347",
+      "P0394"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0022",
+    "name": "安定したパスワーク",
+    "rank": "銅",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0075",
+      "P0314",
+      "P0366"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0052",
+    "name": "展開のドリブル",
+    "rank": "銅",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0313",
+      "P0336",
+      "P0430"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0030",
+    "name": "強引な中央突破",
+    "rank": "銅",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0039",
+      "P0056",
+      "P0061",
+      "P0065",
+      "P0083",
+      "P0113",
+      "P0117",
+      "P0121",
+      "P0150",
+      "P0152",
+      "P0154",
+      "P0156",
+      "P0255",
+      "P0264",
+      "P0291"
+    ],
+    "holderCount": 15
+  },
+  {
+    "id": "SK0023",
+    "name": "意外性のあるミドルパス",
+    "rank": "銅",
+    "category": "パス",
+    "playerIds": [
+      "P0034",
+      "P0101",
+      "P0155",
+      "P0262",
+      "P0302",
+      "P0328"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0049",
+    "name": "打開のドリブル",
+    "rank": "銅",
+    "category": "ドリブル",
+    "playerIds": [
+      "P0274",
+      "P0365"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0048",
+    "name": "操舵のパス",
+    "rank": "銅",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0251",
+      "P0322",
+      "P0341"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0051",
+    "name": "敵陣を切り裂くパス",
+    "rank": "銅",
+    "category": "ショートパス",
+    "playerIds": [
+      "P0005",
+      "P0066",
+      "P0131",
+      "P0284",
+      "P0387"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "SK0060",
+    "name": "楔のパス",
+    "rank": "銅",
+    "category": "パス",
+    "playerIds": [
+      "P0239",
+      "P0268",
+      "P0290"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0053",
+    "name": "点で合わせるシュート",
+    "rank": "銅",
+    "category": "シュート",
+    "playerIds": [
+      "P0003",
+      "P0041",
+      "P0073",
+      "P0076",
+      "P0085",
+      "P0092",
+      "P0106",
+      "P0125",
+      "P0127",
+      "P0144",
+      "P0169",
+      "P0244",
+      "P0266",
+      "P0278",
+      "P0286",
+      "P0311",
+      "P0316",
+      "P0318",
+      "P0320",
+      "P0321",
+      "P0324",
+      "P0326",
+      "P0332",
+      "P0339",
+      "P0352",
+      "P0356",
+      "P0371",
+      "P0395"
+    ],
+    "holderCount": 28
+  },
+  {
+    "id": "SK0047",
+    "name": "狙いすましたシュート",
+    "rank": "銅",
+    "category": "シュート",
+    "playerIds": [
+      "P0033",
+      "P0042",
+      "P0058",
+      "P0060",
+      "P0071",
+      "P0079",
+      "P0089",
+      "P0098",
+      "P0108",
+      "P0110",
+      "P0119",
+      "P0128",
+      "P0134",
+      "P0142",
+      "P0147",
+      "P0159",
+      "P0237",
+      "P0246",
+      "P0252",
+      "P0297",
+      "P0298",
+      "P0304",
+      "P0307",
+      "P0312",
+      "P0317",
+      "P0342",
+      "P0349",
+      "P0359",
+      "P0429"
+    ],
+    "holderCount": 29
+  },
+  {
+    "id": "SK0039",
+    "name": "疾走のトラップ",
+    "rank": "銅",
+    "category": "トラップ",
+    "playerIds": [
+      "P0333",
+      "P0351"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "SK0027",
+    "name": "確信のロングシュート",
+    "rank": "銅",
+    "category": "ロングシュート",
+    "playerIds": [
+      "P0050",
+      "P0052",
+      "P0070",
+      "P0096",
+      "P0132",
+      "P0247"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "SK0046",
+    "name": "絶妙なトラップ",
+    "rank": "銅",
+    "category": "トラップ",
+    "playerIds": [
+      "P0272",
+      "P0279",
+      "P0330",
+      "P0335"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "SK0025",
+    "name": "華麗なトラップ",
+    "rank": "銅",
+    "category": "トラップ",
+    "playerIds": [
+      "P0036",
+      "P0045",
+      "P0331"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "SK0024",
+    "name": "鋭角的なタックル",
+    "rank": "銅",
+    "category": "タックル",
+    "playerIds": [
+      "P0004",
+      "P0031",
+      "P0043",
+      "P0062",
+      "P0081",
+      "P0082",
+      "P0088",
+      "P0091",
+      "P0093",
+      "P0095",
+      "P0102",
+      "P0114",
+      "P0118",
+      "P0129",
+      "P0133",
+      "P0140",
+      "P0145",
+      "P0153",
+      "P0259",
+      "P0260",
+      "P0261",
+      "P0281",
+      "P0285",
+      "P0292",
+      "P0293",
+      "P0303",
+      "P0319",
+      "P0334",
+      "P0338",
+      "P0362",
+      "P0415",
+      "P0424"
+    ],
+    "holderCount": 32
+  },
+  {
+    "id": "SK0031",
+    "name": "驚異的なセービング",
+    "rank": "銅",
+    "category": "セービング",
+    "playerIds": [
+      "P0040",
+      "P0057",
+      "P0078",
+      "P0100",
+      "P0104",
+      "P0115",
+      "P0130",
+      "P0135",
+      "P0238",
+      "P0240",
+      "P0249",
+      "P0256",
+      "P0270",
+      "P0273",
+      "P0276",
+      "P0282",
+      "P0287",
+      "P0299",
+      "P0361",
+      "P0400"
+    ],
+    "holderCount": 20
+  },
+  {
+    "id": "SK0033",
+    "name": "高速クロス",
+    "rank": "銅",
+    "category": "パス",
+    "playerIds": [
+      "P0032",
+      "P0044",
+      "P0097",
+      "P0107",
+      "P0112",
+      "P0120",
+      "P0143",
+      "P0146",
+      "P0242",
+      "P0348"
+    ],
+    "holderCount": 10
+  }
+]

@@ -1,0 +1,3348 @@
+[
+  {
+    "id": "TR0183",
+    "name": "最優秀選手の証明",
+    "rank": "虹",
+    "condition": "なし",
+    "playerIds": [
+      "P0458"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0006",
+    "name": "アンストッパブルランナー",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0204"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0180",
+    "name": "カピタォン・アルティリェイロ",
+    "rank": "金",
+    "condition": "キャプテン",
+    "playerIds": [
+      "P0449"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0011",
+    "name": "キングの舞",
+    "rank": "金",
+    "condition": "なし",
+    "playerIds": [
+      "P0317"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0012",
+    "name": "クイックスティール",
+    "rank": "金",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0010"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0013",
+    "name": "ゴールに導くターン",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0161",
+      "P0402"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0014",
+    "name": "ゴールハンター",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0006"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0023",
+    "name": "スピード溢れる突破",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0397",
+      "P0464"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0178",
+    "name": "ハイスピードスティール",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0442"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0036",
+    "name": "パワフルマーカー",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0383"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0032",
+    "name": "パワークラッシャー",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0391",
+      "P0441"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0176",
+    "name": "フェノメーヌ・キャピテーヌ",
+    "rank": "金",
+    "condition": "キャプテン",
+    "playerIds": [
+      "P0436"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0186",
+    "name": "ヘクセラー・カピテーン",
+    "rank": "金",
+    "condition": "キャプテン",
+    "playerIds": [
+      "P0468"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0042",
+    "name": "ホットラインを断つ動き",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0165",
+      "P0401",
+      "P0438"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0049",
+    "name": "ランニングスナイパー",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0208"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0173",
+    "name": "不敵のボールタッチ",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0421"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0179",
+    "name": "不死鳥のタックル",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0446"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0115",
+    "name": "創造の天秤",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0200"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0129",
+    "name": "反撃の起点",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0417"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0139",
+    "name": "変幻のパサー",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0381",
+      "P0450"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0140",
+    "name": "変幻自在のドリブラー",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0232",
+      "P0377",
+      "P0416",
+      "P0445",
+      "P0460"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0177",
+    "name": "多彩な足技",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0437",
+      "P0454",
+      "P0459"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0174",
+    "name": "守りの哲学",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0426",
+      "P0466"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0086",
+    "name": "守護神",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0412"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0066",
+    "name": "強靭なゴールマシン",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0211"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0055",
+    "name": "影をも踏ませぬドリブラー",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0196"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0172",
+    "name": "正確無比なキック",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0420"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0148",
+    "name": "流動の一撃",
+    "rank": "金",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0234"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0149",
+    "name": "流氷の一撃",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0228",
+      "P0372",
+      "P0396"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0182",
+    "name": "無尽蔵のパサー",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0455"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0084",
+    "name": "疾走するアタッカー",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0007"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0082",
+    "name": "砕氷船",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0390"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0184",
+    "name": "突破からの打開",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0461"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0104",
+    "name": "精巧なる重撃",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0160"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0185",
+    "name": "精緻な指揮者",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0462"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0127",
+    "name": "肉弾戦術",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0220"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0146",
+    "name": "誘いの遊戯",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0170",
+      "P0229",
+      "P0456"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0102",
+    "name": "譲らない制空権",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0201"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0145",
+    "name": "躍動する拠点",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0008"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0117",
+    "name": "速射砲",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0376",
+      "P0436"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0175",
+    "name": "韋駄天",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0428"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0078",
+    "name": "高速の斬撃",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0233"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0024",
+    "name": "すり抜けるロングパサー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0164",
+      "P0170",
+      "P0222",
+      "P0229",
+      "P0255",
+      "P0301",
+      "P0456"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "TR0001",
+    "name": "アジャイルキッカー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0003",
+      "P0113",
+      "P0152",
+      "P0233",
+      "P0247"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0002",
+    "name": "アジャイルクラッシャー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0313",
+      "P0334"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0003",
+    "name": "アジャイルジャンパー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0038",
+      "P0069",
+      "P0094",
+      "P0120",
+      "P0147"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0004",
+    "name": "アジャイルターゲット",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0013",
+      "P0016",
+      "P0020",
+      "P0036",
+      "P0044",
+      "P0061",
+      "P0064",
+      "P0099",
+      "P0103",
+      "P0117",
+      "P0167",
+      "P0179",
+      "P0214",
+      "P0216",
+      "P0257",
+      "P0264",
+      "P0278",
+      "P0279",
+      "P0318",
+      "P0322",
+      "P0343",
+      "P0358",
+      "P0389",
+      "P0408"
+    ],
+    "holderCount": 24
+  },
+  {
+    "id": "TR0005",
+    "name": "アジャイルマーカー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0027",
+      "P0067",
+      "P0090",
+      "P0138"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0007",
+    "name": "インターセプター",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0024",
+      "P0063",
+      "P0082",
+      "P0088",
+      "P0091",
+      "P0095",
+      "P0143",
+      "P0157",
+      "P0193",
+      "P0194",
+      "P0210",
+      "P0260",
+      "P0261",
+      "P0271",
+      "P0289",
+      "P0393",
+      "P0398",
+      "P0404"
+    ],
+    "holderCount": 18
+  },
+  {
+    "id": "TR0008",
+    "name": "エアバトラー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0043",
+      "P0091",
+      "P0220",
+      "P0292",
+      "P0329",
+      "P0362",
+      "P0398",
+      "P0404",
+      "P0424",
+      "P0441"
+    ],
+    "holderCount": 10
+  },
+  {
+    "id": "TR0009",
+    "name": "エレガントスティール",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0182"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0010",
+    "name": "エンドレスマーカー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0051",
+      "P0087",
+      "P0107",
+      "P0283",
+      "P0295",
+      "P0319",
+      "P0323",
+      "P0329",
+      "P0442"
+    ],
+    "holderCount": 9
+  },
+  {
+    "id": "TR0016",
+    "name": "ゴール前の嗅覚",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0110",
+      "P0125",
+      "P0162",
+      "P0189",
+      "P0218",
+      "P0244",
+      "P0357",
+      "P0409",
+      "P0428"
+    ],
+    "holderCount": 9
+  },
+  {
+    "id": "TR0015",
+    "name": "ゴール前の落ち着き",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0002",
+      "P0033",
+      "P0144",
+      "P0176",
+      "P0237",
+      "P0272",
+      "P0387",
+      "P0397",
+      "P0406",
+      "P0459"
+    ],
+    "holderCount": 10
+  },
+  {
+    "id": "TR0017",
+    "name": "シュートセンス",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0119",
+      "P0278",
+      "P0317",
+      "P0332",
+      "P0352",
+      "P0410",
+      "P0423"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "TR0018",
+    "name": "シルクタッチ",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0022",
+      "P0239",
+      "P0262",
+      "P0290",
+      "P0322",
+      "P0435"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "TR0019",
+    "name": "ストロングマーカー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0081",
+      "P0123",
+      "P0213",
+      "P0221",
+      "P0243",
+      "P0288",
+      "P0327",
+      "P0353",
+      "P0362"
+    ],
+    "holderCount": 9
+  },
+  {
+    "id": "TR0020",
+    "name": "スピードクラッシャー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0026",
+      "P0210",
+      "P0219",
+      "P0261",
+      "P0422",
+      "P0443"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "TR0021",
+    "name": "スピードドリブラー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0117",
+      "P0137",
+      "P0159",
+      "P0174",
+      "P0245",
+      "P0253",
+      "P0324",
+      "P0357",
+      "P0358",
+      "P0408"
+    ],
+    "holderCount": 10
+  },
+  {
+    "id": "TR0022",
+    "name": "スピードランナー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0007",
+      "P0018",
+      "P0054",
+      "P0085",
+      "P0089",
+      "P0141",
+      "P0259",
+      "P0280",
+      "P0296",
+      "P0301",
+      "P0309",
+      "P0360",
+      "P0365",
+      "P0396",
+      "P0403",
+      "P0414",
+      "P0451"
+    ],
+    "holderCount": 17
+  },
+  {
+    "id": "TR0025",
+    "name": "ターゲットマン",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0308",
+      "P0359",
+      "P0403",
+      "P0413"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0026",
+    "name": "ダイナミックカッター",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0190"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0171",
+    "name": "テイクオーバーターゲット",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0055"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0030",
+    "name": "ハイタワーの天敵",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0059",
+      "P0068",
+      "P0118",
+      "P0140",
+      "P0155",
+      "P0178",
+      "P0183",
+      "P0192",
+      "P0203",
+      "P0241",
+      "P0325",
+      "P0363",
+      "P0384",
+      "P0394",
+      "P0467"
+    ],
+    "holderCount": 15
+  },
+  {
+    "id": "TR0028",
+    "name": "ハードスティール",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0204",
+      "P0262",
+      "P0464"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0029",
+    "name": "ハードタックラー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0082",
+      "P0095",
+      "P0114",
+      "P0118",
+      "P0140",
+      "P0155",
+      "P0173",
+      "P0194",
+      "P0260",
+      "P0285",
+      "P0383",
+      "P0384",
+      "P0415"
+    ],
+    "holderCount": 13
+  },
+  {
+    "id": "TR0034",
+    "name": "パワフルキッカー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0012",
+      "P0050",
+      "P0070",
+      "P0297",
+      "P0405"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0035",
+    "name": "パワフルジャンパー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0096",
+      "P0129",
+      "P0145",
+      "P0197",
+      "P0259",
+      "P0385",
+      "P0412",
+      "P0426"
+    ],
+    "holderCount": 8
+  },
+  {
+    "id": "TR0037",
+    "name": "パワフルランナー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0120",
+      "P0132",
+      "P0142",
+      "P0307",
+      "P0311",
+      "P0410",
+      "P0413",
+      "P0427"
+    ],
+    "holderCount": 8
+  },
+  {
+    "id": "TR0031",
+    "name": "パワーアジリティ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0028",
+      "P0077",
+      "P0287",
+      "P0466"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0033",
+    "name": "パワーヘッド",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0070",
+      "P0217",
+      "P0266",
+      "P0297",
+      "P0298",
+      "P0427"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "TR0039",
+    "name": "ピッチの分断者",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0004",
+      "P0068",
+      "P0102",
+      "P0213",
+      "P0313",
+      "P0415",
+      "P0434",
+      "P0446"
+    ],
+    "holderCount": 8
+  },
+  {
+    "id": "TR0038",
+    "name": "ピッチの掃除屋",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0004",
+      "P0088",
+      "P0141",
+      "P0157",
+      "P0205",
+      "P0254",
+      "P0281",
+      "P0288",
+      "P0382",
+      "P0391",
+      "P0465"
+    ],
+    "holderCount": 11
+  },
+  {
+    "id": "TR0040",
+    "name": "ボールスティーラー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0010",
+      "P0025",
+      "P0028",
+      "P0059",
+      "P0081",
+      "P0103",
+      "P0107",
+      "P0122",
+      "P0123",
+      "P0148",
+      "P0198",
+      "P0243",
+      "P0283",
+      "P0327",
+      "P0338",
+      "P0399"
+    ],
+    "holderCount": 16
+  },
+  {
+    "id": "TR0041",
+    "name": "ボールハンター",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0031",
+      "P0102",
+      "P0108",
+      "P0129",
+      "P0133",
+      "P0145",
+      "P0197",
+      "P0225",
+      "P0267",
+      "P0303",
+      "P0344",
+      "P0367",
+      "P0440",
+      "P0451",
+      "P0452",
+      "P0453"
+    ],
+    "holderCount": 16
+  },
+  {
+    "id": "TR0043",
+    "name": "マラソンマン",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0090",
+      "P0122",
+      "P0199",
+      "P0250",
+      "P0265",
+      "P0267",
+      "P0318",
+      "P0430"
+    ],
+    "holderCount": 8
+  },
+  {
+    "id": "TR0044",
+    "name": "ムービングウォール",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0047",
+      "P0063",
+      "P0210",
+      "P0303",
+      "P0334",
+      "P0399",
+      "P0404"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "TR0169",
+    "name": "ムービングキッカー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0073"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0045",
+    "name": "ムービングスナイパー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0106",
+      "P0119",
+      "P0128",
+      "P0154",
+      "P0159",
+      "P0170",
+      "P0186",
+      "P0208",
+      "P0217",
+      "P0237",
+      "P0245",
+      "P0298",
+      "P0317",
+      "P0324",
+      "P0332",
+      "P0379",
+      "P0407",
+      "P0413",
+      "P0423",
+      "P0460"
+    ],
+    "holderCount": 20
+  },
+  {
+    "id": "TR0046",
+    "name": "ムービングターゲット",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0009",
+      "P0048",
+      "P0086",
+      "P0169",
+      "P0217",
+      "P0275",
+      "P0342",
+      "P0354",
+      "P0372",
+      "P0380",
+      "P0402",
+      "P0444"
+    ],
+    "holderCount": 12
+  },
+  {
+    "id": "TR0047",
+    "name": "ランニングキッカー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0246",
+      "P0340",
+      "P0355"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0048",
+    "name": "ランニングジャンパー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0076",
+      "P0077",
+      "P0165",
+      "P0271",
+      "P0319",
+      "P0349",
+      "P0388"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "TR0050",
+    "name": "ランニングマーカー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0148",
+      "P0375",
+      "P0447"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0051",
+    "name": "リスクヘッジパサー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0124"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0052",
+    "name": "リスクヘッジロングパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0292",
+      "P0305"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0165",
+    "name": "ロングキッカー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0052"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0053",
+    "name": "ワイドカッター",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0180",
+      "P0392"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0098",
+    "name": "上空のスナイパー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0092",
+      "P0144",
+      "P0202",
+      "P0316",
+      "P0326",
+      "P0352",
+      "P0359",
+      "P0406"
+    ],
+    "holderCount": 8
+  },
+  {
+    "id": "TR0099",
+    "name": "上空のターゲットマン",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0127",
+      "P0272",
+      "P0348"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0100",
+    "name": "上空の守護神",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0029",
+      "P0078",
+      "P0104",
+      "P0115",
+      "P0184",
+      "P0223",
+      "P0238",
+      "P0256",
+      "P0294",
+      "P0400"
+    ],
+    "holderCount": 10
+  },
+  {
+    "id": "TR0101",
+    "name": "上空の寸断者",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0114",
+      "P0221",
+      "P0344",
+      "P0353",
+      "P0385",
+      "P0447"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "TR0137",
+    "name": "不動の守護神",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0040",
+      "P0057",
+      "P0069",
+      "P0195",
+      "P0276"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0133",
+    "name": "不屈のキッカー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0075",
+      "P0226",
+      "P0236",
+      "P0263",
+      "P0448"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0134",
+    "name": "不屈のドリブル突破",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0030",
+      "P0058",
+      "P0085",
+      "P0113",
+      "P0146",
+      "P0156",
+      "P0320",
+      "P0336",
+      "P0345",
+      "P0365"
+    ],
+    "holderCount": 10
+  },
+  {
+    "id": "TR0135",
+    "name": "不屈のパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0005",
+      "P0074",
+      "P0187",
+      "P0251",
+      "P0268",
+      "P0285",
+      "P0302",
+      "P0315",
+      "P0394"
+    ],
+    "holderCount": 9
+  },
+  {
+    "id": "TR0136",
+    "name": "不屈の魂",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0083",
+      "P0137",
+      "P0139",
+      "P0338",
+      "P0462"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0092",
+    "name": "俊敏なキッカー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0174",
+      "P0258",
+      "P0425"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0093",
+    "name": "俊敏なタッチ",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0014",
+      "P0015",
+      "P0023",
+      "P0065",
+      "P0109",
+      "P0136",
+      "P0151",
+      "P0158",
+      "P0161",
+      "P0172",
+      "P0188",
+      "P0224",
+      "P0228",
+      "P0253",
+      "P0255",
+      "P0277",
+      "P0286",
+      "P0307",
+      "P0311",
+      "P0321",
+      "P0326",
+      "P0339",
+      "P0461"
+    ],
+    "holderCount": 23
+  },
+  {
+    "id": "TR0094",
+    "name": "俊敏なドリブラー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0019",
+      "P0026",
+      "P0045",
+      "P0083",
+      "P0121",
+      "P0150",
+      "P0168",
+      "P0206",
+      "P0230",
+      "P0235",
+      "P0248",
+      "P0252",
+      "P0291",
+      "P0293",
+      "P0300",
+      "P0306",
+      "P0330",
+      "P0331",
+      "P0350",
+      "P0354",
+      "P0355",
+      "P0369",
+      "P0370",
+      "P0378",
+      "P0380",
+      "P0392",
+      "P0432",
+      "P0433",
+      "P0444",
+      "P0457"
+    ],
+    "holderCount": 30
+  },
+  {
+    "id": "TR0095",
+    "name": "俊敏なパサー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0066",
+      "P0139",
+      "P0177",
+      "P0222",
+      "P0345",
+      "P0348",
+      "P0416"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "TR0096",
+    "name": "俊敏なマーカー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0149",
+      "P0205",
+      "P0219",
+      "P0254",
+      "P0314",
+      "P0375",
+      "P0443"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "TR0091",
+    "name": "俊英な砦",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0135",
+      "P0184"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0141",
+    "name": "保持からの一撃",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0075",
+      "P0079",
+      "P0132",
+      "P0185",
+      "P0266",
+      "P0304",
+      "P0406"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "TR0142",
+    "name": "保持するキッカー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0060",
+      "P0346",
+      "P0381"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0112",
+    "name": "全方位への飛び出し",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0011",
+      "P0057",
+      "P0126",
+      "P0130",
+      "P0195",
+      "P0276",
+      "P0299"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "TR0113",
+    "name": "全方向の守護",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0135",
+      "P0270",
+      "P0273",
+      "P0282",
+      "P0287",
+      "P0361",
+      "P0419",
+      "P0439"
+    ],
+    "holderCount": 8
+  },
+  {
+    "id": "TR0168",
+    "name": "冷静なインターセプター",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0360"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0154",
+    "name": "冷静なキッカー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0187"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0155",
+    "name": "冷静なゲームメイク",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0105",
+      "P0166"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0164",
+    "name": "冷静なチャンスメイク",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0042",
+      "P0058",
+      "P0429"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0156",
+    "name": "冷静なファイター",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0162",
+      "P0176",
+      "P0409"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0157",
+    "name": "冷静なフィニッシュ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0012",
+      "P0060",
+      "P0071",
+      "P0076",
+      "P0089",
+      "P0142",
+      "P0185",
+      "P0224",
+      "P0229",
+      "P0232",
+      "P0252",
+      "P0405",
+      "P0416",
+      "P0449"
+    ],
+    "holderCount": 14
+  },
+  {
+    "id": "TR0158",
+    "name": "冷静なボールキープ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0017",
+      "P0112",
+      "P0156",
+      "P0160",
+      "P0340"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0159",
+    "name": "冷静なボールタッチ",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0098",
+      "P0125",
+      "P0152",
+      "P0200",
+      "P0216",
+      "P0227",
+      "P0231",
+      "P0235",
+      "P0246",
+      "P0248",
+      "P0306",
+      "P0320",
+      "P0351",
+      "P0356",
+      "P0380"
+    ],
+    "holderCount": 15
+  },
+  {
+    "id": "TR0160",
+    "name": "冷静なランナー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0110",
+      "P0244",
+      "P0437"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0162",
+    "name": "冷静な破壊者",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0079",
+      "P0300",
+      "P0339"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0161",
+    "name": "冷静な突破",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0099",
+      "P0134",
+      "P0175",
+      "P0209",
+      "P0277",
+      "P0286",
+      "P0371",
+      "P0395",
+      "P0403",
+      "P0421"
+    ],
+    "holderCount": 10
+  },
+  {
+    "id": "TR0163",
+    "name": "冷静沈着",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0029",
+      "P0084",
+      "P0094",
+      "P0223",
+      "P0294",
+      "P0400"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "TR0138",
+    "name": "分断のパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0138",
+      "P0225",
+      "P0366"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0109",
+    "name": "切り裂くパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0002",
+      "P0020",
+      "P0035",
+      "P0131",
+      "P0158",
+      "P0167",
+      "P0351",
+      "P0364",
+      "P0389"
+    ],
+    "holderCount": 9
+  },
+  {
+    "id": "TR0108",
+    "name": "切り開くキッカー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0065",
+      "P0239",
+      "P0308"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0103",
+    "name": "制空のボールタッチ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0182",
+      "P0218"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0080",
+    "name": "剛柔のタッチ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0024",
+      "P0226",
+      "P0275",
+      "P0279",
+      "P0350",
+      "P0438"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "TR0151",
+    "name": "力強いフィニッシュ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0003",
+      "P0073",
+      "P0092",
+      "P0186",
+      "P0202",
+      "P0211",
+      "P0304",
+      "P0316",
+      "P0388",
+      "P0411",
+      "P0431"
+    ],
+    "holderCount": 11
+  },
+  {
+    "id": "TR0152",
+    "name": "力強いボールキープ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0269",
+      "P0368"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0153",
+    "name": "力強い反応",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0104",
+      "P0115",
+      "P0201",
+      "P0386"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0128",
+    "name": "反撃のパサー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0212",
+      "P0323",
+      "P0328",
+      "P0393"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0167",
+    "name": "反撃のロングキック",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0468"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0130",
+    "name": "反攻のロングパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0268"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0131",
+    "name": "反転攻勢",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0153"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0083",
+    "name": "失わないドリブラー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0015",
+      "P0072",
+      "P0109",
+      "P0136",
+      "P0151",
+      "P0171",
+      "P0172",
+      "P0189",
+      "P0231",
+      "P0280",
+      "P0296",
+      "P0414",
+      "P0425"
+    ],
+    "holderCount": 13
+  },
+  {
+    "id": "TR0118",
+    "name": "奪取のターゲットマン",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0055",
+      "P0178",
+      "P0263"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0073",
+    "name": "孤高(DRB)",
+    "rank": "銀",
+    "condition": "なし",
+    "playerIds": [
+      "P0196"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0074",
+    "name": "孤高(SHO)",
+    "rank": "銀",
+    "condition": "なし",
+    "playerIds": [
+      "P0006",
+      "P0396"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0166",
+    "name": "守勢のキッカー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0053"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0087",
+    "name": "守勢のロングフィード",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0100",
+      "P0163",
+      "P0373"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0085",
+    "name": "守護のロングキック",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0084"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0143",
+    "name": "密着するターゲットマン",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0149",
+      "P0180"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0075",
+    "name": "広域の守護神",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0240",
+      "P0249",
+      "P0273",
+      "P0282",
+      "P0310",
+      "P0373",
+      "P0386",
+      "P0419",
+      "P0439",
+      "P0468"
+    ],
+    "holderCount": 10
+  },
+  {
+    "id": "TR0065",
+    "name": "強引なフィニッシュ",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0013",
+      "P0014",
+      "P0056",
+      "P0064",
+      "P0154",
+      "P0188",
+      "P0227",
+      "P0349"
+    ],
+    "holderCount": 8
+  },
+  {
+    "id": "TR0067",
+    "name": "強靭なパサー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0193"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0069",
+    "name": "強靭な守護神",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0130",
+      "P0270",
+      "P0361"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0068",
+    "name": "強靭な脚力",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0312",
+      "P0342",
+      "P0356",
+      "P0376"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0057",
+    "name": "快速のロングパサー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0066",
+      "P0146",
+      "P0445"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0058",
+    "name": "懐の深いパサー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0032",
+      "P0039",
+      "P0166",
+      "P0191",
+      "P0200",
+      "P0369",
+      "P0433"
+    ],
+    "holderCount": 7
+  },
+  {
+    "id": "TR0059",
+    "name": "懐の深いボールタッチ",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0018",
+      "P0019",
+      "P0074",
+      "P0097",
+      "P0111",
+      "P0134",
+      "P0147",
+      "P0150",
+      "P0197",
+      "P0199",
+      "P0204",
+      "P0209",
+      "P0230",
+      "P0236",
+      "P0247",
+      "P0284",
+      "P0291",
+      "P0312",
+      "P0337",
+      "P0378",
+      "P0379",
+      "P0420",
+      "P0432",
+      "P0458"
+    ],
+    "holderCount": 24
+  },
+  {
+    "id": "TR0060",
+    "name": "懐の深いロングパサー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0022",
+      "P0023",
+      "P0101",
+      "P0131",
+      "P0207",
+      "P0242",
+      "P0374",
+      "P0435",
+      "P0463"
+    ],
+    "holderCount": 9
+  },
+  {
+    "id": "TR0062",
+    "name": "技巧派ドリブラー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0008",
+      "P0009",
+      "P0016",
+      "P0017",
+      "P0061",
+      "P0086",
+      "P0112",
+      "P0179",
+      "P0257",
+      "P0258",
+      "P0264",
+      "P0274",
+      "P0295",
+      "P0309",
+      "P0333",
+      "P0346",
+      "P0430"
+    ],
+    "holderCount": 17
+  },
+  {
+    "id": "TR0081",
+    "name": "最後方のキッカー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0126",
+      "P0240",
+      "P0299"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0088",
+    "name": "柔と剛のタッチ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0096",
+      "P0411"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0089",
+    "name": "柔軟なキッカー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0037",
+      "P0101",
+      "P0105",
+      "P0121",
+      "P0463"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0090",
+    "name": "柔軟なロングパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0215",
+      "P0251"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0061",
+    "name": "機敏なロングパサー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0191",
+      "P0234",
+      "P0302",
+      "P0418"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0072",
+    "name": "決めきる力",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0106",
+      "P0127",
+      "P0169",
+      "P0347",
+      "P0429"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0150",
+    "name": "流麗なマーカー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0025",
+      "P0046",
+      "P0198"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0071",
+    "name": "激情のキック",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0238"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0144",
+    "name": "無限のアジリティ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0021",
+      "P0049",
+      "P0080",
+      "P0093",
+      "P0111",
+      "P0116",
+      "P0143",
+      "P0153",
+      "P0181",
+      "P0241",
+      "P0242",
+      "P0274",
+      "P0377",
+      "P0422",
+      "P0450"
+    ],
+    "holderCount": 15
+  },
+  {
+    "id": "TR0114",
+    "name": "狙いすました強振",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0041",
+      "P0056",
+      "P0431",
+      "P0458"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0170",
+    "name": "疾走するパサー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0072",
+      "P0465"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0097",
+    "name": "瞬間の球際力",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0027",
+      "P0087",
+      "P0183",
+      "P0192",
+      "P0212",
+      "P0305",
+      "P0325",
+      "P0382",
+      "P0452",
+      "P0467"
+    ],
+    "holderCount": 10
+  },
+  {
+    "id": "TR0125",
+    "name": "突き刺すパス",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0005",
+      "P0341",
+      "P0347"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0126",
+    "name": "突破からの強撃",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0390"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0064",
+    "name": "競り合うロングパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0249",
+      "P0289"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0106",
+    "name": "精密なフィニッシュ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0455"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0107",
+    "name": "精緻なパサー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0164",
+      "P0207",
+      "P0215",
+      "P0331",
+      "P0333",
+      "P0337",
+      "P0374",
+      "P0399",
+      "P0401",
+      "P0418"
+    ],
+    "holderCount": 10
+  },
+  {
+    "id": "TR0054",
+    "name": "絢爛なインターセプト",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0062",
+      "P0108",
+      "P0116",
+      "P0173",
+      "P0203",
+      "P0265"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "TR0110",
+    "name": "絶え間ないボールタッチ",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0071",
+      "P0190",
+      "P0293",
+      "P0314",
+      "P0330"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0111",
+    "name": "絶え間ない反応",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0163"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0056",
+    "name": "華麗なボール奪取",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0021",
+      "P0093",
+      "P0434"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0147",
+    "name": "裏への飛び出し",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0128",
+      "P0175",
+      "P0321",
+      "P0371",
+      "P0379",
+      "P0407"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "TR0116",
+    "name": "走り切るロングパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0124",
+      "P0133",
+      "P0177",
+      "P0328",
+      "P0341",
+      "P0364"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "TR0120",
+    "name": "超反応",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0011",
+      "P0078",
+      "P0100",
+      "P0256"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0119",
+    "name": "超回復",
+    "rank": "銀",
+    "condition": "なし",
+    "playerIds": [
+      "P0007"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0122",
+    "name": "跳躍するロングパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0281",
+      "P0310"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0181",
+    "name": "跳躍のステップ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0449"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0123",
+    "name": "跳躍のパサー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0034",
+      "P0284",
+      "P0335"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0124",
+    "name": "長短のキック",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0098",
+      "P0171",
+      "P0250",
+      "P0269",
+      "P0448"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0070",
+    "name": "駆け引きの美学",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0062",
+      "P0417"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0076",
+    "name": "高性能ロングパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0097",
+      "P0290",
+      "P0315",
+      "P0412"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0077",
+    "name": "高速のボールタッチ",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0001",
+      "P0080",
+      "P0161",
+      "P0181",
+      "P0206",
+      "P0213",
+      "P0214",
+      "P0335",
+      "P0343",
+      "P0370",
+      "P0389",
+      "P0425",
+      "P0436",
+      "P0454",
+      "P0457"
+    ],
+    "holderCount": 15
+  },
+  {
+    "id": "TR0079",
+    "name": "高速マーカー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0067",
+      "P0168",
+      "P0336"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0024",
+    "name": "すり抜けるロングパサー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0465"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0001",
+    "name": "アジャイルキッカー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0427"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0002",
+    "name": "アジャイルクラッシャー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0171",
+      "P0363"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0007",
+    "name": "インターセプター",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0034",
+      "P0038",
+      "P0043",
+      "P0220"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0016",
+    "name": "ゴール前の嗅覚",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0208",
+      "P0390",
+      "P0395",
+      "P0421"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0015",
+    "name": "ゴール前の落ち着き",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0041",
+      "P0042",
+      "P0444"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0017",
+    "name": "シュートセンス",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0166"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0018",
+    "name": "シルクタッチ",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0165",
+      "P0367",
+      "P0437"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0020",
+    "name": "スピードクラッシャー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0467"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0021",
+    "name": "スピードドリブラー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0044",
+      "P0049"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0022",
+    "name": "スピードランナー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0030"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0027",
+    "name": "ノンストップジャンパー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0219",
+      "P0405",
+      "P0453"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0029",
+    "name": "ハードタックラー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0447"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0035",
+    "name": "パワフルジャンパー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0006"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0031",
+    "name": "パワーアジリティ",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0439"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0039",
+    "name": "ピッチの分断者",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0031",
+      "P0424",
+      "P0443"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0040",
+    "name": "ボールスティーラー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0046",
+      "P0051"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0043",
+    "name": "マラソンマン",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0378",
+      "P0392",
+      "P0398",
+      "P0402",
+      "P0426",
+      "P0441"
+    ],
+    "holderCount": 6
+  },
+  {
+    "id": "TR0044",
+    "name": "ムービングウォール",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0464"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0047",
+    "name": "ランニングキッカー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0015",
+      "P0202",
+      "P0228",
+      "P0432"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0050",
+    "name": "ランニングマーカー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0382",
+      "P0428"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0051",
+    "name": "リスクヘッジパサー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0212",
+      "P0446",
+      "P0462"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0052",
+    "name": "リスクヘッジロングパサー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0401"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0053",
+    "name": "ワイドカッター",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0422",
+      "P0435"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0099",
+    "name": "上空のターゲットマン",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0206"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0101",
+    "name": "上空の寸断者",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0440"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0133",
+    "name": "不屈のキッカー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0160"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0136",
+    "name": "不屈の魂",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0215",
+      "P0418",
+      "P0457"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0092",
+    "name": "俊敏なキッカー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0386",
+      "P0456"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0093",
+    "name": "俊敏なタッチ",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0372",
+      "P0431"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0094",
+    "name": "俊敏なドリブラー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0048",
+      "P0420"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0095",
+    "name": "俊敏なパサー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0001",
+      "P0445"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0096",
+    "name": "俊敏なマーカー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0381"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0091",
+    "name": "俊英な砦",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0040"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0113",
+    "name": "全方向の守護",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0011"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0155",
+    "name": "冷静なゲームメイク",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0433"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0164",
+    "name": "冷静なチャンスメイク",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0052"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0156",
+    "name": "冷静なファイター",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0196"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0157",
+    "name": "冷静なフィニッシュ",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0461"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0159",
+    "name": "冷静なボールタッチ",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0455"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0160",
+    "name": "冷静なランナー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0033"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0162",
+    "name": "冷静な破壊者",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0198",
+      "P0397",
+      "P0459"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0103",
+    "name": "制空のボールタッチ",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0452"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0080",
+    "name": "剛柔のタッチ",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0211",
+      "P0376"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0151",
+    "name": "力強いフィニッシュ",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0454"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0132",
+    "name": "反復の飛び出し",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0163"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0167",
+    "name": "反撃のロングキック",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0053"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0083",
+    "name": "失わないドリブラー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0050",
+      "P0054",
+      "P0233"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0118",
+    "name": "奪取のターゲットマン",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0205",
+      "P0451"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0085",
+    "name": "守護のロングキック",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0201"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0067",
+    "name": "強靭なパサー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0037"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0057",
+    "name": "快速のロングパサー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0230",
+      "P0377",
+      "P0466"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0059",
+    "name": "懐の深いボールタッチ",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0035"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0060",
+    "name": "懐の深いロングパサー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0450"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0062",
+    "name": "技巧派ドリブラー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0036",
+      "P0039"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0088",
+    "name": "柔と剛のタッチ",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0009",
+      "P0368",
+      "P0374",
+      "P0388"
+    ],
+    "holderCount": 4
+  },
+  {
+    "id": "TR0089",
+    "name": "柔軟なキッカー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0008",
+      "P0387"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0090",
+    "name": "柔軟なロングパサー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0032",
+      "P0167"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0071",
+    "name": "激情のキック",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0419"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0114",
+    "name": "狙いすました強振",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0218"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0097",
+    "name": "瞬間の球際力",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0442"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0105",
+    "name": "精密なパサー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0172",
+      "P0232"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0106",
+    "name": "精密なフィニッシュ",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0162"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0107",
+    "name": "精緻なパサー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0438",
+      "P0460"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0054",
+    "name": "絢爛なインターセプト",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0222"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0110",
+    "name": "絶え間ないボールタッチ",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0010"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0056",
+    "name": "華麗なボール奪取",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0047",
+      "P0221"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0147",
+    "name": "裏への飛び出し",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0209",
+      "P0216",
+      "P0235"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0121",
+    "name": "跳弾",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0373"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0123",
+    "name": "跳躍のパサー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0234"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0063",
+    "name": "逆襲のドリブラー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0366"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0124",
+    "name": "長短のキック",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0236",
+      "P0383",
+      "P0391",
+      "P0417",
+      "P0463"
+    ],
+    "holderCount": 5
+  },
+  {
+    "id": "TR0077",
+    "name": "高速のボールタッチ",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0045",
+      "P0423"
+    ],
+    "holderCount": 2
+  }
+]
