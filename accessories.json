@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "statUnit": "percent",
+  "statUnit": "absolute",
   "accessories": [
     {
       "accessoryId": "AC0001",
