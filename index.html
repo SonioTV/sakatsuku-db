@@ -1237,7 +1237,7 @@
 
 .quick-links{
     display:grid;
-    grid-template-columns:repeat(5,minmax(0,1fr));
+    grid-template-columns:repeat(6,minmax(0,1fr));
     gap:0;
     max-width:892px; /* .wrap の920pxから左右padding各14pxを除いた幅 */
     margin:10px auto 20px;
@@ -2217,7 +2217,7 @@
     display:block;
     position:fixed;
     left:max(18px, calc(50vw - 670px));
-    top:400px; /* JSで「主要コンテンツ15項目」の直下から追尾する */
+    top:400px; /* JSで「主要コンテンツ16項目」の直下から追尾する */
     visibility:hidden; /* タイトル画像の読み込みが完了するまで誤った位置で表示しない */
     z-index:18;
     width:190px;
@@ -2312,7 +2312,7 @@
 @media (min-width:769px){
   body{font-size:18px}
   h1{font-size:40px}
-  .quick-links a, .quick-links .quick-link-pending{font-size:17px}
+  .quick-links a, .quick-links .quick-link-pending{font-size:clamp(15px,1.8vw,17px)}
   .topUtilityLinks a{min-height:48px;font-size:18px}
   .homeLead{font-size:17px}
   .homeLatest .sectionTitle{font-size:28px}
@@ -2442,19 +2442,23 @@
   <nav class="quick-links" aria-label="主要コンテンツ">
     <a href="articles.html">攻略記事</a>
     <a href="player_catalog.html">選手図鑑</a>
+    <a href="sp_player_history.html">選手実装履歴</a>
     <a href="sp_evaluator.html">SP評価ツール</a>
-    <a href="loan_matching_tool.html">期限付き移籍</a>
     <a href="overall_ranking.html" aria-label="最強選手ランキング">最強選手</a>
     <a href="strongest_formation.html" aria-label="最強フォメコンランキング">最強フォメコン</a>
-    <a href="stadium_simulation.html">スタジアム</a>
-    <a href="clubhouse_simulation.html">クラブハウス</a>
+
     <a href="favorite_combos.html">フォメコン診断</a>
     <a href="strongest_team_simulation.html">最強チームSim</a>
-    <a href="reroll_method_timing.html">リセマラ</a>
     <a href="special_training_tool_guide.html" aria-label="特練カードツールの使い方">特練カード</a>
     <a href="accessory_list.html">アクセサリ一覧</a>
     <a href="skill_list.html">スキル一覧</a>
     <a href="trait_list.html">特徴一覧</a>
+
+    <a href="loan_matching_tool.html">期限付き移籍</a>
+    <a href="stadium_simulation.html">スタジアム</a>
+    <a href="clubhouse_simulation.html">クラブハウス</a>
+    <a href="reroll_method_timing.html">リセマラ</a>
+
   </nav>
 
   <aside class="databaseNav pcDatabaseNav" aria-label="データベースから探す">
@@ -2843,17 +2847,17 @@
     <a class="toolBannerCard" href="tier_list.html">
       <img src="img/label/tier_list.png" alt="サカつく2026Tier表メーカー" loading="lazy" decoding="async">
     </a>
-    <a class="toolBannerCard diceSugorokuToolCard" href="dice_sugoroku_simulator.html">
-      <span class="diceSugorokuToolTitle"><span class="diceSugorokuToolName">🎲 ダイスすごろく</span><span class="diceSugorokuToolName">シミュレーター</span></span>
-      <span class="diceSugorokuToolSub">すごろくの進行をシミュレーション</span>
-    </a>
-    <a class="toolBannerCard certificationExamToolCard" href="certification_exam.html">
-      <span class="certificationExamToolTitle">📝 サカつく検定</span>
-      <span class="certificationExamToolSub">サカつくのクイズに挑戦</span>
+    <a class="toolBannerCard certificationExamToolCard" href="sp_player_history.html">
+      <span class="certificationExamToolTitle">📅 SP選手実装履歴</span>
+      <span class="certificationExamToolSub">実装日別にSP選手を確認</span>
     </a>
     <a class="toolBannerCard specialTrainingToolCard" href="special_training_tool_guide.html" aria-label="特練カードツールの使い方">
       <span class="specialTrainingToolTitle">🃏 特練カード</span>
       <span class="specialTrainingToolSub">検索・比較・代用・育成シミュレータの使い方</span>
+    </a>
+    <a class="toolBannerCard certificationExamToolCard" href="certification_exam.html">
+      <span class="certificationExamToolTitle">📝 サカつく検定</span>
+      <span class="certificationExamToolSub">サカつくのクイズに挑戦</span>
     </a>
     <a class="toolBannerCard managerNoteToolCard" href="manager_note.html">
       <span class="managerNoteToolTitle">📘 監督ノート</span>
@@ -2870,6 +2874,10 @@
     <a class="toolBannerCard managerNoteToolCard" href="trait_list.html">
       <span class="managerNoteToolTitle">📋 特徴一覧</span>
       <span class="managerNoteToolSub">ランク・発動条件・所持選手を検索</span>
+    </a>
+    <a class="toolBannerCard diceSugorokuToolCard" href="dice_sugoroku_simulator.html">
+      <span class="diceSugorokuToolTitle"><span class="diceSugorokuToolName">🎲 ダイスすごろく</span><span class="diceSugorokuToolName">シミュレーター</span></span>
+      <span class="diceSugorokuToolSub">すごろくの進行をシミュレーション</span>
     </a>
   </div>
 </div>
@@ -3121,7 +3129,7 @@ document.addEventListener("click", (e)=>{
   openPlayerSearchPanel();
 });
 
-/* PC左サイド「データから探す」：画像の読込後も位置を補正し、15項目の下から追尾 */
+/* PC左サイド「データから探す」：画像の読込後も位置を補正し、16項目の下から追尾 */
 function setupPcDatabaseNavPosition(){
   const nav = document.querySelector(".pcDatabaseNav");
   const quickLinks = document.querySelector(".quick-links");
