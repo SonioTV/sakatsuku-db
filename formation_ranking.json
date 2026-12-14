@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "algorithmVersion": "team-optimizer-v2-20261028",
-  "sourceHash": "c96ccd3f7e4ec63a87477bca76670cdaf64f726badeb1857dc17e142bfd37bbe",
-  "generatedAt": "2026-11-26T06:09:27.753Z",
+  "sourceHash": "bcb4d7952fa9668fe854e69ae8c7dc5f9c199975ea9643de1b86910542197ade",
+  "generatedAt": "2026-12-14T17:01:39.991Z",
   "scoring": "per-stat-floor-policy5-combo-nation-and-favorable-match-count",
   "modes": {
     "all": {
       "eligiblePlayers": 420,
-      "formed": 49,
-      "unformed": 13,
+      "formed": 50,
+      "unformed": 12,
       "results": [
         {
           "comboId": "C060",
@@ -11376,6 +11376,237 @@
           "overallRank": 47
         },
         {
+          "comboId": "C013",
+          "name": "太極戦士'02",
+          "rank": "銀",
+          "policy": "ポゼッション",
+          "formation": "3-4-3A",
+          "effects": [
+            {
+              "status": "キック精度",
+              "value": 60
+            },
+            {
+              "status": "キープ力",
+              "value": 60
+            },
+            {
+              "status": "ジャンプ",
+              "value": 60
+            }
+          ],
+          "requirements": [
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "positionPlace": "Center",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "conditionNo": 1
+            },
+            {
+              "slotNo": 6,
+              "position": "LM",
+              "positionPlace": null,
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "conditionNo": 2
+            }
+          ],
+          "formed": true,
+          "reason": "",
+          "baseReal": 178582,
+          "policyGain": 7236,
+          "buffGain": 19006,
+          "buffedReal": 204824,
+          "advantageGain": 14337,
+          "advantageReal": 219161,
+          "score": 204824,
+          "players": [
+            {
+              "slotNo": 1,
+              "position": "GK",
+              "x": 50,
+              "y": 90,
+              "playerId": "P0373",
+              "playerName": "ヤン・オブラク",
+              "nationality": "スロベニア",
+              "playStyle": "オーソドックスGK",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15708,
+              "policyGain": 777,
+              "buffGain": 1672,
+              "buffedReal": 18157
+            },
+            {
+              "slotNo": 2,
+              "position": "CB",
+              "x": 75,
+              "y": 70,
+              "playerId": "P0417",
+              "playerName": "パウ・クバルシ",
+              "nationality": "スペイン",
+              "playStyle": "組立CB",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16370,
+              "policyGain": 810,
+              "buffGain": 1735,
+              "buffedReal": 18915
+            },
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "x": 50,
+              "y": 70,
+              "playerId": "P0197",
+              "playerName": "ガブリエウ",
+              "nationality": "ブラジル",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": true,
+              "baseReal": 16068,
+              "policyGain": 797,
+              "buffGain": 1723,
+              "buffedReal": 18588
+            },
+            {
+              "slotNo": 4,
+              "position": "CB",
+              "x": 25,
+              "y": 70,
+              "playerId": "P0219",
+              "playerName": "坪井慶介［J12025GOAL!DEN］",
+              "nationality": "日本",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15898,
+              "policyGain": 785,
+              "buffGain": 1645,
+              "buffedReal": 18328
+            },
+            {
+              "slotNo": 5,
+              "position": "DM",
+              "x": 50,
+              "y": 50,
+              "playerId": "P0420",
+              "playerName": "ペドリ",
+              "nationality": "スペイン",
+              "playStyle": "パサー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16710,
+              "policyGain": 830,
+              "buffGain": 1788,
+              "buffedReal": 19328
+            },
+            {
+              "slotNo": 6,
+              "position": "LM",
+              "x": 15,
+              "y": 40,
+              "playerId": "P0137",
+              "playerName": "岩崎悠人",
+              "nationality": "日本",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": true,
+              "baseReal": 15400,
+              "policyGain": 0,
+              "buffGain": 1635,
+              "buffedReal": 17035
+            },
+            {
+              "slotNo": 7,
+              "position": "RM",
+              "x": 85,
+              "y": 40,
+              "playerId": "P0020",
+              "playerName": "フアン・クアドラード",
+              "nationality": "コロンビア",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15726,
+              "policyGain": 780,
+              "buffGain": 1669,
+              "buffedReal": 18175
+            },
+            {
+              "slotNo": 8,
+              "position": "AM",
+              "x": 50,
+              "y": 30,
+              "playerId": "P0234",
+              "playerName": "トーマス・ミュラー〔2026〕",
+              "nationality": "ドイツ",
+              "playStyle": "アタッカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16658,
+              "policyGain": 825,
+              "buffGain": 1765,
+              "buffedReal": 19248
+            },
+            {
+              "slotNo": 9,
+              "position": "LW",
+              "x": 15,
+              "y": 18,
+              "playerId": "P0421",
+              "playerName": "ダニ・オルモ",
+              "nationality": "スペイン",
+              "playStyle": "サイドアタッカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16183,
+              "policyGain": 799,
+              "buffGain": 1688,
+              "buffedReal": 18670
+            },
+            {
+              "slotNo": 10,
+              "position": "RW",
+              "x": 85,
+              "y": 18,
+              "playerId": "P0416",
+              "playerName": "ラミン・ヤマル",
+              "nationality": "スペイン",
+              "playStyle": "ワイドストライカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16828,
+              "policyGain": 833,
+              "buffGain": 1777,
+              "buffedReal": 19438
+            },
+            {
+              "slotNo": 11,
+              "position": "CF",
+              "x": 50,
+              "y": 10,
+              "playerId": "P0458",
+              "playerName": "ハリー・ケイン",
+              "nationality": "イングランド",
+              "playStyle": "ポストプレーヤー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 17033,
+              "policyGain": 0,
+              "buffGain": 1909,
+              "buffedReal": 18942
+            }
+          ],
+          "policyCount": 9,
+          "advantageRate": 7,
+          "nationalityBonus": null,
+          "optimization": "exact",
+          "overallRank": 48
+        },
+        {
           "comboId": "C017",
           "name": "ラ・ブランキロハ'82",
           "rank": "銀",
@@ -11604,7 +11835,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 48
+          "overallRank": 49
         },
         {
           "comboId": "C014",
@@ -11835,7 +12066,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 49
+          "overallRank": 50
         },
         {
           "comboId": "C001",
@@ -12221,7 +12452,7 @@
           "comboId": "C011",
           "name": "ディー・ヴェルフェ'09",
           "rank": "銅",
-          "policy": "",
+          "policy": "リアクション",
           "formation": "4-4-2D",
           "effects": [
             {
@@ -12235,7 +12466,7 @@
           ],
           "requirements": [
             {
-              "slotNo": 7,
+              "slotNo": 9,
               "position": "AM",
               "positionPlace": null,
               "playStyle": "セントラルMF",
@@ -12244,7 +12475,7 @@
             }
           ],
           "formed": false,
-          "reason": "7枠のポジション定義が一致しません",
+          "reason": "AM必須条件（セントラルMF Lv1）の選手不足",
           "baseReal": null,
           "policyGain": null,
           "buffGain": null,
@@ -12292,63 +12523,13 @@
           "score": null,
           "players": [],
           "overallRank": null
-        },
-        {
-          "comboId": "C013",
-          "name": "太極戦士'02",
-          "rank": "銀",
-          "policy": "",
-          "formation": "3-4-3A",
-          "effects": [
-            {
-              "status": "キック精度",
-              "value": 60
-            },
-            {
-              "status": "キープ力",
-              "value": 60
-            },
-            {
-              "status": "ジャンプ",
-              "value": 60
-            }
-          ],
-          "requirements": [
-            {
-              "slotNo": 3,
-              "position": "CB",
-              "positionPlace": "Center",
-              "playStyle": "ストッパー",
-              "playStyleLv": 2,
-              "conditionNo": 1
-            },
-            {
-              "slotNo": 7,
-              "position": "LM",
-              "positionPlace": null,
-              "playStyle": "ドリブラー",
-              "playStyleLv": 2,
-              "conditionNo": 2
-            }
-          ],
-          "formed": false,
-          "reason": "7枠のポジション定義が一致しません",
-          "baseReal": null,
-          "policyGain": null,
-          "buffGain": null,
-          "buffedReal": null,
-          "advantageGain": null,
-          "advantageReal": null,
-          "score": null,
-          "players": [],
-          "overallRank": null
         }
       ]
     },
     "available": {
       "eligiblePlayers": 241,
-      "formed": 47,
-      "unformed": 15,
+      "formed": 48,
+      "unformed": 14,
       "results": [
         {
           "comboId": "C060",
@@ -23223,6 +23404,237 @@
           "overallRank": 45
         },
         {
+          "comboId": "C013",
+          "name": "太極戦士'02",
+          "rank": "銀",
+          "policy": "ポゼッション",
+          "formation": "3-4-3A",
+          "effects": [
+            {
+              "status": "キック精度",
+              "value": 60
+            },
+            {
+              "status": "キープ力",
+              "value": 60
+            },
+            {
+              "status": "ジャンプ",
+              "value": 60
+            }
+          ],
+          "requirements": [
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "positionPlace": "Center",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "conditionNo": 1
+            },
+            {
+              "slotNo": 6,
+              "position": "LM",
+              "positionPlace": null,
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "conditionNo": 2
+            }
+          ],
+          "formed": true,
+          "reason": "",
+          "baseReal": 177811,
+          "policyGain": 6387,
+          "buffGain": 18817,
+          "buffedReal": 203015,
+          "advantageGain": 10150,
+          "advantageReal": 213165,
+          "score": 203015,
+          "players": [
+            {
+              "slotNo": 1,
+              "position": "GK",
+              "x": 50,
+              "y": 90,
+              "playerId": "P0373",
+              "playerName": "ヤン・オブラク",
+              "nationality": "スロベニア",
+              "playStyle": "オーソドックスGK",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15708,
+              "policyGain": 777,
+              "buffGain": 1672,
+              "buffedReal": 18157
+            },
+            {
+              "slotNo": 2,
+              "position": "CB",
+              "x": 75,
+              "y": 70,
+              "playerId": "P0197",
+              "playerName": "ガブリエウ",
+              "nationality": "ブラジル",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16068,
+              "policyGain": 797,
+              "buffGain": 1723,
+              "buffedReal": 18588
+            },
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "x": 50,
+              "y": 70,
+              "playerId": "P0415",
+              "playerName": "マヌエル・アカンジ",
+              "nationality": "スイス",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": true,
+              "baseReal": 15830,
+              "policyGain": 783,
+              "buffGain": 1634,
+              "buffedReal": 18247
+            },
+            {
+              "slotNo": 4,
+              "position": "CB",
+              "x": 25,
+              "y": 70,
+              "playerId": "P0165",
+              "playerName": "フィルジル・ファン・ダイク",
+              "nationality": "オランダ",
+              "playStyle": "組立CB",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16377,
+              "policyGain": 0,
+              "buffGain": 1728,
+              "buffedReal": 18105
+            },
+            {
+              "slotNo": 5,
+              "position": "DM",
+              "x": 50,
+              "y": 50,
+              "playerId": "P0420",
+              "playerName": "ペドリ",
+              "nationality": "スペイン",
+              "playStyle": "パサー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16710,
+              "policyGain": 830,
+              "buffGain": 1788,
+              "buffedReal": 19328
+            },
+            {
+              "slotNo": 6,
+              "position": "LM",
+              "x": 15,
+              "y": 40,
+              "playerId": "P0257",
+              "playerName": "松橋優安(2026)",
+              "nationality": "日本",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": true,
+              "baseReal": 15415,
+              "policyGain": 0,
+              "buffGain": 1604,
+              "buffedReal": 17019
+            },
+            {
+              "slotNo": 7,
+              "position": "RM",
+              "x": 85,
+              "y": 40,
+              "playerId": "P0020",
+              "playerName": "フアン・クアドラード",
+              "nationality": "コロンビア",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15726,
+              "policyGain": 780,
+              "buffGain": 1669,
+              "buffedReal": 18175
+            },
+            {
+              "slotNo": 8,
+              "position": "AM",
+              "x": 50,
+              "y": 30,
+              "playerId": "P0374",
+              "playerName": "ハカン・チャルハノール",
+              "nationality": "トルコ",
+              "playStyle": "セントラルMF",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16424,
+              "policyGain": 812,
+              "buffGain": 1718,
+              "buffedReal": 18954
+            },
+            {
+              "slotNo": 9,
+              "position": "LW",
+              "x": 15,
+              "y": 18,
+              "playerId": "P0421",
+              "playerName": "ダニ・オルモ",
+              "nationality": "スペイン",
+              "playStyle": "サイドアタッカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16183,
+              "policyGain": 799,
+              "buffGain": 1688,
+              "buffedReal": 18670
+            },
+            {
+              "slotNo": 10,
+              "position": "RW",
+              "x": 85,
+              "y": 18,
+              "playerId": "P0161",
+              "playerName": "ブカヨ・サカ",
+              "nationality": "イングランド",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16337,
+              "policyGain": 809,
+              "buffGain": 1684,
+              "buffedReal": 18830
+            },
+            {
+              "slotNo": 11,
+              "position": "CF",
+              "x": 50,
+              "y": 10,
+              "playerId": "P0458",
+              "playerName": "ハリー・ケイン",
+              "nationality": "イングランド",
+              "playStyle": "ポストプレーヤー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 17033,
+              "policyGain": 0,
+              "buffGain": 1909,
+              "buffedReal": 18942
+            }
+          ],
+          "policyCount": 8,
+          "advantageRate": 5,
+          "nationalityBonus": null,
+          "optimization": "exact",
+          "overallRank": 46
+        },
+        {
           "comboId": "C017",
           "name": "ラ・ブランキロハ'82",
           "rank": "銀",
@@ -23451,7 +23863,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 46
+          "overallRank": 47
         },
         {
           "comboId": "C014",
@@ -23682,7 +24094,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 47
+          "overallRank": 48
         },
         {
           "comboId": "C001",
@@ -24068,7 +24480,7 @@
           "comboId": "C011",
           "name": "ディー・ヴェルフェ'09",
           "rank": "銅",
-          "policy": "",
+          "policy": "リアクション",
           "formation": "4-4-2D",
           "effects": [
             {
@@ -24082,7 +24494,7 @@
           ],
           "requirements": [
             {
-              "slotNo": 7,
+              "slotNo": 9,
               "position": "AM",
               "positionPlace": null,
               "playStyle": "セントラルMF",
@@ -24091,7 +24503,7 @@
             }
           ],
           "formed": false,
-          "reason": "7枠のポジション定義が一致しません",
+          "reason": "AM必須条件（セントラルMF Lv1）の選手不足",
           "baseReal": null,
           "policyGain": null,
           "buffGain": null,
@@ -24130,56 +24542,6 @@
           ],
           "formed": false,
           "reason": "CB必須条件（組立CB Lv1）の選手不足",
-          "baseReal": null,
-          "policyGain": null,
-          "buffGain": null,
-          "buffedReal": null,
-          "advantageGain": null,
-          "advantageReal": null,
-          "score": null,
-          "players": [],
-          "overallRank": null
-        },
-        {
-          "comboId": "C013",
-          "name": "太極戦士'02",
-          "rank": "銀",
-          "policy": "",
-          "formation": "3-4-3A",
-          "effects": [
-            {
-              "status": "キック精度",
-              "value": 60
-            },
-            {
-              "status": "キープ力",
-              "value": 60
-            },
-            {
-              "status": "ジャンプ",
-              "value": 60
-            }
-          ],
-          "requirements": [
-            {
-              "slotNo": 3,
-              "position": "CB",
-              "positionPlace": "Center",
-              "playStyle": "ストッパー",
-              "playStyleLv": 2,
-              "conditionNo": 1
-            },
-            {
-              "slotNo": 7,
-              "position": "LM",
-              "positionPlace": null,
-              "playStyle": "ドリブラー",
-              "playStyleLv": 2,
-              "conditionNo": 2
-            }
-          ],
-          "formed": false,
-          "reason": "7枠のポジション定義が一致しません",
           "baseReal": null,
           "policyGain": null,
           "buffGain": null,
@@ -24324,8 +24686,8 @@
   "advantageModes": {
     "all": {
       "eligiblePlayers": 420,
-      "formed": 49,
-      "unformed": 13,
+      "formed": 50,
+      "unformed": 12,
       "results": [
         {
           "comboId": "C060",
@@ -36155,6 +36517,237 @@
           "overallRank": 49
         },
         {
+          "comboId": "C013",
+          "name": "太極戦士'02",
+          "rank": "銀",
+          "policy": "ポゼッション",
+          "formation": "3-4-3A",
+          "effects": [
+            {
+              "status": "キック精度",
+              "value": 60
+            },
+            {
+              "status": "キープ力",
+              "value": 60
+            },
+            {
+              "status": "ジャンプ",
+              "value": 60
+            }
+          ],
+          "requirements": [
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "positionPlace": "Center",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "conditionNo": 1
+            },
+            {
+              "slotNo": 6,
+              "position": "LM",
+              "positionPlace": null,
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "conditionNo": 2
+            }
+          ],
+          "formed": true,
+          "reason": "",
+          "baseReal": 177881,
+          "policyGain": 8046,
+          "buffGain": 18839,
+          "buffedReal": 204766,
+          "advantageGain": 20476,
+          "advantageReal": 225242,
+          "score": 225242,
+          "players": [
+            {
+              "slotNo": 1,
+              "position": "GK",
+              "x": 50,
+              "y": 90,
+              "playerId": "P0373",
+              "playerName": "ヤン・オブラク",
+              "nationality": "スロベニア",
+              "playStyle": "オーソドックスGK",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15708,
+              "policyGain": 777,
+              "buffGain": 1672,
+              "buffedReal": 18157
+            },
+            {
+              "slotNo": 2,
+              "position": "CB",
+              "x": 75,
+              "y": 70,
+              "playerId": "P0417",
+              "playerName": "パウ・クバルシ",
+              "nationality": "スペイン",
+              "playStyle": "組立CB",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16370,
+              "policyGain": 810,
+              "buffGain": 1735,
+              "buffedReal": 18915
+            },
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "x": 50,
+              "y": 70,
+              "playerId": "P0197",
+              "playerName": "ガブリエウ",
+              "nationality": "ブラジル",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": true,
+              "baseReal": 16068,
+              "policyGain": 797,
+              "buffGain": 1723,
+              "buffedReal": 18588
+            },
+            {
+              "slotNo": 4,
+              "position": "CB",
+              "x": 25,
+              "y": 70,
+              "playerId": "P0219",
+              "playerName": "坪井慶介［J12025GOAL!DEN］",
+              "nationality": "日本",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15898,
+              "policyGain": 785,
+              "buffGain": 1645,
+              "buffedReal": 18328
+            },
+            {
+              "slotNo": 5,
+              "position": "DM",
+              "x": 50,
+              "y": 50,
+              "playerId": "P0420",
+              "playerName": "ペドリ",
+              "nationality": "スペイン",
+              "playStyle": "パサー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16710,
+              "policyGain": 830,
+              "buffGain": 1788,
+              "buffedReal": 19328
+            },
+            {
+              "slotNo": 6,
+              "position": "LM",
+              "x": 15,
+              "y": 40,
+              "playerId": "P0137",
+              "playerName": "岩崎悠人",
+              "nationality": "日本",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": true,
+              "baseReal": 15400,
+              "policyGain": 0,
+              "buffGain": 1635,
+              "buffedReal": 17035
+            },
+            {
+              "slotNo": 7,
+              "position": "RM",
+              "x": 85,
+              "y": 40,
+              "playerId": "P0020",
+              "playerName": "フアン・クアドラード",
+              "nationality": "コロンビア",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15726,
+              "policyGain": 780,
+              "buffGain": 1669,
+              "buffedReal": 18175
+            },
+            {
+              "slotNo": 8,
+              "position": "AM",
+              "x": 50,
+              "y": 30,
+              "playerId": "P0234",
+              "playerName": "トーマス・ミュラー〔2026〕",
+              "nationality": "ドイツ",
+              "playStyle": "アタッカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16658,
+              "policyGain": 825,
+              "buffGain": 1765,
+              "buffedReal": 19248
+            },
+            {
+              "slotNo": 9,
+              "position": "LW",
+              "x": 15,
+              "y": 18,
+              "playerId": "P0421",
+              "playerName": "ダニ・オルモ",
+              "nationality": "スペイン",
+              "playStyle": "サイドアタッカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16183,
+              "policyGain": 799,
+              "buffGain": 1688,
+              "buffedReal": 18670
+            },
+            {
+              "slotNo": 10,
+              "position": "RW",
+              "x": 85,
+              "y": 18,
+              "playerId": "P0416",
+              "playerName": "ラミン・ヤマル",
+              "nationality": "スペイン",
+              "playStyle": "ワイドストライカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16828,
+              "policyGain": 833,
+              "buffGain": 1777,
+              "buffedReal": 19438
+            },
+            {
+              "slotNo": 11,
+              "position": "CF",
+              "x": 50,
+              "y": 10,
+              "playerId": "P0372",
+              "playerName": "ウスマン・デンベレ",
+              "nationality": "フランス",
+              "playStyle": "ストライカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16332,
+              "policyGain": 810,
+              "buffGain": 1742,
+              "buffedReal": 18884
+            }
+          ],
+          "policyCount": 10,
+          "advantageRate": 10,
+          "nationalityBonus": null,
+          "optimization": "exact",
+          "overallRank": 50
+        },
+        {
           "comboId": "C001",
           "name": "4-4-2Bポゼッションスタイル",
           "rank": "銅",
@@ -36538,7 +37131,7 @@
           "comboId": "C011",
           "name": "ディー・ヴェルフェ'09",
           "rank": "銅",
-          "policy": "",
+          "policy": "リアクション",
           "formation": "4-4-2D",
           "effects": [
             {
@@ -36552,7 +37145,7 @@
           ],
           "requirements": [
             {
-              "slotNo": 7,
+              "slotNo": 9,
               "position": "AM",
               "positionPlace": null,
               "playStyle": "セントラルMF",
@@ -36561,7 +37154,7 @@
             }
           ],
           "formed": false,
-          "reason": "7枠のポジション定義が一致しません",
+          "reason": "AM必須条件（セントラルMF Lv1）の選手不足",
           "baseReal": null,
           "policyGain": null,
           "buffGain": null,
@@ -36609,63 +37202,13 @@
           "score": null,
           "players": [],
           "overallRank": null
-        },
-        {
-          "comboId": "C013",
-          "name": "太極戦士'02",
-          "rank": "銀",
-          "policy": "",
-          "formation": "3-4-3A",
-          "effects": [
-            {
-              "status": "キック精度",
-              "value": 60
-            },
-            {
-              "status": "キープ力",
-              "value": 60
-            },
-            {
-              "status": "ジャンプ",
-              "value": 60
-            }
-          ],
-          "requirements": [
-            {
-              "slotNo": 3,
-              "position": "CB",
-              "positionPlace": "Center",
-              "playStyle": "ストッパー",
-              "playStyleLv": 2,
-              "conditionNo": 1
-            },
-            {
-              "slotNo": 7,
-              "position": "LM",
-              "positionPlace": null,
-              "playStyle": "ドリブラー",
-              "playStyleLv": 2,
-              "conditionNo": 2
-            }
-          ],
-          "formed": false,
-          "reason": "7枠のポジション定義が一致しません",
-          "baseReal": null,
-          "policyGain": null,
-          "buffGain": null,
-          "buffedReal": null,
-          "advantageGain": null,
-          "advantageReal": null,
-          "score": null,
-          "players": [],
-          "overallRank": null
         }
       ]
     },
     "available": {
       "eligiblePlayers": 241,
-      "formed": 47,
-      "unformed": 15,
+      "formed": 48,
+      "unformed": 14,
       "results": [
         {
           "comboId": "C026",
@@ -48002,6 +48545,237 @@
           "overallRank": 47
         },
         {
+          "comboId": "C013",
+          "name": "太極戦士'02",
+          "rank": "銀",
+          "policy": "ポゼッション",
+          "formation": "3-4-3A",
+          "effects": [
+            {
+              "status": "キック精度",
+              "value": 60
+            },
+            {
+              "status": "キープ力",
+              "value": 60
+            },
+            {
+              "status": "ジャンプ",
+              "value": 60
+            }
+          ],
+          "requirements": [
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "positionPlace": "Center",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "conditionNo": 1
+            },
+            {
+              "slotNo": 6,
+              "position": "LM",
+              "positionPlace": null,
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "conditionNo": 2
+            }
+          ],
+          "formed": true,
+          "reason": "",
+          "baseReal": 176397,
+          "policyGain": 7972,
+          "buffGain": 18520,
+          "buffedReal": 202889,
+          "advantageGain": 20288,
+          "advantageReal": 223177,
+          "score": 223177,
+          "players": [
+            {
+              "slotNo": 1,
+              "position": "GK",
+              "x": 50,
+              "y": 90,
+              "playerId": "P0373",
+              "playerName": "ヤン・オブラク",
+              "nationality": "スロベニア",
+              "playStyle": "オーソドックスGK",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15708,
+              "policyGain": 777,
+              "buffGain": 1672,
+              "buffedReal": 18157
+            },
+            {
+              "slotNo": 2,
+              "position": "CB",
+              "x": 75,
+              "y": 70,
+              "playerId": "P0027",
+              "playerName": "アレクサンドロ・リベイロ",
+              "nationality": "ブラジル",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15664,
+              "policyGain": 775,
+              "buffGain": 1598,
+              "buffedReal": 18037
+            },
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "x": 50,
+              "y": 70,
+              "playerId": "P0415",
+              "playerName": "マヌエル・アカンジ",
+              "nationality": "スイス",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": true,
+              "baseReal": 15830,
+              "policyGain": 783,
+              "buffGain": 1634,
+              "buffedReal": 18247
+            },
+            {
+              "slotNo": 4,
+              "position": "CB",
+              "x": 25,
+              "y": 70,
+              "playerId": "P0197",
+              "playerName": "ガブリエウ",
+              "nationality": "ブラジル",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16068,
+              "policyGain": 797,
+              "buffGain": 1723,
+              "buffedReal": 18588
+            },
+            {
+              "slotNo": 5,
+              "position": "DM",
+              "x": 50,
+              "y": 50,
+              "playerId": "P0420",
+              "playerName": "ペドリ",
+              "nationality": "スペイン",
+              "playStyle": "パサー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16710,
+              "policyGain": 830,
+              "buffGain": 1788,
+              "buffedReal": 19328
+            },
+            {
+              "slotNo": 6,
+              "position": "LM",
+              "x": 15,
+              "y": 40,
+              "playerId": "P0257",
+              "playerName": "松橋優安(2026)",
+              "nationality": "日本",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": true,
+              "baseReal": 15415,
+              "policyGain": 0,
+              "buffGain": 1604,
+              "buffedReal": 17019
+            },
+            {
+              "slotNo": 7,
+              "position": "RM",
+              "x": 85,
+              "y": 40,
+              "playerId": "P0020",
+              "playerName": "フアン・クアドラード",
+              "nationality": "コロンビア",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15726,
+              "policyGain": 780,
+              "buffGain": 1669,
+              "buffedReal": 18175
+            },
+            {
+              "slotNo": 8,
+              "position": "AM",
+              "x": 50,
+              "y": 30,
+              "playerId": "P0374",
+              "playerName": "ハカン・チャルハノール",
+              "nationality": "トルコ",
+              "playStyle": "セントラルMF",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16424,
+              "policyGain": 812,
+              "buffGain": 1718,
+              "buffedReal": 18954
+            },
+            {
+              "slotNo": 9,
+              "position": "LW",
+              "x": 15,
+              "y": 18,
+              "playerId": "P0421",
+              "playerName": "ダニ・オルモ",
+              "nationality": "スペイン",
+              "playStyle": "サイドアタッカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16183,
+              "policyGain": 799,
+              "buffGain": 1688,
+              "buffedReal": 18670
+            },
+            {
+              "slotNo": 10,
+              "position": "RW",
+              "x": 85,
+              "y": 18,
+              "playerId": "P0161",
+              "playerName": "ブカヨ・サカ",
+              "nationality": "イングランド",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16337,
+              "policyGain": 809,
+              "buffGain": 1684,
+              "buffedReal": 18830
+            },
+            {
+              "slotNo": 11,
+              "position": "CF",
+              "x": 50,
+              "y": 10,
+              "playerId": "P0372",
+              "playerName": "ウスマン・デンベレ",
+              "nationality": "フランス",
+              "playStyle": "ストライカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16332,
+              "policyGain": 810,
+              "buffGain": 1742,
+              "buffedReal": 18884
+            }
+          ],
+          "policyCount": 10,
+          "advantageRate": 10,
+          "nationalityBonus": null,
+          "optimization": "exact",
+          "overallRank": 48
+        },
+        {
           "comboId": "C001",
           "name": "4-4-2Bポゼッションスタイル",
           "rank": "銅",
@@ -48385,7 +49159,7 @@
           "comboId": "C011",
           "name": "ディー・ヴェルフェ'09",
           "rank": "銅",
-          "policy": "",
+          "policy": "リアクション",
           "formation": "4-4-2D",
           "effects": [
             {
@@ -48399,7 +49173,7 @@
           ],
           "requirements": [
             {
-              "slotNo": 7,
+              "slotNo": 9,
               "position": "AM",
               "positionPlace": null,
               "playStyle": "セントラルMF",
@@ -48408,7 +49182,7 @@
             }
           ],
           "formed": false,
-          "reason": "7枠のポジション定義が一致しません",
+          "reason": "AM必須条件（セントラルMF Lv1）の選手不足",
           "baseReal": null,
           "policyGain": null,
           "buffGain": null,
@@ -48447,56 +49221,6 @@
           ],
           "formed": false,
           "reason": "CB必須条件（組立CB Lv1）の選手不足",
-          "baseReal": null,
-          "policyGain": null,
-          "buffGain": null,
-          "buffedReal": null,
-          "advantageGain": null,
-          "advantageReal": null,
-          "score": null,
-          "players": [],
-          "overallRank": null
-        },
-        {
-          "comboId": "C013",
-          "name": "太極戦士'02",
-          "rank": "銀",
-          "policy": "",
-          "formation": "3-4-3A",
-          "effects": [
-            {
-              "status": "キック精度",
-              "value": 60
-            },
-            {
-              "status": "キープ力",
-              "value": 60
-            },
-            {
-              "status": "ジャンプ",
-              "value": 60
-            }
-          ],
-          "requirements": [
-            {
-              "slotNo": 3,
-              "position": "CB",
-              "positionPlace": "Center",
-              "playStyle": "ストッパー",
-              "playStyleLv": 2,
-              "conditionNo": 1
-            },
-            {
-              "slotNo": 7,
-              "position": "LM",
-              "positionPlace": null,
-              "playStyle": "ドリブラー",
-              "playStyleLv": 2,
-              "conditionNo": 2
-            }
-          ],
-          "formed": false,
-          "reason": "7枠のポジション定義が一致しません",
           "baseReal": null,
           "policyGain": null,
           "buffGain": null,
