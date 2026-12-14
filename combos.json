@@ -364,7 +364,7 @@
     ],
     "combo_requirements": [
       {
-        "slotNo": 7,
+        "slotNo": 9,
         "position": "AM",
         "positionPlace": null,
         "playStyle": "セントラルMF",
@@ -444,7 +444,7 @@
         "conditionNo": 1
       },
       {
-        "slotNo": 7,
+        "slotNo": 6,
         "position": "LM",
         "positionPlace": null,
         "playStyle": "ドリブラー",
