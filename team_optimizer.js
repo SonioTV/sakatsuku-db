@@ -1,4 +1,4 @@
-/* サカつく2026：実数値最適編成共通エンジン v2.0（2026-10-28）
+/* サカつく2027：実数値最適編成共通エンジン v2.0（2026-10-28）
  * ブラウザ / Node.js共通。入力JSONは変更しない。必要能力が欠損した選手は計算対象外。
  * 国籍追加効果＋有利人数段差が重なる場合、二重人数制約の探索は近似として明示。
  */
@@ -16,9 +16,37 @@ const number=v=>typeof v==='number'&&Number.isFinite(v)?v:null;
 const id=p=>String(p?.player_id||p?.playerId||'').trim();
 function positions(p){const arr=Array.isArray(p.suitablePositions)?p.suitablePositions:typeof p.suitablePositions==='string'?p.suitablePositions.split(/[、,／/\s]+/):[];return [...new Set([p.mainPosition,...arr].map(x=>String(x||'').trim().toUpperCase()).filter(Boolean))];}
 function preparePlayers(rows){const done=new Set(),out=[];for(const p of rows||[]){const pid=id(p);if(!pid||done.has(pid))continue;done.add(pid);const values=STATS.map(([g,k])=>number(p.stats?.[g]?.[k]));if(values.some(v=>v===null))continue;const q={...p,_id:pid,_values:values,_base:values.reduce((a,b)=>a+b,0),_policyGain:values.reduce((a,b)=>a+Math.floor(b*5/100),0),_positions:positions(p)};out.push(q);}return out.sort((a,b)=>a._id.localeCompare(b._id,'ja'));}
-function normalizeSlots(slots){const map={};for(const s of slots||[]){const cid=String(s.combo_id??s.comboId??'');const no=Number(s.slot_no??s.slotNo);if(!cid||!Number.isInteger(no))continue;(map[cid]??=[]).push({slotNo:no,position:String(s.position??'').trim().toUpperCase(),x:Number(s.x),y:Number(s.y),conditionNo:Number(s.condition_no??s.conditionNo??0)});}Object.values(map).forEach(a=>a.sort((a,b)=>a.slotNo-b.slotNo));return map;}
-function validate(combo,slots){if(!combo||!Array.isArray(slots)||slots.length!==11||new Set(slots.map(s=>s.slotNo)).size!==11)return {error:'配置スロットが11枠そろっていません'};const policies=Array.isArray(combo.combo_policys)?combo.combo_policys:[combo.combo_policys];if(policies.length!==1||!policies[0])return {error:'チームポリシーの定義が不正です'};const bySlot={};for(const r of combo.combo_requirements||[]){const n=Number(r.slotNo??r.slot_no),s=slots.find(s=>s.slotNo===n);if(!s)return{error:`条件スロット${n}が存在しません`};if(r.position&&String(r.position).toUpperCase()!==s.position)return{error:`${n}枠のポジション定義が一致しません`};(bySlot[n]??=[]).push(r);}const nations=new Set();for(const e of combo.effects||[]){if(!EFFECTS[e.status]||number(e.value)===null)return{error:`未対応の能力効果：${e.status}`};if(e.additionalValue!=null && Number(e.additionalValue)!==0){const m=NATIONAL_RE.exec(String(e.additionalCondition||''));if(!m||number(e.additionalValue)===null)return{error:`未対応の国籍追加条件：${e.status}`};nations.add(m[1].trim());}}
-if(nations.size>1)return{error:'複数国籍の連動効果は未対応です（データ確認が必要）'};return{policy:String(policies[0]),requirements:bySlot,nation:[...nations][0]||''};}
+function normalizeSlots(slots){const map={};for(const s of slots||[]){const cid=String(s.combo_id??s.comboId??'');const no=Number(s.slot_no??s.slotNo);if(!cid||!Number.isInteger(no))continue;(map[cid]??=[]).push({slotNo:no,position:String(s.position??'').trim().toUpperCase(),x:Number(s.x),y:Number(s.y),conditionNo:(s.condition_no??s.conditionNo)==null||(s.condition_no??s.conditionNo)===""?null:Number(s.condition_no??s.conditionNo)});}Object.values(map).forEach(a=>a.sort((a,b)=>a.slotNo-b.slotNo));return map;}
+// ロスター3：欠損と明示的な条件なしを区別する。計算式・Lv完全一致は従来通り。
+function validate(combo,slots){
+ const policies=Array.isArray(combo?.combo_policys)?combo.combo_policys:[combo?.combo_policys];
+ const policy=policies.length===1?String(policies[0]||''):'';
+ const fail=error=>({error,policy});
+ if(!combo||!Array.isArray(slots)||slots.length!==11||new Set(slots.map(s=>s.slotNo)).size!==11||slots.some(s=>!Number.isInteger(s.slotNo)||s.slotNo<1||s.slotNo>11||!String(s.position||'').trim()))return fail('配置スロットが11枠そろっていません');
+ if(!policy.trim())return fail('チームポリシーの定義が不正です');
+ if(!Array.isArray(combo.combo_requirements)||!Number.isInteger(combo.requiredPlayers)||combo.requiredPlayers<0||combo.requiredPlayers!==combo.combo_requirements.length)return fail('必要人数と発動条件データが一致していません');
+ // normalizeSlots 経由では欠損も null として検出。チームSimの従来形式（conditionNoを省略）は同HTML側で事前検証済み。
+ if(combo.requiredPlayers===0&&slots.some(s=>Object.prototype.hasOwnProperty.call(s,'conditionNo')&&(s.conditionNo===null||s.conditionNo===undefined||s.conditionNo===''||Number(s.conditionNo)!==0)))return fail('条件なしコンボの配置条件番号が0で統一されていません');
+ const bySlot={};
+ for(const r of combo.combo_requirements){
+  if(!r||!String(r.playStyle??'').trim()||![1,2,3].includes(Number(r.playStyleLv)))return fail('必須プレイスタイル・Lvが未登録です');
+  const n=Number(r.slotNo??r.slot_no),s=slots.find(s=>s.slotNo===n);
+  if(!s)return fail(`条件スロット${n}が存在しません`);
+  if(bySlot[n])return fail('必須条件の配置枠が重複しています');
+  if(r.position&&String(r.position).toUpperCase()!==s.position)return fail(`${n}枠のポジション定義が一致しません`);
+  (bySlot[n]??=[]).push(r);
+ }
+ if(!Array.isArray(combo.effects)||!combo.effects.length)return fail('能力効果が未登録です');
+ const nations=new Set();
+ for(const e of combo.effects){
+  if(!e||!Object.prototype.hasOwnProperty.call(EFFECTS,e.status)||number(e.value)===null)return fail(`未対応の能力効果：${e?.status||'未登録'}`);
+  if(e.additionalValue!=null&&number(e.additionalValue)===null)return fail(`未対応の国籍追加条件：${e.status}`);
+  if(e.additionalValue!=null&&e.additionalValue!==0){const m=NATIONAL_RE.exec(String(e.additionalCondition||''));if(!m||!m[1].trim())return fail(`未対応の国籍追加条件：${e.status}`);nations.add(m[1].trim());}
+  else if(String(e.additionalCondition||'').trim()&&e.additionalValue==null)return fail(`国籍追加効果が未登録：${e.status}`);
+ }
+ if(nations.size>1)return fail('複数国籍の連動効果は未対応です（データ確認が必要）');
+ return{policy,requirements:bySlot,nation:[...nations][0]||''};
+}
 function isCandidate(p,slot,reqs){if(!p?._positions?.includes(slot.position))return false;for(const r of reqs||[]){if(p.playStyle!==r.playStyle||Number(p.playStyleLv)!==Number(r.playStyleLv))return false;}return true;}
 function perPlayer(p,slot,combo,policy,nation,nationCount){let comboGain=0;const gk=slot.position==='GK';for(const e of combo.effects||[]){const spec=EFFECTS[e.status];if(!spec)continue;const [i,scope]=spec;if((scope==='field'&&gk)||(scope==='gk'&&!gk))continue;let rate=e.value;if(nation&&e.additionalValue!=null&&e.additionalValue!==0){const m=NATIONAL_RE.exec(String(e.additionalCondition||''));if(m&&m[1].trim()===nation)rate+=e.additionalValue*nationCount;}comboGain+=Math.floor(p._values[i]*rate/100);}const policyGain=p.policy===policy?p._policyGain:0;return {base:p._base,policyGain,comboGain,total:p._base+policyGain+comboGain};}
 function evaluate(combo,slots,picks,mode='normal',info=null){info=info||validate(combo,slots);if(info.error)return null;if(!Array.isArray(picks)||picks.length!==11||picks.some((p,i)=>!p||!isCandidate(p,slots[i],info.requirements[slots[i].slotNo]||[]))||new Set(picks.map(p=>p._id||id(p))).size!==11)return null;
@@ -30,7 +58,7 @@ function pop(h){if(!h.length)return null;const v=h[0],x=h.pop();if(h.length){let
 function flowQuota(slots,lists,score,quota,quotaCount){const pool=[...new Map(lists.flat().map(p=>[p._id,p])).values()];if(pool.length<11||lists.some(a=>!a.length))return null;const count=pool.filter(quota).length;if(quotaCount>count||11-quotaCount>pool.length-count)return null;const P=pool.length,source=0,gate1=1,gate2=2,first=3,slotStart=first+P,sink=slotStart+11,graph=Array.from({length:sink+1},()=>[]);const add=(a,b,cap,cost)=>{const edge={to:b,rev:graph[b].length,cap,cost},back={to:a,rev:graph[a].length,cap:0,cost:-cost};graph[a].push(edge);graph[b].push(back);return edge;};add(source,gate1,quotaCount,0);add(source,gate2,11-quotaCount,0);pool.forEach((p,j)=>add(quota(p)?gate1:gate2,first+j,1,0));const allowed=lists.map(xs=>new Set(xs.map(p=>p._id)));const edges=[],scores=[];let max=-Infinity;for(let i=0;i<11;i++)for(let j=0;j<P;j++)if(allowed[i].has(pool[j]._id)){const v=score(pool[j],slots[i]);scores.push([i,j,v]);if(v>max)max=v;}for(let i=0;i<11;i++)add(slotStart+i,sink,1,0);for(const [i,j,v]of scores)edges.push([i,j,add(first+j,slotStart+i,1,max-v)]);
 const potential=Array(sink+1).fill(0);let total=0;while(total<11){const dist=Array(sink+1).fill(Infinity),prevNode=Array(sink+1).fill(-1),prevEdge=Array(sink+1).fill(-1),heap=[];dist[source]=0;push(heap,[0,source]);while(heap.length){const [d,v]=pop(heap);if(d!==dist[v])continue;for(let t=0;t<graph[v].length;t++){const e=graph[v][t];if(e.cap<=0)continue;const nd=d+e.cost+potential[v]-potential[e.to];if(nd<dist[e.to]){dist[e.to]=nd;prevNode[e.to]=v;prevEdge[e.to]=t;push(heap,[nd,e.to]);}}}if(!Number.isFinite(dist[sink]))return null;for(let i=0;i<=sink;i++)if(Number.isFinite(dist[i]))potential[i]+=dist[i];for(let v=sink;v!==source;v=prevNode[v]){const e=graph[prevNode[v]][prevEdge[v]];e.cap--;graph[v][e.rev].cap++;}total++;}
 const picks=Array(11).fill(null);for(const [i,j,e]of edges)if(e.cap===0)picks[i]=pool[j];return picks.some(p=>!p)?null:picks;}
-function solve(combo,slots,players,opts={}){const info=validate(combo,slots),mode=opts.mode==='advantage'?'advantage':'normal';const base={comboId:combo.comboId,name:combo.name||'',rank:combo.rank||'',policy:info.policy||'',formation:combo.formation||'',effects:combo.effects||[],requirements:combo.combo_requirements||[],formed:false,reason:'',baseReal:null,policyGain:null,buffGain:null,buffedReal:null,advantageGain:null,advantageReal:null,score:null,players:[]};if(info.error){base.reason=info.error;return base;}
+function solve(combo,slots,players,opts={}){const info=validate(combo,slots),mode=opts.mode==='advantage'?'advantage':'normal';const base={comboId:combo.comboId,name:combo.name||'',rank:combo.rank||'',policy:info.policy||'',formation:combo.formation||'',effects:Array.isArray(combo.effects)?combo.effects:[],requirements:Array.isArray(combo.combo_requirements)?combo.combo_requirements:[],formed:false,reason:'',baseReal:null,policyGain:null,buffGain:null,buffedReal:null,advantageGain:null,advantageReal:null,score:null,players:[]};if(info.error){base.reason=info.error;return base;}
 const pool=(players||[]).filter(p=>(!opts.dye||p.policy===info.policy)&&(!opts.nationality||p.nationality===opts.nationality)&&(!opts.acquisition||String(p.acquisitionPlace||'')===opts.acquisition));const lists=slots.map(s=>pool.filter(p=>isCandidate(p,s,info.requirements[s.slotNo]||[])));const missing=lists.findIndex(xs=>!xs.length);if(missing>=0){const s=slots[missing],r=info.requirements[s.slotNo]?.[0];base.reason=r?`${s.position}必須条件（${r.playStyle} Lv${r.playStyleLv}）の選手不足`:`${s.position}の適性選手不足`;return base;}
 let best=null,solution=null,heuristic=false;const evaluatePick=(p)=>{if(!p)return;const m=evaluate(combo,slots,p,mode,info);if(m&&(!best||m.score>best.score||(m.score===best.score&&m.buffedReal>best.buffedReal))){best=m;solution=p;}};
 const scoring=(n)=>((p,s)=>perPlayer(p,s,combo,info.policy,info.nation,n).total);
