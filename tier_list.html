@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>ティア表メーカー｜選手カードをS・A・B・Cに分類｜サカつく2026攻略DB</title>
-  <meta name="description" content="サカつく2026の選手カードをドラッグしてS・A・B・Cに自由に分類できるティア表メーカー。ポリシー、適性ポジション、入手場所で絞り込み、配置をブラウザに保存できます。">
+  <title>ティア表メーカー｜選手カードをS・A・B・Cに分類｜サカつく2027攻略DB</title>
+  <meta name="description" content="サカつく2027の選手カードをドラッグしてS・A・B・Cに自由に分類できるティア表メーカー。ポリシー、適性ポジション、入手場所で絞り込み、配置をブラウザに保存できます。">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <link rel="canonical" href="https://sakatsuku2026-db.com/tier_list.html">
-  <meta property="og:title" content="ティア表メーカー｜選手カードをS・A・B・Cに分類｜サカつく2026攻略DB">
-  <meta property="og:description" content="サカつく2026の選手カードをドラッグしてS・A・B・Cに自由に分類できるティア表メーカー。ポリシー、適性ポジション、入手場所で絞り込み、配置をブラウザに保存できます。">
+  <meta property="og:title" content="ティア表メーカー｜選手カードをS・A・B・Cに分類｜サカつく2027攻略DB">
+  <meta property="og:description" content="サカつく2027の選手カードをドラッグしてS・A・B・Cに自由に分類できるティア表メーカー。ポリシー、適性ポジション、入手場所で絞り込み、配置をブラウザに保存できます。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sakatsuku2026-db.com/tier_list.html">
   <meta name="twitter:card" content="summary">
@@ -115,10 +115,14 @@
     .playerCard:hover .nameTip{display:block}
     .dropHighlight{outline:3px dashed rgba(21,95,128,.42);outline-offset:-5px;background-color:rgba(30,136,255,.06)!important}
 
+    .imageStatus{margin:0 14px 10px;color:var(--muted);font-size:12px;line-height:1.5;overflow-wrap:anywhere}
     .footerNote{margin-top:12px;color:var(--muted);font-size:12px;font-weight:800;line-height:1.6;text-align:right}
 
     .capture-mode .controls,.capture-mode .pool-panel,.capture-mode .navBtn,.capture-mode .footerNote{display:none!important}
-    .capture-mode body{background:#fff}
+    body.capture-mode{background:#fff}
+    .captureExit{display:none}
+    .capture-mode .captureExit{display:inline-flex;align-items:center;margin-left:auto}
+    .capture-mode .review-content-shell{display:none}
     .capture-mode .page{max-width:1120px;padding:8px}
     .capture-mode .hero{box-shadow:none;margin-bottom:10px;border-radius:20px;padding:18px}
     .capture-mode .heroStats,.capture-mode .lead{display:none}
@@ -150,12 +154,13 @@
     <div class="topbar">
       <a href="index.html" class="navBtn">← サイトに戻る</a>
       <a href="player_catalog.html" class="navBtn">★ 選手図鑑</a>
+      <button id="captureExitBtn" class="btn btn-sub captureExit" type="button">通常表示に戻す</button>
     </div>
 
     <section class="hero">
       <div class="heroInner">
         <div>
-          <h1>サカつく2026 ティア表メーカー</h1>
+          <h1>サカつく2027 ティア表メーカー</h1>
           <p class="lead">選手カードをドラッグして S / A / B / C に配置できます。絞り込みは適性ポジション（suitablePositions）基準で判定します。</p>
         </div>
         <div class="heroStats">
@@ -178,6 +183,7 @@
     <div class="layout">
       <section class="panel pool-panel">
         <div class="panelHead"><div><h2 class="panelTitle">未配置選手</h2><p class="panelSub">横スクロールできます。カードをティア表へドラッグしてください。</p></div><div class="countBadge"><span id="poolCount">0</span>人</div></div>
+        <p id="imageStatus" class="imageStatus" role="status" hidden></p>
         <div id="poolWrap" class="poolWrap" data-drop-zone="pool"><div id="poolRow" class="poolRow"></div><div id="poolEmpty" class="emptyNote" style="display:none;">絞り込み条件に一致する未配置選手はいません。</div></div>
       </section>
 
@@ -192,7 +198,7 @@
       </section>
     </div>
 
-    <div class="footerNote">※配置はブラウザの localStorage に保存されます。スクショモードはもう一度押すと通常表示に戻ります。</div>
+    <div class="footerNote">※配置はブラウザの localStorage に保存されます。スクショモードは「通常表示に戻す」で解除できます。</div>
   </div>
 
   
@@ -240,7 +246,13 @@
         return { player_id, name:normalize(player.name || player.player_name || ""), policy:normalize(player.policy || player["ポリシー"] || ""), mainPosition, suitablePositions:getSuitablePositionsRaw(player), acquisitionPlace:normalize(player.acquisitionPlace || player.acquisition_place || player["入手場所"] || "") };
       }
       function positionText(player){ return (player.suitablePositions && player.suitablePositions.length) ? player.suitablePositions.join("/") : (player.mainPosition || "-"); }
-      function loadPlacement(){ try{ const raw=localStorage.getItem(STORAGE_KEY); const parsed=raw?JSON.parse(raw):{}; return parsed && typeof parsed === "object" ? parsed : {}; }catch{ return {}; } }
+      function loadPlacement(){
+        try{
+          const raw=localStorage.getItem(STORAGE_KEY); const parsed=raw?JSON.parse(raw):{};
+          if(!parsed || typeof parsed!=="object" || Array.isArray(parsed)) return {};
+          return Object.fromEntries(Object.entries(parsed).filter(([id,pl])=>/^P\d{4,}$/.test(id) && pl && typeof pl==="object" && (pl.zone==="pool" || TIERS.includes(pl.zone)) && Number.isFinite(pl.order)));
+        }catch{ return {}; }
+      }
       function savePlacement(){ localStorage.setItem(STORAGE_KEY, JSON.stringify(state.placement)); }
       function ensurePlacement(playerId){ if(!state.placement[playerId]) state.placement[playerId]={zone:"pool",order:999999}; if(typeof state.placement[playerId].order!=="number") state.placement[playerId].order=999999; return state.placement[playerId]; }
       function matchesFilters(player){
@@ -269,16 +281,22 @@
         const places=[...new Set(state.players.map(p=>p.acquisitionPlace).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"ja"));
         addOptions(els.policySelect, policies); addOptions(els.positionSelect, positions); addOptions(els.placeSelect, places);
       }
-      function getNextOrder(zone){ const orders=state.players.map(p=>ensurePlacement(p.player_id)).filter(pl=>pl.zone===zone).map(pl=>pl.order); return orders.length?Math.max(...orders)+1:0; }
-      function normalizeZoneOrder(zone){ state.players.filter(p=>ensurePlacement(p.player_id).zone===zone).sort((a,b)=>ensurePlacement(a.player_id).order-ensurePlacement(b.player_id).order).forEach((p,i)=>ensurePlacement(p.player_id).order=i); }
+      // 画像未取得等で現在表示できない選手も、保存された配置と相対順序を保持する。
+      function zoneIds(zone){ return Object.keys(state.placement).filter(id=>state.placement[id].zone===zone).sort((a,b)=>state.placement[a].order-state.placement[b].order); }
+      function getNextOrder(zone){ const orders=zoneIds(zone).map(id=>state.placement[id].order); return orders.length?Math.max(...orders)+1:0; }
+      function normalizeZoneOrder(zone){ zoneIds(zone).forEach((id,i)=>state.placement[id].order=i); }
       function reorderWithinZone(playerId, zone, clientX, clientY){
         const container = zone === "pool" ? els.poolRow : els.canvases[zone];
         const cards=[...container.querySelectorAll(".playerCard")].filter(card=>card.dataset.playerId!==playerId);
         let insertIndex=cards.length;
         for(let i=0;i<cards.length;i++){ const r=cards[i].getBoundingClientRect(); const cx=r.left+r.width/2; if(clientY<r.top || (clientY>=r.top && clientY<=r.bottom && clientX<cx)){ insertIndex=i; break; } }
         const moving=state.players.find(p=>p.player_id===playerId); if(!moving) return;
-        const zonePlayers=state.players.filter(p=>ensurePlacement(p.player_id).zone===zone && p.player_id!==playerId).sort((a,b)=>ensurePlacement(a.player_id).order-ensurePlacement(b.player_id).order);
-        zonePlayers.splice(insertIndex,0,moving); zonePlayers.forEach((p,i)=>{ const pl=ensurePlacement(p.player_id); pl.zone=zone; pl.order=i; });
+        const ids=zoneIds(zone).filter(id=>id!==playerId);
+        const nextId=cards[insertIndex]?.dataset.playerId;
+        const prevId=cards[insertIndex-1]?.dataset.playerId;
+        // 絞り込みで非表示になっているカードも削除・並び替えしない。
+        const fullIndex=nextId && ids.includes(nextId) ? ids.indexOf(nextId) : prevId && ids.includes(prevId) ? ids.indexOf(prevId)+1 : ids.length;
+        ids.splice(fullIndex,0,playerId); ids.forEach((id,i)=>{ const pl=ensurePlacement(id); pl.zone=zone; pl.order=i; });
       }
       function clearDropHighlights(){ document.querySelectorAll("[data-drop-zone]").forEach(el=>el.classList.remove("dropHighlight")); }
       function getDropZone(clientX, clientY){ return document.elementsFromPoint(clientX, clientY).find(el=>el?.dataset?.dropZone); }
@@ -303,7 +321,10 @@
         els.positionSelect.addEventListener("change",e=>{state.filter.position=e.target.value||"";renderAll();});
         els.placeSelect.addEventListener("change",e=>{state.filter.acquisitionPlace=e.target.value||"";renderAll();});
         els.resetFiltersBtn.addEventListener("click",()=>{state.filter={keyword:"",policy:"",position:"",acquisitionPlace:""}; els.keywordInput.value=""; els.policySelect.value=""; els.positionSelect.value=""; els.placeSelect.value=""; renderAll();});
-        els.captureBtn.addEventListener("click",()=>{state.captureMode=!state.captureMode; document.body.classList.toggle("capture-mode",state.captureMode); els.captureBtn.textContent=state.captureMode?"通常表示に戻す":"スクショモード";});
+        function setCaptureMode(active){ state.captureMode=active; document.body.classList.toggle("capture-mode",active); }
+        els.captureBtn.addEventListener("click",()=>setCaptureMode(true));
+        document.getElementById("captureExitBtn").addEventListener("click",()=>setCaptureMode(false));
+        document.addEventListener("keydown",e=>{ if(e.key==="Escape" && state.captureMode) setCaptureMode(false); });
         els.clearSaveBtn.addEventListener("click",()=>{ if(!confirm("保存済みのティア配置を削除します。よろしいですか？")) return; localStorage.removeItem(STORAGE_KEY); state.placement={}; state.players.forEach((p,i)=>state.placement[p.player_id]={zone:"pool",order:i}); renderAll(); });
       }
       function checkImageExists(playerId){ return new Promise(resolve=>{ const img=new Image(); img.onload=()=>resolve(true); img.onerror=()=>resolve(false); img.src=`${IMAGE_BASE}${playerId}.png`; }); }
@@ -311,9 +332,13 @@
       async function init(){
         try{
           const res=await fetch("players.json",{cache:"no-store"}); if(!res.ok) throw new Error("players.json の読み込みに失敗しました。"); const json=await res.json();
-          const loaded=(Array.isArray(json)?json:[]).map(normalizePlayer).filter(p=>p.player_id).sort((a,b)=>a.player_id.localeCompare(b.player_id,"ja",{numeric:true}));
-          state.players=await filterPlayersWithImages(loaded); state.placement=loadPlacement(); const validIds=new Set(state.players.map(p=>p.player_id)); state.placement=Object.fromEntries(Object.entries(state.placement).filter(([id])=>validIds.has(id)));
-          state.players.forEach((p,i)=>{ const pl=ensurePlacement(p.player_id); if(pl.zone==="pool" && pl.order===999999) pl.order=i; }); normalizeZoneOrder("pool"); TIERS.forEach(normalizeZoneOrder); populateFilters(); bindEvents(); renderAll();
+          if(!Array.isArray(json)) throw new Error("players.json の形式が不正です。");
+          const loaded=json.map(normalizePlayer).filter(p=>p.player_id).sort((a,b)=>a.player_id.localeCompare(b.player_id,"ja",{numeric:true}));
+          state.players=await filterPlayersWithImages(loaded); state.placement=loadPlacement();
+          const imageStatus=document.getElementById("imageStatus");
+          const missing=loaded.length-state.players.length;
+          if(missing){ imageStatus.textContent=`画像を読み込めない選手 ${missing}人は表示対象外です。保存済みの配置は保持されます。`; imageStatus.hidden=false; }
+          state.players.forEach(p=>{ if(!state.placement[p.player_id]) state.placement[p.player_id]={zone:"pool",order:getNextOrder("pool")}; }); normalizeZoneOrder("pool"); TIERS.forEach(normalizeZoneOrder); populateFilters(); bindEvents(); renderAll();
         }catch(error){ console.error(error); document.querySelector(".page").innerHTML=`<div style="max-width:760px;margin:60px auto;padding:24px;border:1px solid #fecaca;background:#fff;border-radius:22px;box-shadow:0 18px 45px rgba(15,23,42,.10);"><h1 style="margin-top:0;">読み込みエラー</h1><p>players.json を読み込めませんでした。</p><p style="color:#64748b;font-weight:800;">このHTMLと同じ階層に players.json があるか確認してください。</p></div>`; }
       }
       init();

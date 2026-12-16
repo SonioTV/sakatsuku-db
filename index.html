@@ -9,19 +9,22 @@
 
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 
-<title>サカつく2026攻略DB｜選手・フォメコン検索＆攻略情報</title>
-  <meta name="description" content="サカつく2026の攻略データベース。実際のプレイと検証データをもとに、選手図鑑、SP選手評価、総合力ランキング、フォーメーションコンボ検索、スキル・特徴・アクセサリー一覧、育成・期限付き移籍・ガチャ攻略を掲載しています。">
+<title>サカつく2027攻略DB｜選手・フォメコン検索＆攻略情報</title>
+  <meta name="description" content="サカつく2027（旧サカつく2026）の攻略データベース。実際のプレイと検証データをもとに、選手図鑑、SP選手評価、総合力ランキング、フォーメーションコンボ検索、スキル・特徴・アクセサリー一覧、育成・期限付き移籍・ガチャ攻略を掲載しています。">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <link rel="canonical" href="https://sakatsuku2026-db.com/">
-  <meta property="og:title" content="サカつく2026攻略DB｜選手・フォメコン検索＆攻略情報">
-  <meta property="og:description" content="サカつく2026の攻略データベース。実際のプレイと検証データをもとに、選手図鑑、SP選手評価、総合力ランキング、フォーメーションコンボ検索、スキル・特徴・アクセサリー一覧、育成・期限付き移籍・ガチャ攻略を掲載しています。">
+  <meta property="og:title" content="サカつく2027攻略DB｜選手・フォメコン検索＆攻略情報">
+  <meta property="og:description" content="サカつく2027（旧サカつく2026）の攻略データベース。実際のプレイと検証データをもとに、選手図鑑、SP選手評価、総合力ランキング、フォーメーションコンボ検索、スキル・特徴・アクセサリー一覧、育成・期限付き移籍・ガチャ攻略を掲載しています。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sakatsuku2026-db.com/">
-  <meta property="og:site_name" content="サカつく2026攻略DB">
+  <meta property="og:site_name" content="サカつく2027攻略DB">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://sakatsuku2026-db.com/img/title.png">
+  <meta property="og:image:alt" content="サカつく2027攻略データベース">
+  <meta name="twitter:image" content="https://sakatsuku2026-db.com/img/title.png">
 
-<meta name="keywords" content="サカつく2026,コンボ,攻略,選手,フォーメーション,データベース,最強,ポリシー,ランキング,ガチャ,リセマラ">
+<meta name="keywords" content="サカつく2027,サカつく2026,虹フォメコン,コンボ,攻略,選手,フォーメーション,データベース,最強,ポリシー,ランキング,ガチャ,リセマラ">
 <style>
   :root{
     --blue:#1e88ff;
@@ -2411,14 +2414,77 @@
 @media (max-width:768px){
   .homeManualAdSlot{max-width:100%;margin:16px auto}
 }
+
+/* ===== ロスター3先行対応：虹ランク・条件なし・新プレイスタイル ===== */
+:root{--rainbow-rank:linear-gradient(135deg,#f5b6cb 0%,#ffe3a2 25%,#b7ead0 50%,#a8d5fa 75%,#d9b9f5 100%)}
+.rankTile.rainbow{background:var(--rainbow-rank);border-color:#9475b6;color:#242136}
+.rankBoard{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(454px,100%);gap:12px;padding:8px;box-sizing:border-box}
+.rankBoard .rankTile{width:100%;min-width:0}
+.rankTile.selected{outline-width:3px;outline-offset:2px}
+.comboCard.rank-rainbow{background:linear-gradient(135deg,#fff2f7,#fff8e5,#eefcf5,#eff5ff,#f7efff);border-left-color:#9874c4}
+.comboRankRainbow{background:var(--rainbow-rank);color:#242136}
+.comboDetailCard.rank-rainbow{border-color:#cdb9e5;border-left-color:#9874c4;background:linear-gradient(135deg,#fff5f9,#f5f0ff,#f0f9ff)}
+#playStyleGrid .imgTile{min-width:0;max-width:100%;height:100%}
+#playStyleGrid .lbl{white-space:normal;overflow-wrap:anywhere}
+#playStyleGrid .styleIconFallback{width:120px;height:80px;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;background:#eef3f9;color:#35516b;border:1px dashed #a9bdd1;border-radius:10px;font-size:12px;font-weight:900;max-width:100%}
+#playStyleGrid .styleIconFallback[hidden],#playStyleGrid img[hidden]{display:none}
+#playStyleGrid .newStyleMark{display:block;color:#155f80;font-size:10px;font-weight:900;margin-top:3px}
+.comboNoConditionInfo{padding:10px 12px;border:1px solid #b7cfe5;border-radius:12px;background:#f3f8ff;color:#173d64;font-weight:800;line-height:1.6;overflow-wrap:anywhere}
+.freePositionPicker{margin:12px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.freePositionPicker button{flex:0 0 auto;min-width:52px;min-height:44px;padding:7px;border-radius:10px;border:2px solid #bfc6d6;background:#fff;color:#173d64;font-weight:900;cursor:pointer}
+.freePositionPicker button[aria-pressed="true"]{background:#e7f2ff;border-color:var(--blue);color:#0b5bd3}
+.freePositionResult .comboPlayerTable .styleRow td{white-space:normal;overflow-wrap:anywhere}
+.freePositionResult .comboPlayerCell{height:auto}
+.freePositionResult .comboPlayerCellInner,.freePositionResult .comboPlayerFixedArea{min-height:0}
+.freePositionResult .comboPlayerMiniText{white-space:normal;overflow-wrap:anywhere;font-size:14px}
+.freePositionResult .comboEmptyText{min-height:70px}
+@media(max-width:768px){
+ .rankBoard{gap:9px;padding:6px}
+ .rankBoard .rankTile{height:62px;font-size:19px}
+ #playStyleGrid .styleIconFallback{width:64px;height:43px;margin-bottom:4px;font-size:10px}
+ .comboNoConditionInfo{font-size:12px;padding:9px}
+ .freePositionPicker button{min-width:49px;font-size:13px}
+ .freePositionResult .comboPlayerMiniText{font-size:12px;line-height:1.35}
+ .freePositionResult .comboPlayerMiniCard{min-height:44px}
+ .freePositionResult .comboMoreDetails summary{min-height:36px;display:flex;align-items:center;justify-content:center}
+}
+@media(max-width:390px){#playStyleGrid .styleIconFallback{width:56px;height:37px}}
+
+
+/* コンボ検索：プレイスタイル系統別見出し（既存3列グリッドを維持） */
+#playStyleGrid .styleGroupHeading{
+  grid-column:1/-1;
+  justify-self:stretch;
+  min-width:0;
+  margin:12px 0 2px;
+  padding:7px 10px;
+  border-radius:8px;
+  border-left:4px solid #a1a1aa;
+  background:#f1f3f6;
+  color:#253143;
+  font-size:17px;
+  font-weight:900;
+  line-height:1.4;
+  text-align:left;
+}
+#playStyleGrid .styleGroupHeading:first-child{margin-top:0}
+#playStyleGrid .styleGroupHeading[data-style-group="FW"]{border-left-color:#41c95a;background:#edf8ef}
+#playStyleGrid .styleGroupHeading[data-style-group="MF"]{border-left-color:#f1c40f;background:#fff8df}
+#playStyleGrid .styleGroupHeading[data-style-group="DE"]{border-left-color:#4aa3ff;background:#edf5ff}
+#playStyleGrid .styleGroupHeading[data-style-group="GK"]{border-left-color:#ff3b30;background:#fff0ef}
+@media(max-width:768px){
+  #playStyleGrid .styleGroupHeading{margin:9px 0 1px;padding:5px 7px;font-size:13px}
+  #playStyleGrid .styleGroupHeading:first-child{margin-top:0}
+}
+
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "サカつく2026攻略DB",
+  "name": "サカつく2027攻略DB",
   "url": "https://sakatsuku2026-db.com/",
-  "description": "サカつく2026の攻略データベース。実際のプレイと検証データをもとに、選手図鑑、SP選手評価、総合力ランキング、フォーメーションコンボ検索、スキル・特徴・アクセサリー一覧、育成・期限付き移籍・ガチャ攻略を掲載しています。"
+  "description": "サカつく2027（旧サカつく2026）の攻略データベース。実際のプレイと検証データをもとに、選手図鑑、SP選手評価、総合力ランキング、フォーメーションコンボ検索、スキル・特徴・アクセサリー一覧、育成・期限付き移籍・ガチャ攻略を掲載しています。"
 }
 </script>
 
@@ -2426,7 +2492,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "サカつく2026攻略DB",
+  "name": "サカつく2027攻略DB",
   "url": "https://sakatsuku2026-db.com/",
   "sameAs": [
     "https://www.youtube.com/channel/UCROtbE7z4zRAdzBy-xdEiNw",
@@ -2437,7 +2503,7 @@
 
 </head>
 <body>
-  <div class="site-banner"><img src="img/title.png" alt="ソニオTVの サカつく攻略データベース" class="title-img"></div>
+  <div class="site-banner"><img src="img/title.png" alt="ソニオTVの サカつく2027攻略データベース" class="title-img"></div>
 
   <nav class="quick-links" aria-label="主要コンテンツ">
     <a href="articles.html">攻略記事</a>
@@ -2507,8 +2573,8 @@
     <!-- 手動広告：上部の案内リンクの後／サイト説明の前（検索・操作要素の外側） -->
     <div class="homeManualAdSlot" data-home-ad-pos="after-featured"></div>
 
-    <h1>サカつく2026攻略DB</h1>
-    <div class="homeLead">実際のゲームプレイと検証データをもとに、選手評価・育成・フォーメーションコンボなどを攻略。スキル・特徴・アクセサリー一覧も活用し、データベースや検索ツールで比較できます。</div>
+    <h1>サカつく2027攻略DB</h1>
+    <div class="homeLead">サカつく2027（旧サカつく2026）の攻略DBです。ロスター3の情報は確認できたものから順次更新します。実際のゲームプレイと検証データをもとに、選手評価・育成・フォーメーションコンボなどを攻略。スキル・特徴・アクセサリー一覧も活用し、データベースや検索ツールで比較できます。</div>
 
 
 <div class="card homeLatest">
@@ -2700,7 +2766,8 @@
       <div class="sectionTitle" role="heading" aria-level="2">フォーメーションコンボ検索</div>
       <div class="note">
         検索したい選手の情報を入力してください<br/>
-        ※ポジションは赤適正の場所を全て選択してください。
+        ※ポジションは赤適正の場所を全て選択してください。<br/>
+        ※プレイスタイルとLvを両方未選択にすると、プレイスタイル条件なしのコンボのみ検索します。
       </div>
 
       <div class="sectionTitle" style="font-size:22px;margin-top:2px;" role="heading" aria-level="3">【ポリシー】</div>
@@ -2743,9 +2810,10 @@
       <div class="sectionTitle" style="font-size:24px;margin-bottom:6px;" role="heading" aria-level="3">ランクを選択（複数可）</div>
       <div class="centerBlock">
         <div id="rankBoard" class="rankBoard" aria-label="rank board">
-          <div class="rankTile gold" data-rank="金">金</div>
-          <div class="rankTile silver" data-rank="銀">銀</div>
-          <div class="rankTile bronze" data-rank="銅">銅</div>
+          <div class="rankTile rainbow" data-rank="虹" role="button" tabindex="0">虹</div>
+          <div class="rankTile gold" data-rank="金" role="button" tabindex="0">金</div>
+          <div class="rankTile silver" data-rank="銀" role="button" tabindex="0">銀</div>
+          <div class="rankTile bronze" data-rank="銅" role="button" tabindex="0">銅</div>
         </div>
         <div class="note" style="margin-top:6px;">※未選択の場合は「すべて」を表示します</div>
       </div>
@@ -2793,7 +2861,8 @@
       <div class="note" style="margin-top:8px;">
         ※選手名横は（入手方法：入手場所）<br/>
         ※表示される選手はSP選手のみです<br/>
-        ※「表示選手」と「国籍」の条件を同時に適用します
+        ※「表示選手」と「国籍」の条件を同時に適用します<br/>
+        ※プレイスタイル条件なしのコンボは配置ポジション別の採用候補を表示します
       </div>
 
       <div id="comboDetail"></div>
@@ -2845,7 +2914,7 @@
       <img src="img/label/loan_matching_tool.png" alt="期限付き移籍マッチングツール" loading="lazy" decoding="async">
     </a>
     <a class="toolBannerCard" href="tier_list.html">
-      <img src="img/label/tier_list.png" alt="サカつく2026Tier表メーカー" loading="lazy" decoding="async">
+      <img src="img/label/tier_list.png" alt="サカつく2027Tier表メーカー" loading="lazy" decoding="async">
     </a>
     <a class="toolBannerCard certificationExamToolCard" href="sp_player_history.html">
       <span class="certificationExamToolTitle">📅 SP選手実装履歴</span>
@@ -2928,7 +2997,7 @@
 
   <div class="toolBannerGrid articleBannerGrid" aria-label="攻略記事一覧">
     <a class="toolBannerCard" href="sonio_tv_matome.html">
-      <img src="img/label/sonio_tv_matome.png" alt="ソニオTVのサカつく2026動画まとめ" loading="lazy" decoding="async">
+      <img src="img/label/sonio_tv_matome.png" alt="ソニオTVのサカつく動画まとめ" loading="lazy" decoding="async">
     </a>
     <a class="toolBannerCard" href="reroll_method_timing.html">
       <img src="img/label/reroll_method_timing.png" alt="リセマラの方法と終了タイミング" loading="lazy" decoding="async">
@@ -2986,7 +3055,7 @@
   </div>
 
   <!-- 公式 -->
-  <div class="note" style="margin-top:16px;">サカつく2026公式</div>
+  <div class="note" style="margin-top:16px;">サカつく2027公式</div>
   <div class="snsLinks">
 
     <a href="https://www.youtube.com/@segafcchampions"
@@ -3009,11 +3078,11 @@
     <!-- 手動広告：SNS関連の後／ゲーム情報の前（検索・操作要素の外側） -->
     <div class="homeManualAdSlot" data-home-ad-pos="after-sns"></div>
 
-<!-- ===== サカつく2026 ゲーム情報 ===== -->
+<!-- ===== サカつく2027 ゲーム情報 ===== -->
 <div class="card gameInfoCard">
-  <h2 class="gameInfoHead">サカつく2026 ゲーム情報</h2>
+  <h2 class="gameInfoHead">サカつく2027 ゲーム情報</h2>
   <div class="gameInfoLead">
-    『プロサッカークラブをつくろう！2026』は、SEGAから配信されているサッカークラブ育成シミュレーションゲームです。<br>
+    『プロサッカークラブをつくろう！2027』は、SEGAから配信されているサッカークラブ育成シミュレーションゲームです。<br>
     基本プレイ無料で、iOS / Android / PlayStation®5 / PlayStation®4 / Steam® などに対応しています。
   </div>
   <div class="gameInfoTableWrap">
@@ -3025,12 +3094,12 @@
         <tr>
           <th>公式サイト：</th>
           <td style="text-align:center;">
-            <a class="gameInfoLink" href="https://segafcchampions.sega.com/ja/" target="_blank" rel="noopener noreferrer">サカつく2026公式サイト</a>
+            <a class="gameInfoLink" href="https://segafcchampions.sega.com/ja/" target="_blank" rel="noopener noreferrer">サカつく2027公式サイト</a>
           </td>
         </tr>
         <tr>
           <th>タイトル：</th>
-          <td>プロサッカークラブをつくろう！2026</td>
+          <td>プロサッカークラブをつくろう！2027</td>
         </tr>
         <tr>
           <th>ジャンル：</th>
@@ -3084,6 +3153,7 @@
 ========================= */
 let PLAYERS = [];
 let COMBOS = [];
+let FORMATION_SLOTS = [];
 let playerById = new Map();
 
 function safeStr(v){ return (v===null || v===undefined) ? "" : String(v); }
@@ -3212,6 +3282,15 @@ async function loadJson(url){
     COMBOS = [];
   }
 
+  // 条件なしコンボの採用候補にのみ配置データを使用。取得失敗時は従来検索を継続。
+  try{
+    const rows = await loadJson("formation_slots.json");
+    FORMATION_SLOTS = Array.isArray(rows) ? rows : [];
+  }catch(e){
+    console.warn("配置データを取得できませんでした", e);
+    FORMATION_SLOTS = [];
+  }
+
   playerById = new Map(PLAYERS.map(p => [getPlayerId(p), p]).filter(([id])=>id));
   setupTabs();
   setupToTop();
@@ -3300,6 +3379,7 @@ function setupToTop(){
    モーダル
 ========================= */
 function openPlayerModal(p){
+  if(!p) return;
   const title = nvl(p.name,"-");
   document.getElementById("modalTitle").textContent = title;
 
@@ -3326,8 +3406,8 @@ function openPlayerModal(p){
   lines.push(`<div class="mLine"><span class="mKey">入手方法</span><span class="mVal">${esc(normalizeAcquisitionMethod(p.acquisitionMethod))}</span></div>`);
   lines.push(`<div class="mLine"><span class="mKey">入手場所</span><span class="mVal">${esc(nvl(p.acquisitionPlace,"-"))}</span></div>`);
   lines.push(`<div class="mLine"><span class="mKey">入手可能期間</span><span class="mVal">${esc(nvl(p.availablePeriod,"-"))}</span></div>`);
-  lines.push(`<div class="mLine"><span class="mKey">初期総合力</span><span class="mVal">${esc(nvl(p.overall,"-"))}</span></div>`);
-  lines.push(`<div class="mLine"><span class="mKey">最大強化</span><span class="mVal">${esc(nvl(p.maxUpgrade,"-"))}</span></div>`);
+  lines.push(`<div class="mLine"><span class="mKey">初期総合力</span><span class="mVal">${esc(hasNumericValue(p.overall) ? p.overall : "未取得")}</span></div>`);
+  lines.push(`<div class="mLine"><span class="mKey">最大強化</span><span class="mVal">${esc(hasNumericValue(p.maxUpgrade) ? p.maxUpgrade : "未取得")}</span></div>`);
   lines.push(`<div class="mLine"><span class="mKey">ポリシー</span><span class="mVal">${esc(nvl(p.policy,"-"))}</span></div>`);
   lines.push(`<div class="mLine"><span class="mKey">プレイスタイル</span><span class="mVal">${esc(ps)} ${esc(lv)}</span></div>`);
   lines.push(`<div class="mLine"><span class="mKey">メインポジション</span><span class="mVal">${esc(nvl(p.mainPosition,"-"))}</span></div>`);
@@ -3366,7 +3446,7 @@ function openPlayerListModal(title, players){
   if(!players || players.length===0){
     body.innerHTML = `<div class="note" style="text-align:left;margin:6px 0;">なし</div>`;
   }else{
-    const sorted = [...players].sort((a,b)=> (Number(b?.overall)||0) - (Number(a?.overall)||0));
+    const sorted = sortPlayersForComboResult(players);
     body.innerHTML = sorted.map(p=>{
       const pid = esc(getPlayerId(p));
       return `<div class="playerRow"><a href="#" data-player-id="${pid}">${esc(formatPlayerListLabel(p))}</a></div>`;
@@ -3437,29 +3517,38 @@ const POLICIES = [
 ];
 
 const PLAYSTYLES = [
-  {key:"ストライカー", img:"img/style/striker.png"},
-  {key:"ラインブレーカー", img:"img/style/linebreaker.png"},
-  {key:"ポストプレーヤー", img:"img/style/postplayer.png"},
+  {key:"ストライカー", group:"FW", img:"img/style/striker.png"},
+  {key:"ラインブレーカー", group:"FW", img:"img/style/linebreaker.png"},
+  {key:"ポストプレーヤー", group:"FW", img:"img/style/postplayer.png"},
 
-  {key:"ワイドストライカー", img:"img/style/widestriker.png"},
-  {key:"サイドアタッカー", img:"img/style/sideattacker.png"},
-  {key:"ドリブラー", img:"img/style/dribbler.png"},
+  {key:"ワイドストライカー", group:"FW", img:"img/style/widestriker.png"},
+  {key:"サイドアタッカー", group:"FW", img:"img/style/sideattacker.png"},
+  {key:"ドリブラー", group:"FW", img:"img/style/dribbler.png"},
 
-  {key:"アタッカー", img:"img/style/attacker.png"},
-  {key:"パサー", img:"img/style/passer.png"},
-  {key:"セントラルMF", img:"img/style/centralmf.png"},
+  {key:"アタッカー", group:"MF", img:"img/style/attacker.png"},
+  {key:"パサー", group:"MF", img:"img/style/passer.png"},
+  {key:"セントラルMF", group:"MF", img:"img/style/centralmf.png"},
 
-  {key:"ハードマーカー", img:"img/style/hardmarker.png"},
-  {key:"ストッパー", img:"img/style/stopper.png"},
-  {key:"組立CB", img:"img/style/buildupcb.png"},
+  {key:"ハードマーカー", group:"MF", img:"img/style/hardmarker.png"},
+  {key:"ストッパー", group:"DE", img:"img/style/stopper.png"},
+  {key:"組立CB", group:"DE", img:"img/style/buildupcb.png"},
 
-  {key:"スプリントCB", img:"img/style/sprintcb.png"},
-  {key:"攻撃的FB", img:"img/style/attackfb.png"},
-  {key:"守備的FB", img:"img/style/defensefb.png"},
+  {key:"スプリントCB", group:"DE", img:"img/style/sprintcb.png"},
+  {key:"攻撃的FB", group:"DE", img:"img/style/attackfb.png"},
+  {key:"守備的FB", group:"DE", img:"img/style/defensefb.png"},
 
-  {key:"クリエイティブFB", img:"img/style/creativefb.png"},
-  {key:"オーソドックスGK", img:"img/style/orthodoxgk.png"},
-  {key:"スイーパーGK", img:"img/style/sweepergk.png"},
+  {key:"クリエイティブFB", group:"DE", img:"img/style/creativefb.png"},
+  {key:"オーソドックスGK", group:"GK", img:"img/style/orthodoxgk.png"},
+  {key:"スイーパーGK", group:"GK", img:"img/style/sweepergk.png"},
+
+  // ロスター3：配列順は既存の集計用に維持。検索UIでは group 別に表示。
+  {key:"ボックスストライカー", group:"FW", img:"img/style/boxstriker.png", isNew:true},
+  {key:"スペーススナッチャー", group:"FW", img:"img/style/spacesnatcher.png", isNew:true},
+  {key:"カットインシューター", group:"FW", img:"img/style/cutinshooter.png", isNew:true},
+  {key:"ナンバー10", group:"MF", img:"img/style/number10.png", isNew:true},
+  {key:"ボックストゥボックス", group:"MF", img:"img/style/boxtobox.png", isNew:true},
+  {key:"チャンスメーカー", group:"MF", img:"img/style/chancemaker.png", isNew:true},
+  {key:"ウィングバック", group:"DE", img:"img/style/wingback.png", isNew:true},
 ];
 
 const POS_LAYOUT = [
@@ -3516,11 +3605,17 @@ renderSelectedConditions();
 
   // playstyle tiles
   const sg = document.getElementById("playStyleGrid");
-  sg.innerHTML = PLAYSTYLES.map(s=>`
+  // 表示のみを4系統に分類。配列順・検索キーは変更しない。
+  sg.innerHTML = ["FW","MF","DE","GK"].map(group=>`
+    <div class="styleGroupHeading" data-style-group="${group}" role="heading" aria-level="4">【${group}系】</div>
+    ${PLAYSTYLES.filter(s=>s.group===group).map(s=>`
     <div class="imgTile" data-style="${esc(s.key)}" role="button" tabindex="0">
-      <img src="${esc(s.img)}" alt="${esc(s.key)}">
+      <img src="${esc(s.img)}" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
+      <div class="styleIconFallback" hidden aria-hidden="true">PS</div>
       <div class="lbl">${esc(s.key)}</div>
+      ${s.isNew ? '<span class="newStyleMark">NEW</span>' : ''}
     </div>
+    `).join("")}
   `).join("");
   sg.querySelectorAll(".imgTile").forEach(tile=>{
     tile.addEventListener("click", ()=>{
@@ -3600,6 +3695,24 @@ function getComboConditions(c){
   const v = getComboField(c, ["combo_requirements","comboRequirements","requirements","reqs","conditions","conditionList"], []);
   return Array.isArray(v) ? v : [];
 }
+// 0人かつ明示的な空配列の場合のみ「条件なし」。欠損は条件なし扱いしない。
+function isNoPlayStyleCombo(c){
+  const n = getComboField(c,["requiredPlayers","requiredCount","needCount","必要人数"],null);
+  const raw = getComboField(c,["combo_requirements","comboRequirements","requirements","reqs","conditions","conditionList"],null);
+  return (n===0 || n==="0") && Array.isArray(raw) && raw.length===0;
+}
+function getFreeComboSlots(c){
+  const cid = getComboId(c);
+  if(!cid) return [];
+  const slots = FORMATION_SLOTS.filter(s=>safeStr(s.combo_id ?? s.comboId)===cid);
+  const nums = slots.map(s=>Number(s.slot_no ?? s.slotNo));
+  const valid = slots.length===11 && new Set(nums).size===11 && nums.every(n=>Number.isInteger(n)&&n>=1&&n<=11)
+    && slots.every(s=>{const n=s.condition_no ?? s.conditionNo; return (n===0 || n==="0") && Object.hasOwn(POS_COLOR,normalizePos(s.position));});
+  return valid ? [...slots].sort((a,b)=>Number(a.slot_no ?? a.slotNo)-Number(b.slot_no ?? b.slotNo)) : [];
+}
+function getFreeComboPositions(c){
+  return [...new Set(getFreeComboSlots(c).map(s=>normalizePos(s.position)))].reverse();
+}
 function getComboPolicys(c){
   // combo_master: combo_policys（推奨） / 旧: conditions[].policy
   const v = getComboField(c, ["combo_policys","comboPolicies","policies"], null);
@@ -3617,7 +3730,8 @@ function getComboPolicys(c){
   return [...set];
 }
 function normalizeRank(r){
-  const s = safeStr(r);
+  const s = safeStr(r).trim();
+  if(s.includes("虹")) return "虹";
   if(s.includes("金")) return "金";
   if(s.includes("銀")) return "銀";
   if(s.includes("銅")) return "銅";
@@ -3690,7 +3804,7 @@ function conditionMatch(cond){
   const clv = parseLvReq(getComboField(cond, ["playStyleLv","lv","level","Lv","プレイスタイルLv"], 0));
 
   const posOk = selPositions.size===0 ? true : selPositions.has(cpos);
-  const styleOk = !selPlayStyle ? true : (cstyle===selPlayStyle || cstyle.includes(selPlayStyle));
+  const styleOk = !selPlayStyle ? true : (cstyle===selPlayStyle);
   const lvOk = !clv ? true : (selLv >= clv);
 
   return {posOk, styleOk, lvOk};
@@ -3725,13 +3839,14 @@ function runComboSearch(){
     scrollSectionToCenter(document.getElementById("posBoard"));
     return;
   }
-  if(!selPlayStyle){
+  const freeOnly = !selPlayStyle && !selLv;
+  if(!freeOnly && !selPlayStyle){
     err.textContent = "プレイスタイルを選択してください";
     err.style.display="block";
     scrollSectionToCenter(document.getElementById("playStyleGrid"));
     return;
   }
-  if(!selLv){
+  if(!freeOnly && !selLv){
     err.textContent = "プレイスタイルLvを選択してください";
     err.style.display="block";
     scrollSectionToCenter(document.getElementById("lvBoard"));
@@ -3743,9 +3858,20 @@ function runComboSearch(){
   result.innerHTML = "";
 
   const matches = [];
+  const freeMatches = [];
+  let freeSlotsMissing = 0;
   for(const c of COMBOS){
     const conds = getComboConditions(c);
-    if(!conds.length) continue;
+    if(isNoPlayStyleCombo(c)){
+      const positions = getFreeComboPositions(c);
+      if(!positions.length){freeSlotsMissing++;continue;}
+      const fit = positions.filter(p=>selPositions.has(p));
+      if(fit.length && getComboPolicys(c).length){
+        freeMatches.push({combo:c,fit,policyOk:getComboPolicys(c).includes(selPolicy)});
+      }
+      continue;
+    }
+    if(freeOnly || !conds.length) continue;
 
     // 条件マッチ判定
     // ①完全一致: (ポジションOK && PS/Lv OK) かつ ポリシーOK
@@ -3799,14 +3925,14 @@ function runComboSearch(){
       result.appendChild(p);
       return;
     }
-    arr.forEach(({combo})=>{
+    arr.forEach(({combo,fit,policyOk})=>{
       const card = document.createElement("div");
       card.className = "comboCard" + (cls ? (" " + cls) : "");
 
       const name = getComboField(combo, ["name","comboName","formationName","title"], "名称なし");
       const formation = getComboField(combo, ["formation","formationCode","フォーメーション"], "-");
       const rank = normalizeRank(getComboField(combo, ["rank","ランク"], "-"));
-  const rankKey = (rank==="金") ? "gold" : (rank==="銀") ? "silver" : (rank==="銅") ? "bronze" : "";
+  const rankKey = (rank==="虹") ? "rainbow" : (rank==="金") ? "gold" : (rank==="銀") ? "silver" : (rank==="銅") ? "bronze" : "";
   if(rankKey) card.classList.add("rank-"+rankKey);
       const policy = (getComboPolicys(combo).filter(Boolean).join(" / ")) || getComboField(combo, ["policy","ポリシー"], "-");
       const effect = getComboBaseEffectText(combo);
@@ -3840,7 +3966,7 @@ const acqMethod = getComboField(combo, ["acquisitionMethod","入手方法"], "-"
   </div>`;
       }).join("");
 
-      const condBlock = `<div class="condList">${condHtml || `<div class="note" style="text-align:left;margin:0;">-</div>`}</div>`;
+      const condBlock = `<div class="condList">${condHtml || `<div class="note" style="text-align:left;margin:0;">${isNoPlayStyleCombo(combo) ? "プレイスタイル・Lv指定なし" : "未取得"}</div>`}</div>`;
 
       const comboHref = getComboDetailHref(combo);
       card.innerHTML = `
@@ -3858,15 +3984,25 @@ const acqMethod = getComboField(combo, ["acquisitionMethod","入手方法"], "-"
           <div class="k">入手場所</div><div class="v">${esc(acqPlace)}</div>
           <div class="k">入手可能期間</div><div class="v">${esc(acqPeriod)}</div>
           <div class="k">条件</div><div class="v">${condBlock}</div>
+          ${fit ? `<div class="k">配置適性</div><div class="v">${esc(fit.join(" / "))}（${policyOk ? "ポリシー一致" : "ポリシー違い"}）</div>` : ""}
         </div>
       `;
       result.appendChild(card);
     });
   };
 
-  renderGroup("① 完全一致", full, "");
-  renderGroup("② ポリシー違い", polDiff, "blue");
-  renderGroup("③ ポジション違い", posDiff, "gray");
+  if(!freeOnly){
+    renderGroup("① 完全一致", full, "");
+    renderGroup("② ポリシー違い", polDiff, "blue");
+    renderGroup("③ ポジション違い", posDiff, "gray");
+  }
+  renderGroup(freeOnly ? "プレイスタイル条件なし" : "④ プレイスタイル条件なし", freeMatches.sort((a,b)=>Number(b.policyOk)-Number(a.policyOk)), "");
+  if(freeSlotsMissing){
+    const note = document.createElement("div");
+    note.className = "note";
+    note.textContent = `配置情報が未取得・未整備の条件なしコンボ${freeSlotsMissing}件は検索対象外です。`;
+    result.appendChild(note);
+  }
 }
 </script>
 
@@ -3874,7 +4010,7 @@ const acqMethod = getComboField(combo, ["acquisitionMethod","入手方法"], "-"
 /* =========================
    タブ2：選手検索（コンボ→対応選手）
 ========================= */
-let selectedRanks = new Set(); // 金/銀/銅
+let selectedRanks = new Set(); // 虹/金/銀/銅
 let selectedPlayerPolicy = null; // ポリシー（未選択=null）
 let selectedFormation = ""; // フォーメーション（未選択=""）
 let selectedPlayerAvailability = "all"; // all / available
@@ -3951,6 +4087,7 @@ function updatePlayerSearchFacetStates(){
       );
       tile.classList.toggle("is-disabled", !enabled);
       tile.classList.toggle("selected", selectedRanks.has(rank));
+      tile.setAttribute("aria-pressed", String(selectedRanks.has(rank)));
       tile.setAttribute("aria-disabled", enabled ? "false" : "true");
       tile.tabIndex = enabled ? 0 : -1;
     });
@@ -4133,8 +4270,11 @@ function refreshComboSelect(){
     .sort((a,b)=>{
       const fa = getPlayerSearchComboFormation(a.combo);
       const fb = getPlayerSearchComboFormation(b.combo);
+      const order = {"虹":0,"金":1,"銀":2,"銅":3};
+      const ra = order[getPlayerSearchComboRank(a.combo)] ?? 4;
+      const rb = order[getPlayerSearchComboRank(b.combo)] ?? 4;
       const fc = fa.localeCompare(fb,"ja",{numeric:true});
-      return fc || a.label.localeCompare(b.label,"ja",{numeric:true});
+      return (ra-rb) || fc || a.label.localeCompare(b.label,"ja",{numeric:true});
     });
 
   if(!sel) return;
@@ -4275,7 +4415,7 @@ function getComboEffects(c){
   if(Array.isArray(arr) && arr.length){
     return arr.map(e=>({
       name: getComboField(e,["status","name","ステータス"],"-"),
-      value: `${getComboField(e,["value","倍率","値"],"-")}%`
+      value: getComboField(e,["value","倍率","値"],null)===null ? "未取得" : `${getComboField(e,["value","倍率","値"],"")}%`
     })).filter(e=>safeStr(e.name) && safeStr(e.name) !== "-");
   }
   return parseComboEffectsFromText(getComboField(c, ["effect","効果"], "-"));
@@ -4288,7 +4428,7 @@ function renderComboEffectTable(c){
   if(!effects.length) return `
     <table class="comboInfoTable">
       <tr><th class="blockTitle">フォーメーションコンボ効果</th></tr>
-      <tr><td>-</td></tr>
+      <tr><td>未取得</td></tr>
       ${additionalEffectHtml
         ? `<tr><td>${additionalEffectHtml}</td></tr>`
         : ""}
@@ -4310,7 +4450,7 @@ function renderComboConditionTable(c){
   if(!conds.length) return `
     <table class="comboInfoTable">
       <tr><th class="blockTitle">フォーメーションコンボ発動条件</th></tr>
-      <tr><td>-</td></tr>
+      <tr><td>${isNoPlayStyleCombo(c) ? "プレイスタイル・Lv指定なし（必要人数：0人）" : "発動条件は未取得です"}</td></tr>
     </table>`;
 
   const cols = conds.map(cond=>{
@@ -4350,7 +4490,7 @@ function renderComboDetail(){
   const comboHref = getComboDetailHref(c);
 
   box.innerHTML = `
-    <div class="comboDetailCard">
+    <div class="comboDetailCard${rank==="虹" ? " rank-rainbow" : ""}">
       <div class="comboDetailHead">
         ${imgSrc ? `<img class="comboFormationImg" src="${esc(imgSrc)}" alt="${esc(name)}" onerror="this.style.display='none';">` : ""}
         <div class="comboDetailTitle">${comboHref ? `<a class="comboDetailTitleLink" href="${esc(comboHref)}">${esc(name)}</a>` : esc(name)}</div>
@@ -4364,7 +4504,7 @@ function renderComboDetail(){
         </tr>
         <tr>
           <td>${esc(formation)}</td>
-          <td>${esc(rank)}</td>
+          <td${rank==="虹" ? ' class="comboRankRainbow"' : ""}>${esc(rank)}</td>
           <td>${esc(policy)}</td>
         </tr>
       </table>
@@ -4426,7 +4566,8 @@ function renderPlayersForCombo(){
   const comboPolicys = getComboPolicys(c);
   const conds = getComboConditions(c);
   if(!conds.length){
-    out.innerHTML = `<div class="note" style="text-align:left;">条件が見つかりませんでした。</div>`;
+    if(isNoPlayStyleCombo(c)) renderFreeComboPlayers(c,out);
+    else out.innerHTML = `<div class="note" style="text-align:left;">発動条件は未取得です。</div>`;
     return;
   }
 
@@ -4438,7 +4579,7 @@ function renderPlayersForCombo(){
     for(const p of targetPlayers){
       const m = playerMatchesCondition(p, cond, comboPolicys);
       if(m.ok) matchedFull.push(p);
-      else if(m.core && !m.polOk) matchedPolDiff.push(p);
+      else if(m.core && !m.polOk && POLICIES.some(x=>x.key===safeStr(p.policy).trim())) matchedPolDiff.push(p);
     }
 
     const pos = normalizePos(getComboField(cond, ["position","pos","ポジション"], "-"));
@@ -4486,6 +4627,10 @@ function renderPlayersForCombo(){
     </div>
   `;
 
+  bindComboPlayerResult(out);
+}
+
+function bindComboPlayerResult(out){
   out.querySelectorAll("[data-player-id]").forEach(a=>{
     a.addEventListener("click", (e)=>{
       e.preventDefault();
@@ -4504,8 +4649,46 @@ function renderPlayersForCombo(){
   });
 }
 
+function hasNumericValue(v){return v!==null && v!==undefined && !(typeof v==="string" && !v.trim()) && (typeof v==="number" || typeof v==="string") && Number.isFinite(Number(v));}
 function sortPlayersForComboResult(arr){
-  return [...(arr || [])].sort((a,b)=> (Number(b?.overall)||0) - (Number(a?.overall)||0));
+  return [...(arr || [])].sort((a,b)=>{
+    const av=hasNumericValue(a?.overall), bv=hasNumericValue(b?.overall);
+    return Number(bv)-Number(av) || (av&&bv ? Number(b.overall)-Number(a.overall) : 0);
+  });
+}
+
+// 11枠を横に並べず、同一ポジションは集約して切替表示。
+function renderFreeComboPlayers(c,out){
+  const slots = getFreeComboSlots(c);
+  const policies = getComboPolicys(c);
+  if(!slots.length || !policies.length){
+    out.innerHTML = '<div class="comboNoConditionInfo">配置情報またはポリシーが未取得・未整備のため、採用候補を表示できません。</div>';
+    return;
+  }
+  const positions = getFreeComboPositions(c);
+  const targetPlayers = filterPlayersBySelectedAvailability(PLAYERS);
+  out.innerHTML = `<div class="comboNoConditionInfo"><strong>プレイスタイル条件なし</strong><br>配置ポジションを選択してください。プレイスタイル・Lvを問わず、適性ポジションのあるSP選手を表示します。<br>ポリシー未取得の選手は判定対象外です。ここでは採用候補を表示し、11人編成の成立を保証するものではありません。</div>
+    <div class="freePositionPicker" role="group" aria-label="配置ポジション">${positions.map(pos=>`<button type="button" data-free-pos="${esc(pos)}" aria-pressed="false">${esc(pos)} ×${slots.filter(s=>normalizePos(s.position)===pos).length}</button>`).join("")}</div>
+    <div class="freePositionResult" aria-live="polite"></div>`;
+  const target = out.querySelector(".freePositionResult");
+  const buttons = [...out.querySelectorAll("[data-free-pos]")];
+  const selectPos = (pos)=>{
+    buttons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.freePos===pos)));
+    const candidates = targetPlayers.filter(p=>playerHasPosition(p,pos) && POLICIES.some(x=>x.key===safeStr(p.policy).trim()));
+    const full = sortPlayersForComboResult(candidates.filter(p=>policies.includes(safeStr(p.policy).trim())));
+    const diff = sortPlayersForComboResult(candidates.filter(p=>!policies.includes(safeStr(p.policy).trim())));
+    target.innerHTML = `<div class="comboPlayerTableWrap"><table class="comboPlayerTable">
+      <tr class="condHead"><th class="condColor1">${esc(pos)}の採用候補</th></tr>
+      <tr class="styleRow"><td>プレイスタイル・Lv指定なし</td></tr>
+      <tr><th class="playerSectionTitle full">【ポリシー一致（${full.length}名）】</th></tr>
+      <tr><td class="comboPlayerCell full">${renderComboPlayerCell(full,"full")}</td></tr>
+      <tr><th class="playerSectionTitle policyDiff">【ポリシー違い（${diff.length}名）】</th></tr>
+      <tr><td class="comboPlayerCell policyDiff">${renderComboPlayerCell(diff,"policyDiff")}</td></tr>
+    </table></div>`;
+    bindComboPlayerResult(target);
+  };
+  buttons.forEach(b=>b.addEventListener("click",()=>selectPos(b.dataset.freePos)));
+  selectPos(positions[0]);
 }
 
 function renderComboPlayerCell(arr, type){
@@ -4619,10 +4802,7 @@ function renderComboPlayerCell(arr, type){
    タブ3：おまけ（ランキング/割合）
 ========================= */
 const ORDER_POLICY = ["ムービング","ポゼッション","リアクション","カウンター"];
-const ORDER_STYLE = [
-  "ストライカー","ラインブレーカー","ポストプレーヤー","サイドアタッカー","ドリブラー","アタッカー","パサー",
-  "セントラルMF","ハードマーカー","ストッパー","組立CB","攻撃的FB","守備的FB","オーソドックスGK","スイーパーGK"
-];
+const ORDER_STYLE = PLAYSTYLES.map(s=>s.key);
 const ORDER_POS = ["CF","RW","LW","AM","RM","LM","DM","CB","RB","LB","GK"];
 
 function setupBonusUI(){
@@ -4630,8 +4810,8 @@ function setupBonusUI(){
 }
 
 function renderTopTables(){
-  const topOverall = [...PLAYERS].sort((a,b)=>(b.overall||0)-(a.overall||0)).slice(0,10);
-  const topMax = [...PLAYERS].filter(p=>Number.isFinite(Number(p.maxUpgrade))).sort((a,b)=>(b.maxUpgrade||0)-(a.maxUpgrade||0)).slice(0,10);
+  const topOverall = PLAYERS.filter(p=>hasNumericValue(p.overall)).sort((a,b)=>b.overall-a.overall).slice(0,10);
+  const topMax = [...PLAYERS].filter(p=>hasNumericValue(p.maxUpgrade)).sort((a,b)=>(b.maxUpgrade||0)-(a.maxUpgrade||0)).slice(0,10);
 renderRankTable(document.getElementById("tblOverall"), topOverall, "overall", "初期総合力");
 renderRankTable(document.getElementById("tblMaxUp"), topMax, "maxUpgrade", "最大総合力");
 }
@@ -4705,7 +4885,7 @@ function setupFilterUI(){
 
     const fm = (fMetric && fMetric.value) ? fMetric.value : "overall";
 
-    arr = arr.sort((a,b)=>((b[fm]||0)-(a[fm]||0))).slice(0,5);
+    arr = arr.filter(p=>hasNumericValue(p[fm])).sort((a,b)=>b[fm]-a[fm]).slice(0,5);
 
     const metricLabel = (fm==="maxUpgrade") ? "最大強化" : "初期総合力";
 

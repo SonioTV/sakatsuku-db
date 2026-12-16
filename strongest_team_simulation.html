@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>最強チームシミュレーション｜フォメコン条件から編成候補を作成｜サカつく2026攻略DB</title>
-  <meta name="description" content="サカつく2026のフォーメーションコンボを基準に、ポリシー染め・ポリシー自由、国籍、入手場所などを指定して各ポジションの編成候補を比較できるツールです。">
+  <title>最強チームシミュレーション｜フォメコン条件から編成候補を作成｜サカつく2027攻略DB</title>
+  <meta name="description" content="サカつく2027（旧サカつく2026）のフォーメーションコンボを基準に、ポリシー染め・ポリシー自由、国籍、入手場所などを指定して各ポジションの編成候補を比較できるツールです。">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <link rel="canonical" href="https://sakatsuku2026-db.com/strongest_team_simulation.html">
-  <meta property="og:title" content="最強チームシミュレーション｜フォメコン条件から編成候補を作成｜サカつく2026攻略DB">
-  <meta property="og:description" content="サカつく2026のフォーメーションコンボを基準に、ポリシー染め・ポリシー自由、国籍、入手場所などを指定して各ポジションの編成候補を比較できるツールです。">
+  <meta property="og:title" content="最強チームシミュレーション｜フォメコン条件から編成候補を作成｜サカつく2027攻略DB">
+  <meta property="og:description" content="サカつく2027（旧サカつく2026）のフォーメーションコンボを基準に、ポリシー染め・ポリシー自由、国籍、入手場所などを指定して各ポジションの編成候補を比較できるツールです。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sakatsuku2026-db.com/strongest_team_simulation.html">
   <meta name="twitter:card" content="summary">
@@ -759,7 +759,28 @@ tbody tr:nth-child(even) td{background:#fbfdff;}
 .resultSummaryGrid .summaryStat{min-width:0}
 .resultSummaryGrid .summaryStat .v{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 @media(max-width:520px){.scoreMode{font-size:13px;padding:6px}.resultSummaryGrid .summaryStat .v{font-size:19px}}
-</style>
+/* ロスター3：全ランクの共通配色。選択中は黒枠で区別する。 */
+.rankButtons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;min-width:0}
+.rankBtn{appearance:none;border:2px solid #dbe4f0;background:#fff;color:#223344;border-radius:999px;min-width:0;min-height:36px;padding:4px 2px;font:inherit;font-size:13px;font-weight:900;cursor:pointer}
+.rankBtn[data-rank=""]{grid-column:1/-1}
+.rankBtn[data-rank="虹"],.rankBadge[data-rank="虹"]{background:linear-gradient(135deg,#f5b6cb 0%,#ffe3a2 25%,#b7ead0 50%,#a8d5fa 75%,#d9b9f5 100%);color:#242136;border-color:#9475b6}
+.rankBtn[data-rank="金"],.rankBadge[data-rank="金"]{background:linear-gradient(180deg,#f6df7b,#d2b451);color:#111;border-color:#a2872f}
+.rankBtn[data-rank="銀"],.rankBadge[data-rank="銀"]{background:linear-gradient(180deg,#e9e9e9,#b7b7b7);color:#111;border-color:#8d8d8d}
+.rankBtn[data-rank="銅"],.rankBadge[data-rank="銅"]{background:linear-gradient(180deg,#f0c39a,#c8894a);color:#111;border-color:#8a5a2d}
+.rankBtn[aria-pressed="true"]{border-color:#111;box-shadow:inset 0 0 0 1px #111}
+.rankBtn[data-rank=""][aria-pressed="true"]{background:#111;color:#fff}
+.rankBtn:disabled{opacity:.45;cursor:not-allowed}
+.rankBtn:focus-visible{outline:2px solid #155f80;outline-offset:2px}
+.rankBadge{display:inline-block;border:1px solid #dbe4f0;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:900;vertical-align:middle;margin-left:5px}
+.comboConditionHint{font-size:11px;font-weight:800;line-height:1.5;color:#155f80;overflow-wrap:anywhere}
+.comboConditionHint.warning{color:#9a3412}
+.resultHeader span.noConditions{color:#155f80;background:#eef7fb;border-color:#cfdfea}
+.summaryStat .v{white-space:normal}
+.ctrl .two{min-width:0}
+@media(min-width:821px){.ctrl > .row:first-child{grid-template-columns:180px 150px 150px minmax(0,1fr);align-items:start}}
+@media(max-width:680px){.rankBtn{min-height:40px}.viewRow .pill{min-width:0;white-space:normal}.viewRow.teamChoiceRow{grid-template-columns:repeat(2,minmax(0,1fr))}.comboEffectChip{white-space:normal;overflow-wrap:anywhere}}
+@media(max-width:360px){.resultSummaryGrid .summaryStat .v{font-size:16px}.summaryStat{padding:8px}.viewRow .pill{font-size:11px;gap:3px}.resultHeader{gap:6px}}
+  </style>
 
 <style id="review-content-styles">
 .review-content-shell{max-width:1180px;margin:24px auto 40px;padding:0 16px;box-sizing:border-box;font-family:inherit;color:#1f2937;}
@@ -779,7 +800,7 @@ tbody tr:nth-child(even) td{background:#fbfdff;}
 </head>
 <body>
   <div class="wrap">
-    <div class="pageTitleImg"><img src="img/title.png" alt="サカつく2026 DB"></div>
+    <div class="pageTitleImg"><img src="img/title.png" alt="サカつく2027 DB"></div>
     <div class="topNav">
       <a href="index.html">← サイトに戻る</a>
       <a href="favorite_combos.html">⭐ フォメコン診断</a>
@@ -792,8 +813,9 @@ tbody tr:nth-child(even) td{background:#fbfdff;}
       <div class="ctrl">
 <div class="row">
           <div class="two">
-            <label>コンボランク</label>
-            <select id="rankSel"></select>
+            <label id="rankLabel">コンボランク</label>
+            <select id="rankSel" hidden aria-hidden="true" tabindex="-1"></select>
+            <div id="rankButtons" class="rankButtons" role="group" aria-labelledby="rankLabel"></div>
           </div>
           <div class="two">
             <label>コンボポリシー</label>
@@ -806,6 +828,7 @@ tbody tr:nth-child(even) td{background:#fbfdff;}
           <div class="two">
             <label>フォーメーションコンボ</label>
             <select id="comboSel"></select>
+            <div id="comboConditionHint" class="comboConditionHint" aria-live="polite" hidden></div>
           </div>
         </div>
 
@@ -832,7 +855,7 @@ tbody tr:nth-child(even) td{background:#fbfdff;}
   <div class="viewLabel pitchTeamLabel">最強の評価基準</div>
   <div class="scoreSelector" role="group" aria-label="最強編成の評価モード"><button type="button" class="scoreMode" data-score-mode="normal" aria-pressed="true">通常最強</button><button type="button" class="scoreMode" data-score-mode="advantage" aria-pressed="false">有利対戦最強</button></div>
   <div class="viewLabel pitchTeamLabel">表示チーム</div>
-<div class="row viewRow">
+<div class="row viewRow teamChoiceRow">
   <label class="pill"><input type="radio" name="pitchTeam" value="dye"> ポリシー染め</label>
   <label class="pill"><input type="radio" name="pitchTeam" value="free" checked> ポリシー自由</label>
 </div>
@@ -849,7 +872,7 @@ tbody tr:nth-child(even) td{background:#fbfdff;}
       <div class="card resultsBox" id="resultsBox" style="margin-top:16px;display:none">
         <div class="resultHeader">
           <div>シミュレーション結果</div>
-          <span>緑色＝コンボ条件一致</span>
+          <span id="conditionLegend">緑色＝コンボ条件一致</span>
         </div>
         <div id="formationValidity" class="formationValidity" role="status" aria-live="polite" style="display:none"></div>
         <div id="resultSummary" class="resultSummary" style="display:none"></div>
@@ -902,7 +925,7 @@ tbody tr:nth-child(even) td{background:#fbfdff;}
     <p>ポリシーを統一した編成を作りたい場合はポリシー染め、ポリシーに縛られず候補を比較したい場合はポリシー自由を使います。同じフォーメーションでも選択方法によって候補が変わるため、目的に合わせて切り替えてください。</p>
     <h3>コンボ条件を満たす選手を確認</h3>
     <p>結果では、フォーメーションコンボの発動条件に関係する選手を視覚的に確認できます。国籍や入手場所などの条件も指定できるため、「現在入手可能な範囲だけで組む」「特定の選手群を除いて比較する」といった検討にも利用できます。</p>
-    <p>11人が重複なくそろい、必須条件と配置定義が一致した編成を「編成成立」と表示します。人数不足などの場合も編成候補は表示できますが、その能力バフ後の数値は発動を保証しない参考値です。ランキングとの比較は、追加の国籍・入手場所指定なし、ポリシー自由で成立した編成を対象にしてください。</p>
+    <p>11人が重複なくそろい、必須条件と配置定義が一致した編成を「編成成立」と表示します。必要人数0・条件配列が空のコンボは、全11枠を通常枠として配置適性で判定します。人数不足や未登録データがある場合は、未成立の理由を表示し、補正後の評価値は表示しません。ランキングとの比較は、追加の国籍・入手場所指定なし、ポリシー自由で成立した編成を対象にしてください。</p>
     <h3>テーブル表示とピッチ表示</h3>
     <p>数値や条件を細かく確認したい場合はテーブル、配置イメージを見たい場合はピッチ表示が便利です。両方を表示して、数値面とポジション配置を同時に確認することもできます。</p>
     <p class="review-note">表示結果は収録データと指定条件をもとにした編成候補です。試合での操作感、スキル発動、戦術相性など、データ化していない要素まで含めた絶対的な最強編成を保証するものではありません。</p>
@@ -936,6 +959,21 @@ function escapeHtml(str){
   document.querySelectorAll('[data-score-mode]').forEach(b=>b.addEventListener('click',()=>{if(scoreMode===b.dataset.scoreMode)return;scoreMode=b.dataset.scoreMode;updateScoreButtons();if($('comboSel')?.value)simulate();}));
   const getMode = ()=>"maxUpgrade";
   const getRank = ()=>$("rankSel")?.value || "";
+  const RANK_ORDER = ["虹","金","銀","銅"];
+  const rankOrder = r=>{const i=RANK_ORDER.indexOf(String(r??"").trim());return i<0?RANK_ORDER.length:i;};
+  const isConditionless = c=>c?.requiredPlayers===0 && Array.isArray(c.combo_requirements) && c.combo_requirements.length===0;
+  function syncRankButtons(){
+    $("rankButtons").querySelectorAll("[data-rank]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.rank===getRank())));
+  }
+  function updateComboConditionHint(){
+    const el=$("comboConditionHint"),c=COMBOS.find(c=>String(c.comboId)===$("comboSel").value);
+    el.hidden=!c;el.classList.remove("warning");
+    if(!c){el.textContent="";return;}
+    const slots=SLOTS.filter(s=>String(s.comboId)===String(c.comboId));
+    const error=getComboDefinitionError(c,slots);
+    if(error){el.textContent="データ要確認："+error;el.classList.add("warning");}
+    else el.textContent=isConditionless(c)?"プレイスタイル・Lv指定なし（必要人数：0人）／全11枠が通常枠":"必須条件："+c.requiredPlayers+"人";
+  }
   const getPolicyFilter = ()=>$("policySel")?.value || "";
   const getFormationFilter = ()=>$("formationSel")?.value || "";
   const getNationality = ()=>$("nationalitySel")?.value || "";
@@ -1047,20 +1085,24 @@ function escapeHtml(str){
     return{base:n.base,policyGain:n.policyGain,comboGain:n.comboGain,gain:n.policyGain+n.comboGain,buffed:n.total};
   }
 
+  function numericOrNull(value){
+    if(value===null||value===undefined||typeof value==="boolean"||(typeof value==="string"&&!value.trim()))return null;
+    const n=Number(value);return Number.isFinite(n)?n:null;
+  }
   function formatInteger(value){
-    const n = Number(value);
+    const n = numericOrNull(value);
     return Number.isFinite(n) ? Math.round(n).toLocaleString("ja-JP") : "-";
   }
 
   function formatSignedInteger(value){
-    const n = Number(value);
+    const n = numericOrNull(value);
     if(!Number.isFinite(n)) return "-";
     const rounded = Math.round(n);
     return `${rounded >= 0 ? "+" : ""}${rounded.toLocaleString("ja-JP")}`;
   }
 
   function formatPercent(value){
-    const n = Number(value);
+    const n = numericOrNull(value);
     if(!Number.isFinite(n)) return "-";
     return Number.isInteger(n) ? String(n) : String(Math.round(n * 10) / 10);
   }
@@ -1074,7 +1116,7 @@ function escapeHtml(str){
     let positions = [];
 
     if(Array.isArray(raw)){
-      positions = raw;
+      positions = [...raw];
     }else if(typeof raw === "string" && raw.trim() !== ""){
       positions = raw.split(/[\/／,、\s]+/);
     }
@@ -1277,18 +1319,23 @@ function renderFormationValidity(){
   const v=free?LAST.validityB:LAST.validityA;
   if(!v){target.style.display="none";return;}
   target.className="formationValidity";
+  const conditionless=isConditionless(LAST.combo);
+  const conditionText=conditionless?"プレイスタイル・Lv指定なし（必要人数：0人）":`必須条件 ${v.matched}/${v.required}件`;
+  const legend=$("conditionLegend");
+  legend.textContent=conditionless?"プレイスタイル条件なし":"緑色＝コンボ条件一致";
+  legend.classList.toggle("noConditions",conditionless);
   if(v.definitionError){
     target.classList.add("invalid");
     target.textContent=`編成成立判定不可：${v.definitionError}。能力補正値は表示しません。元データを確認してください。`;
   }else if(!v.valid){
     target.classList.add("warn");
-    target.textContent=`編成未成立（${v.filled}/11人・必須条件 ${v.matched}/${v.required}件）。発動条件を満たさない編成に補正後の評価値は表示しません。`;
+    target.textContent=`編成未成立（${conditionText}）：${(free?LAST.solvedB:LAST.solvedA)?.reason||"11人の編成が成立しません"}。補正後の評価値は表示しません。`;
   }else if(free){
     target.classList.add("ok");
-    target.textContent=`編成成立（必須条件 ${v.matched}/${v.required}件）。ポリシー自由がランキングの基本条件です。同じ選手集合・モードなら同じ編成評価値になります。`;
+    target.textContent=`編成成立（11/11人・${conditionText}）。ポリシー自由がランキングの基本条件です。同じ選手集合・モードなら同じ編成評価値になります。`;
   }else{
     target.classList.add("ok");
-    target.textContent=`編成成立（11/11人・必須条件 ${v.matched}/${v.required}件一致）。ポリシー11人一致を制約にして評価しています。`;
+    target.textContent=`編成成立（11/11人・${conditionText}）。ポリシー11人一致を制約にして評価しています。`;
   }
   target.style.display="";
 }
@@ -1305,6 +1352,7 @@ function renderSummary(){
   const validity = getSelectedTeamMode()==="free" ? LAST.validityB : LAST.validityA;
   const preliminary = !validity?.valid;
   if(!metrics){
+    summary.innerHTML="";
     summary.style.display = "none";
     return;
   }
@@ -1346,7 +1394,7 @@ function renderSummary(){
       ${bonusLines.map(x=>`<span class="teamMetaChip">${esc(x)}</span>`).join("")}
     </div>
     <div class="comboEffectPanel">
-      <b>${esc(LAST.combo?.name || "フォーメーションコンボ")}</b> の${preliminary ? "仮の能力上昇" : "能力上昇"}を17項目へ反映
+      <b>${esc(LAST.combo?.name || "フォーメーションコンボ")}</b><span class="rankBadge" data-rank="${esc(LAST.combo?.rank||"")}">${esc(LAST.combo?.rank||"-")}</span> の${preliminary ? "仮の能力上昇" : "能力上昇"}を17項目へ反映
       <div class="comboEffectChips">${effectChips || `<span class="comboEffectChip">能力上昇なし</span>`}</div>
     </div>
   `;
@@ -1398,7 +1446,7 @@ function renderTable(){
       ? ` 条件内では${selectedMetrics.filledCount}/${LAST.slots.length}名まで編成できています。`
       : "";
     const omittedText = omitted > 0 ? ` 詳細ステータス未登録の${omitted}名は計算対象外です。` : "";
-    note.textContent = `※緑色の選手はフォーメーションコンボの発動条件一致。最大実数値＝17項目の詳細ステータス合計。各選手の各能力へ補正率を掛けて切り捨てた整数値を合算しています。有利対戦時の数値は試合画面の完全再現値ではありません。${partial}${omittedText}`;
+    note.textContent = `※${isConditionless(LAST.combo)?"プレイスタイル・Lv指定なしのため、必須条件選手の強調表示はありません。":"緑色の選手はフォーメーションコンボの発動条件一致。"}最大実数値＝17項目の詳細ステータス合計。各選手の各能力へ補正率を掛けて切り捨てた整数値を合算しています。有利対戦時の数値は試合画面の完全再現値ではありません。${partial}${omittedText}`;
   }
 }
 
@@ -1426,7 +1474,7 @@ function updateView(){
     note.style.display = has ? "" : "none";
   }
   if(summary){
-    summary.style.display = has ? "" : "none";
+    summary.style.display = has && getSelectedMetrics() ? "" : "none";
   }
 }
 
@@ -1505,6 +1553,7 @@ COMBOS  = (c||[]).filter(x=>x && x.comboId);
     $("formationSel").value=String(combo.formation||"");
     rebuildComboSelect();
     $("comboSel").value=comboId;
+    syncRankButtons();updateComboConditionHint();
     if($("comboSel").value!==comboId){setStatus("指定コンボを選択できませんでした。",true);return;}
     const mode=qs.get("mode");
     const playerMode=["all","available","favorite"].includes(mode)?mode:"all";
@@ -1552,15 +1601,7 @@ COMBOS  = (c||[]).filter(x=>x && x.comboId);
     const list = base
       .slice()
       .sort((a,b)=>{
-        // rank order: 金 > 銀 > 銅 > others
-        const order = (r)=>{
-          const s = String(r||"").trim();
-          if(s.includes("金")) return 0;
-          if(s.includes("銀")) return 1;
-          if(s.includes("銅")) return 2;
-          return 3;
-        };
-        const d = order(a.rank) - order(b.rank);
+        const d = rankOrder(a.rank) - rankOrder(b.rank);
         if(d!==0) return d;
         return String(a.name).localeCompare(String(b.name),"ja");
       });
@@ -1574,6 +1615,9 @@ COMBOS  = (c||[]).filter(x=>x && x.comboId);
 
     // add placeholder so empty state is obvious
     sel.innerHTML = `<option value="">（選択してください）</option>` + opts;
+    updateComboConditionHint();
+    LAST=null;updateView();
+    if(SLOTS.length) setStatus("");
 
     if(!list.length){
       setStatus("コンボが見つかりません（combos.json を確認してください）", true);
@@ -1615,8 +1659,20 @@ COMBOS  = (c||[]).filter(x=>x && x.comboId);
     if(slots.length!==11||new Set(slots.map(s=>String(s.slotNo))).size!==11){
       return "フォーメーション配置が11枠で定義されていません";
     }
+    if(!Array.isArray(combo.combo_requirements)||!Number.isInteger(combo.requiredPlayers)||combo.requiredPlayers<0||combo.requiredPlayers!==combo.combo_requirements.length){
+      return "必要人数と発動条件データが一致していません";
+    }
+    if(isConditionless(combo)&&slots.some(s=>s.conditionNo===null||s.conditionNo===undefined||s.conditionNo===""||Number(s.conditionNo)!==0)){
+      return "条件なしコンボの配置条件番号が0で統一されていません";
+    }
+    if(!Array.isArray(combo.effects)||!combo.effects.length)return "能力効果が未登録です";
     const slotByNo=new Map(slots.map(s=>[String(s.slotNo),s]));
-    for(const req of (combo.combo_requirements||[])){
+    const seenReqs=new Set();
+    for(const req of combo.combo_requirements){
+      if(!req||!String(req.playStyle??"").trim()||![1,2,3].includes(Number(req.playStyleLv)))return "必須プレイスタイル・Lvが未登録です";
+      const key=String(req.slotNo??req.slot_no??"");
+      if(seenReqs.has(key))return "必須条件の配置枠が重複しています";
+      seenReqs.add(key);
       const sn=req.slotNo??req.slot_no;
       if(sn===null||sn===undefined||sn===""||!slotByNo.has(String(sn))){
         return `必須条件のスロット番号が無効です：${sn??"未設定"}`;
@@ -1721,13 +1777,7 @@ function comboHasPolicy(combo, policy){
 
   function rebuildRankPolicySelect(){
     const ranks = Array.from(new Set((COMBOS||[]).map(c=>String(c.rank||"").trim()).filter(Boolean)));
-    const order = (r)=>{
-      if(r.includes("金")) return 0;
-      if(r.includes("銀")) return 1;
-      if(r.includes("銅")) return 2;
-      return 3;
-    };
-    ranks.sort((a,b)=>{ const d=order(a)-order(b); return d!==0?d:a.localeCompare(b,"ja"); });
+    ranks.sort((a,b)=>{ const d=rankOrder(a)-rankOrder(b); return d!==0?d:a.localeCompare(b,"ja"); });
 
     const policies = Array.from(new Set((COMBOS||[]).flatMap(c=>{
       const cps=c.combo_policys;
@@ -1741,6 +1791,14 @@ function comboHasPolicy(combo, policy){
     const polSel = $("policySel");
     if(rankSel){
       rankSel.innerHTML = `<option value="">（全て）</option>` + ranks.map(r=>`<option value="${esc(r)}">${esc(r)}</option>`).join("");
+      const displayRanks=["",...RANK_ORDER,...ranks.filter(r=>!RANK_ORDER.includes(r))];
+      $("rankButtons").innerHTML=displayRanks.map(r=>`<button type="button" class="rankBtn" data-rank="${esc(r)}" aria-pressed="${r===""}" ${r&&!ranks.includes(r)?'disabled title="登録コンボなし"':''}>${esc(r||"すべて")}</button>`).join("");
+      $("rankButtons").querySelectorAll("[data-rank]").forEach(b=>b.addEventListener("click",()=>{
+        if(rankSel.value===b.dataset.rank)return;
+        rankSel.value=b.dataset.rank;
+        rankSel.dispatchEvent(new Event("change"));
+      }));
+      syncRankButtons();
     }
     if(polSel){
       polSel.innerHTML = `<option value="">（全て）</option>` + policies.map(p=>`<option value="${esc(p)}">${esc(p)}</option>`).join("");
@@ -1749,6 +1807,7 @@ function comboHasPolicy(combo, policy){
     rebuildFormationSelect();
 
     const handlePrimaryFilterChange = ()=>{
+      syncRankButtons();
       rebuildFormationSelect();
       rebuildComboSelect();
     };
@@ -2210,12 +2269,13 @@ function simulate(){
 
   const forcedPolicy = Array.isArray(combo.combo_policys) ? combo.combo_policys[0] : (combo.combo_policys || "");
   const definitionError = getComboDefinitionError(combo, slots);
+  if(definitionError){LAST=null;updateView();setStatus("編成判定不可："+definitionError,true);return;}
   const reqMap = buildRequirementMap(combo, slots);
 
-  const scopedPlayers = getSimulationPlayers();
+  const scopedPlayers = getSimulationPlayers().filter(p=>(!requiredNationality||getPlayerNationality(p)===requiredNationality)&&(!requiredAcq||String(p.acquisitionPlace??"")===requiredAcq));
   const filterMode = getPlayerFilterMode();
   if(!scopedPlayers.length){
-    const msg = filterMode === "available"
+    const msg = (requiredNationality||requiredAcq) ? "指定された国籍・入手場所・表示選手の条件に一致するSP選手が見つかりません。" : filterMode === "available"
       ? "入手可能SP選手が見つかりません。players.json の available を確認してください。"
       : (filterMode === "favorite"
         ? "お気に入りSP選手が見つかりません。選手図鑑などでお気に入り登録してください。"
@@ -2228,9 +2288,12 @@ function simulate(){
 
   // 最大実数値は17項目がすべて登録済みの選手だけを対象にする。
   // maxUpgradeで穴埋めすると異なる尺度が混在するため行わない。
-  const simulationPlayers = scopedPlayers.filter(hasCompleteDetailStats);
-  const omittedCount = scopedPlayers.length - simulationPlayers.length;
-  if(!simulationPlayers.length){
+  const optimizer=window.SakaTeamOptimizer;
+  if(!optimizer){LAST=null;updateView();setStatus('team_optimizer.js が読み込めません。',true);return;}
+  const pool=optimizer.preparePlayers(scopedPlayers);
+  const preparedIds=new Set(pool.map(p=>p._id));
+  const omittedCount = new Set(scopedPlayers.map(getPlayerId).filter(id=>!preparedIds.has(id))).size;
+  if(!pool.length){
     setStatus("選択条件内の選手に17項目の詳細ステータス登録がありません。players.json を確認してください。", true);
     LAST = null;
     updateView();
@@ -2252,10 +2315,9 @@ function simulate(){
 
   // 2つのHTMLとランキング生成が利用する共通エンジン。
   // 不成立時は架空の能力値を表示しない（部分編成へのフォメコン補正は禁止）。
-  const optimizer=window.SakaTeamOptimizer;
-  if(!optimizer){LAST=null;updateView();setStatus('team_optimizer.js が読み込めません。',true);return;}
-  const pool=optimizer.preparePlayers(scopedPlayers);
-  const optSlots=slots.map(x=>({slotNo:Number(x.slotNo),position:String(x.position),x:Number(x.x),y:Number(x.y)}));
+  const optSlots=slots.map(x=>({slotNo:Number(x.slotNo),position:String(x.position).trim().toUpperCase(),x:Number(x.x),y:Number(x.y)}));
+  const engineError=optimizer.validate(combo,optSlots).error;
+  if(engineError){LAST=null;updateView();setStatus("編成判定不可："+engineError,true);return;}
   const options={mode:getScoreMode(),nationality:requiredNationality,acquisition:requiredAcq};
   const solvedA=optimizer.solve(combo,optSlots,pool,{...options,dye:true});
   const solvedB=optimizer.solve(combo,optSlots,pool,{...options,dye:false});
@@ -2265,10 +2327,10 @@ function simulate(){
     if(!result.formed)return{picks,metrics:null};
     const nationalityCounts=new Map();for(const row of result.players){nationalityCounts.set(row.nationality,(nationalityCounts.get(row.nationality)||0)+1);}
     const detailBySlot=new Map(result.players.map(row=>[String(row.slotNo),{
-      maxUpgrade:Number(PLAYER_MAP.get(row.playerId)?.maxUpgrade)||0,baseReal:row.baseReal,
+      maxUpgrade:numericOrNull(PLAYER_MAP.get(row.playerId)?.maxUpgrade),baseReal:row.baseReal,
       policyGain:row.policyGain,comboGain:row.buffGain,buffGain:row.policyGain+row.buffGain,buffedReal:row.buffedReal
     }]));
-    const metrics={nationalityCounts,totalMaxUpgrade:picks.reduce((n,x)=>n+(Number(x.player?.maxUpgrade)||0),0),
+    const metrics={nationalityCounts,totalMaxUpgrade:picks.some(x=>numericOrNull(x.player?.maxUpgrade)===null)?null:picks.reduce((n,x)=>n+numericOrNull(x.player?.maxUpgrade),0),
       totalBaseReal:result.baseReal,totalPolicyGain:result.policyGain,totalComboGain:result.buffGain,
       totalBuffGain:result.policyGain+result.buffGain,totalBuffedReal:result.buffedReal,
       advantageRate:result.advantageRate,advantageGain:result.advantageGain,advantageReal:result.advantageReal,
@@ -2335,7 +2397,7 @@ function openModal(){
   modalBack.setAttribute("aria-hidden","false");
 }
 function makeRow(k,v){
-  return `<div class="mLine"><span class="mKey">${esc(k)}</span><span class="mVal">${esc(v||"-")}</span></div>`;
+  return `<div class="mLine"><span class="mKey">${esc(k)}</span><span class="mVal">${esc(v??"-")}</span></div>`;
 }
 function showPlayerDetailById(pid){
   const p = PLAYER_MAP.get(String(pid));
@@ -2428,11 +2490,14 @@ document.querySelectorAll('input[name="playerFilter"]').forEach(el=>{
     scoreMode="normal";updateScoreButtons();
     if(allPlayers) allPlayers.checked = true;
 
+    LAST=null;syncRankButtons();updateComboConditionHint();
     updateView();
     setStatus("");
   }
 
   // events
+  $("comboSel").addEventListener("change",()=>{LAST=null;updateComboConditionHint();updateView();if(SLOTS.length)setStatus("");});
+  ["nationalitySel","acqSel"].forEach(id=>$(id).addEventListener("change",()=>{LAST=null;updateView();if(SLOTS.length)setStatus("");}));
   $("btnSim").addEventListener("click", simulate);
   $("btnReset").addEventListener("click", resetSelections);
   

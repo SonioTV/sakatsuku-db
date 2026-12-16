@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-<title>選手図鑑｜SP選手データ・入手方法・プレイスタイル検索｜サカつく2026攻略DB</title>
-  <meta name="description" content="サカつく2026の選手図鑑。選手名、国籍、レアリティ、ポリシー、適性ポジション、プレイスタイルLv、入手方法・入手場所・入手可否などで絞り込みできます。">
+<title>選手図鑑｜SP選手データ・入手方法・プレイスタイル検索｜サカつく2027攻略DB</title>
+  <meta name="description" content="サカつく2027の選手図鑑。選手名、国籍、レアリティ、ポリシー、適性ポジション、プレイスタイルLv、入手方法・入手場所・入手可否などで絞り込みできます。">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <link rel="canonical" href="https://sakatsuku2026-db.com/player_catalog.html">
-  <meta property="og:title" content="選手図鑑｜SP選手データ・入手方法・プレイスタイル検索｜サカつく2026攻略DB">
-  <meta property="og:description" content="サカつく2026の選手図鑑。選手名、国籍、レアリティ、ポリシー、適性ポジション、プレイスタイルLv、入手方法・入手場所・入手可否などで絞り込みできます。">
+  <meta property="og:title" content="選手図鑑｜SP選手データ・入手方法・プレイスタイル検索｜サカつく2027攻略DB">
+  <meta property="og:description" content="サカつく2027の選手図鑑。選手名、国籍、レアリティ、ポリシー、適性ポジション、プレイスタイルLv、入手方法・入手場所・入手可否などで絞り込みできます。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sakatsuku2026-db.com/player_catalog.html">
   <meta name="twitter:card" content="summary">
@@ -99,6 +99,7 @@
     display:grid;
     gap:10px;
   }
+  .ctrlGrid > div{ min-width:0; }
   .ctrlGrid label{
     font-weight:900;
     font-size:14px;
@@ -589,7 +590,7 @@
     .stat{ padding:7px 4px 6px; border-radius:11px; }
     .stat .k{ font-size:10px; margin-bottom:3px; }
     .stat .v{ font-size:14px; }
-    .meta{ grid-template-columns: 62px 1fr; gap:5px 5px; font-size:9px; line-height:1.45; }
+    .meta{ grid-template-columns: 62px minmax(0,1fr); gap:5px 5px; font-size:9px; line-height:1.45; }
     .chipRow{ margin-top:8px; gap:4px; }
     .chip{ font-size:10px; padding:3px 6px; }
     .mKey{ min-width:110px; display:block; margin-bottom:2px; }
@@ -601,7 +602,8 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap:9px;
     }
-    .ctrlGrid label{
+    .ctrlGrid > div{ min-width:0; }
+  .ctrlGrid label{
       font-size:12px;
       margin:1px 0 3px;
       line-height:1.25;
@@ -765,7 +767,7 @@
 <section class="review-content-shell" aria-labelledby="catalog-guide-title">
   <div class="review-content">
     <h2 id="catalog-guide-title">選手図鑑で確認できる情報</h2>
-    <p>選手図鑑は、サカつく2026の登録選手を一覧で確認し、複数の条件を組み合わせて目的の選手を探すためのデータベースです。名前だけでなく、国籍・レアリティ・入手方法・入手場所・入手可否・ポリシー・プレイスタイル・プレイスタイルLv・適性ポジションから絞り込めます。</p>
+    <p>選手図鑑は、サカつく2027の登録選手を一覧で確認し、複数の条件を組み合わせて目的の選手を探すためのデータベースです。名前だけでなく、国籍・レアリティ・入手方法・入手場所・入手可否・ポリシー・プレイスタイル・プレイスタイルLv・適性ポジションから絞り込めます。</p>
     <h3>条件を組み合わせて候補を狭める</h3>
     <p>例えば「特定ポリシーのCF」「現在入手できるSP選手」「プレイスタイルLvⅢの選手」など、編成上の目的に合わせて検索できます。各絞り込みは他の選択条件と連動するため、候補が多い場合は国籍や入手場所まで指定すると探しやすくなります。</p>
     <h3>お気に入り登録を他のツールで再利用</h3>
@@ -786,9 +788,15 @@ const $ = (id)=>document.getElementById(id);
 const esc = (s)=>String(s ?? "").replace(/[&<>"']/g, m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 const normalize = (s)=>String(s ?? "").trim();
 const toNum = (v)=>{
+  if((typeof v !== "number" && typeof v !== "string") || String(v).trim() === "") return null;
   const n = Number(v);
   return Number.isFinite(n) ? n : null;
 };
+
+function showOverall(v){
+  const n = toNum(v);
+  return n === null ? "-" : n;
+}
 
 function romanLv(n){
   const v = toNum(n);
@@ -845,12 +853,67 @@ function uniqueSorted(values){
   return [...new Set(values.map(normalize).filter(Boolean))]
     .sort((a,b)=>String(a).localeCompare(String(b), "ja"));
 }
+const PLAYSTYLE_GROUPS = [
+  {
+    "label": "FW系",
+    "styles": [
+      "ストライカー",
+      "ラインブレーカー",
+      "ポストプレーヤー",
+      "ワイドストライカー",
+      "サイドアタッカー",
+      "ドリブラー",
+      "ボックスストライカー",
+      "スペーススナッチャー",
+      "カットインシューター"
+    ]
+  },
+  {
+    "label": "MF系",
+    "styles": [
+      "アタッカー",
+      "パサー",
+      "セントラルMF",
+      "ハードマーカー",
+      "ナンバー10",
+      "ボックストゥボックス",
+      "チャンスメーカー"
+    ]
+  },
+  {
+    "label": "DE系",
+    "styles": [
+      "ストッパー",
+      "組立CB",
+      "スプリントCB",
+      "攻撃的FB",
+      "守備的FB",
+      "クリエイティブFB",
+      "ウィングバック"
+    ]
+  },
+  {
+    "label": "GK系",
+    "styles": [
+      "オーソドックスGK",
+      "スイーパーGK"
+    ]
+  }
+];
+const PLAYSTYLE_ORDER = PLAYSTYLE_GROUPS.flatMap(g=>g.styles);
 function fillSelect(selectEl, values, formatter=null){
   const first = selectEl.options.length ? selectEl.options[0].outerHTML : '<option value="">（指定なし）</option>';
-  selectEl.innerHTML = first + values.map(v=>{
-    const label = formatter ? formatter(v) : v;
-    return `<option value="${esc(v)}">${esc(label)}</option>`;
-  }).join("");
+  const option = v=>`<option value="${esc(v)}">${esc(formatter ? formatter(v) : v)}</option>`;
+  let options = values.map(option).join("");
+  if(selectEl.id === "fStyle"){
+    options = PLAYSTYLE_GROUPS.map(group=>{
+      const items = group.styles.filter(v=>values.includes(v));
+      return items.length ? `<optgroup label="${esc(group.label)}">${items.map(option).join("")}</optgroup>` : "";
+    }).join("");
+    const others = values.filter(v=>!PLAYSTYLE_ORDER.includes(v));
+    if(others.length) options += `<optgroup label="その他">${others.map(option).join("")}</optgroup>`;
+  }
+  selectEl.innerHTML = first + options;
 }
 function getPlayerCore(p){
   const name = normalize(pick(p, ["name","player_name"], ""));
@@ -1140,11 +1203,11 @@ function renderCatalog(list){
           <div class="stats">
             <div class="stat">
               <span class="k">初期総合力</span>
-              <span class="v">${p.overall !== "" ? esc(p.overall) : "-"}</span>
+              <span class="v">${esc(showOverall(p.overall))}</span>
             </div>
             <div class="stat">
               <span class="k">最大強化</span>
-              <span class="v">${p.maxUpgrade !== "" ? esc(p.maxUpgrade) : "-"}</span>
+              <span class="v">${esc(showOverall(p.maxUpgrade))}</span>
             </div>
           </div>
 
@@ -1217,8 +1280,8 @@ function openPlayerModal(p){
 
   const lines = [];
   lines.push(`<div class="mLine"><span class="mKey">レアリティ</span><span class="mVal">${esc(showRarity(p.rarity))}</span></div>`);
-  lines.push(`<div class="mLine"><span class="mKey">初期総合力</span><span class="mVal">${p.overall !== "" ? esc(p.overall) : "-"}</span></div>`);
-  lines.push(`<div class="mLine"><span class="mKey">最大強化</span><span class="mVal">${p.maxUpgrade !== "" ? esc(p.maxUpgrade) : "-"}</span></div>`);
+  lines.push(`<div class="mLine"><span class="mKey">初期総合力</span><span class="mVal">${esc(showOverall(p.overall))}</span></div>`);
+  lines.push(`<div class="mLine"><span class="mKey">最大強化</span><span class="mVal">${esc(showOverall(p.maxUpgrade))}</span></div>`);
   lines.push(`<div class="mLine"><span class="mKey">ポリシー</span><span class="mVal">${esc(p.policy || "-")}</span></div>`);
   lines.push(`<div class="mLine"><span class="mKey">プレイスタイル</span><span class="mVal">${esc(styleDisplay)}</span></div>`);
   lines.push(`<div class="mLine"><span class="mKey">適性ポジション</span><span class="mVal">${esc((p.suitablePositions || []).join(" / ") || "-")}</span></div>`);

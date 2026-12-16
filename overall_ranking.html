@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-  <title>サカつく2026最強選手ランキング｜総合力・実数値・能力別TOP10｜サカつく2026攻略DB</title>
-  <meta name="description" content="サカつく2026の最強選手を初期総合力・最大強化・実数値（詳細17項目の合計）・6カテゴリ・17項目のTOP10で比較。国籍・ポリシー・ポジションなどの条件別ランキングも確認できます。">
+  <title>サカつく2027最強選手ランキング｜総合力・実数値・能力別TOP10｜サカつく2027攻略DB</title>
+  <meta name="description" content="サカつく2027の最強選手を初期総合力・最大強化・実数値（詳細17項目の合計）・6カテゴリ・17項目のTOP10で比較。国籍・ポリシー・ポジションなどの条件別ランキングも確認できます。">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <link rel="canonical" href="https://sakatsuku2026-db.com/overall_ranking.html">
-  <meta property="og:title" content="サカつく2026最強選手ランキング｜総合力・実数値・能力別TOP10｜サカつく2026攻略DB">
-  <meta property="og:description" content="サカつく2026の最強選手を初期総合力・最大強化・実数値（詳細17項目の合計）・6カテゴリ・17項目のTOP10で比較。国籍・ポリシー・ポジションなどの条件別ランキングも確認できます。">
+  <meta property="og:title" content="サカつく2027最強選手ランキング｜総合力・実数値・能力別TOP10｜サカつく2027攻略DB">
+  <meta property="og:description" content="サカつく2027の最強選手を初期総合力・最大強化・実数値（詳細17項目の合計）・6カテゴリ・17項目のTOP10で比較。国籍・ポリシー・ポジションなどの条件別ランキングも確認できます。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sakatsuku2026-db.com/overall_ranking.html">
   <meta name="twitter:card" content="summary">
@@ -204,6 +204,11 @@
       .heroStats .stat{padding:10px}
       .stat .v{font-size:20px}
     }
+    /* ロスター3：長いプレイスタイル名も省略せず表示 */
+    #barsStyle .barRow{grid-template-columns:minmax(100px,1.2fr) minmax(0,1fr) 48px;}
+    #barsStyle .barName{white-space:normal;overflow-wrap:anywhere;line-height:1.35;}
+    .styleShareGroup+.styleShareGroup{margin-top:14px;}
+    .styleShareHeading{font-size:12px;font-weight:900;color:#41516a;border-bottom:1px solid var(--line);padding:3px 0;}
   </style>
 
 <style id="review-content-styles">
@@ -223,7 +228,7 @@
 
 </head>
 <body>
-  <div class="site-banner"><img src="img/title.png" alt="ソニオTVの サカつく攻略データベース" class="title-img" onerror="this.style.display='none'"></div>
+  <div class="site-banner"><img src="img/title.png" alt="ソニオTVの サカつく2027攻略データベース" class="title-img" onerror="this.style.display='none'"></div>
   <main class="wrap">
     <div class="topbar">
       <a class="backLink" href="index.html">← サイトに戻る</a>
@@ -231,8 +236,8 @@
     </div>
 
     <section class="hero">
-      <h1>サカつく2026 最強選手ランキング</h1>
-      <p>初期総合力・最大強化・実数値（詳細17項目の合計）に加え、6カテゴリと17項目の最強選手TOP10を比較できます。</p>
+      <h1>サカつく2027 最強選手ランキング</h1>
+      <p>初期総合力・最大強化・実数値（詳細17項目の合計）に加え、6カテゴリと17項目の最強選手TOP10を比較できます。未取得の数値は各ランキングの対象外です。</p>
       <div class="heroStats">
         <div class="stat"><div class="k">登録選手</div><div class="v" id="statTotal">-</div></div>
         <div class="stat"><div class="k">最高初期総合力</div><div class="v" id="statOverall">-</div></div>
@@ -252,7 +257,7 @@
       </section>
 
       <section id="max" class="card">
-        <div class="cardHead purple"><div><h2 class="cardTitle">最大強化 TOP10</h2><p class="cardNote">育成後の最大値。選手画像から直感的に比較できます</p></div><div class="metricPill">MAX</div></div>
+        <div class="cardHead purple"><div><h2 class="cardTitle">最大強化 TOP10</h2><p class="cardNote">育成後の最大値。数値登録済みの選手を比較します</p></div><div class="metricPill">MAX</div></div>
         <div class="cardBody"><div id="maxList" class="rankList"></div></div>
       </section>
 
@@ -305,7 +310,7 @@
       </section>
 
       <section id="share" class="card full">
-        <div class="cardHead orange"><div><h2 class="cardTitle">SP選手の割合</h2><p class="cardNote">登録データ内の構成比をバーで表示</p></div><div class="metricPill">SHARE</div></div>
+        <div class="cardHead orange"><div><h2 class="cardTitle">SP選手の割合</h2><p class="cardNote">登録SP選手全体に占める構成比（能力値未取得の選手も含む）</p></div><div class="metricPill">SHARE</div></div>
         <div class="cardBody"><div class="shareGrid"><div class="shareBox"><div class="shareTitle">ポリシー別</div><div id="barsPolicy"></div></div><div class="shareBox"><div class="shareTitle">プレイスタイル別</div><div id="barsStyle"></div></div><div class="shareBox"><div class="shareTitle">メイン適性ポジション別</div><div id="barsPos"></div></div></div></div>
       </section>
     </div>
@@ -329,7 +334,7 @@
     <h2 id="ranking-guide-title">最強選手ランキングの比較基準と使い方</h2>
     <p>このランキングページでは、登録選手を初期総合力・最大強化・実数値（詳細17項目の合計）・SHO・PAS・DRB・DEF・PHY・SPDの6カテゴリ・詳細17項目から比較できます。各ランキングはTOP10を表示し、選手カードから個別選手ページへ移動できます。</p>
     <h3>初期総合力と最大強化は目的で使い分ける</h3>
-    <p>初期総合力は、獲得直後からどれだけ戦力になりやすいかを見る指標です。最大強化は育成を進めたあとの到達値を比較するための指標なので、即戦力を探す場合と長期育成を前提にする場合で見るランキングを切り替えてください。</p>
+    <p>初期総合力は、獲得直後からどれだけ戦力になりやすいかを見る指標です。初期総合力・最大強化とも、数値未取得の選手はその項目のランキングから除外します。最大強化は育成を進めたあとの到達値を比較するための指標なので、即戦力を探す場合と長期育成を前提にする場合で見るランキングを切り替えてください。</p>
     <h3>実数値ランキングで詳細能力の合計を比較する</h3>
     <p>実数値は詳細17項目の数値を合算した指標です。欠損がある選手を0扱いで過小評価しないため、17項目すべてが登録された選手だけを対象にしています。最大強化総合力とは異なる評価軸であり、試合での強さを保証するものではありません。</p>
     <h3>6カテゴリ・17項目ランキングで得意分野を探す</h3>
@@ -348,11 +353,11 @@ let PLAYERS = [];
 let playerById = new Map();
 const $ = (id)=>document.getElementById(id);
 const esc = (s)=>String(s ?? "").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
-const num = (v)=>Number.isFinite(Number(v)) ? Number(v) : 0;
-const fmt = (v)=>Number.isFinite(Number(v)) ? Number(v).toLocaleString("ja-JP") : "-";
+const num = (v)=>finiteStat(v) ?? 0; // 同点時の従来の補助ソート用
+const fmt = (v)=>{const n=finiteStat(v);return n===null ? "-" : n.toLocaleString("ja-JP");};
 const getId = (p)=>p.player_id || p.playerId || p.id || "";
 const romanLv = (v)=>{const n=Number(v);return ["","Ⅰ","Ⅱ","Ⅲ","Ⅳ","Ⅴ","Ⅵ","Ⅶ","Ⅷ","Ⅸ","Ⅹ"][n] || (n?String(n):"")};
-const topBy = (key, n=10)=>[...PLAYERS].filter(p=>num(p[key])>0).sort((a,b)=>num(b[key])-num(a[key])).slice(0,n);
+const topBy = (key, n=10)=>[...PLAYERS].filter(p=>isPositiveMetric(p[key])).sort((a,b)=>finiteStat(b[key])-finiteStat(a[key])).slice(0,n);
 function uniq(key){return [...new Set(PLAYERS.map(p=>p[key]).filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b),"ja"));}
 function tag(txt, cls=""){ return `<span class="tag ${cls}">${esc(txt || "-")}</span>`; }
 function playerImage(p){ const id=getId(p); return id ? `img/players/${id}.png` : ""; }
@@ -415,10 +420,11 @@ const STATUS_SCHEMA = {
 const STATUS_CATEGORIES = Object.keys(STATUS_SCHEMA);
 
 function finiteStat(v){
-  if(v===null || v===undefined || v==="") return null;
+  if((typeof v!=="number" && typeof v!=="string") || (typeof v==="string" && !v.trim())) return null;
   const n=Number(v);
   return Number.isFinite(n) ? n : null;
 }
+function isPositiveMetric(v){const n=finiteStat(v);return n!==null && n>0;}
 function getStatusValue(p, category, key){
   return finiteStat(p?.stats?.[category]?.[key]);
 }
@@ -460,8 +466,8 @@ async function loadPlayers(){
 }
 function renderStats(){
   $("statTotal").textContent = PLAYERS.length.toLocaleString("ja-JP");
-  $("statOverall").textContent = fmt(Math.max(...PLAYERS.map(p=>num(p.overall))));
-  $("statMax").textContent = fmt(Math.max(...PLAYERS.map(p=>num(p.maxUpgrade))));
+  $("statOverall").textContent = fmt(topBy("overall",1)[0]?.overall);
+  $("statMax").textContent = fmt(topBy("maxUpgrade",1)[0]?.maxUpgrade);
   $("statSp").textContent = PLAYERS.filter(p=>p.category === "SP選手").length.toLocaleString("ja-JP");
 }
 function rankHtmlValue(p, i, value, label, context={}){
@@ -480,8 +486,8 @@ function rankHtmlValue(p, i, value, label, context={}){
 function rankHtml(p, i, key, label, context={}){ return rankHtmlValue(p,i,p[key],label,context); }
 function bindCards(root){ /* 個別選手ページへの通常リンクを使用 */ }
 function renderRankings(){
-  $("overallList").innerHTML = topBy("overall",10).map((p,i)=>rankHtml(p,i,"overall","初期",{section:"overall"})).join("");
-  $("maxList").innerHTML = topBy("maxUpgrade",10).map((p,i)=>rankHtml(p,i,"maxUpgrade","最大",{section:"max"})).join("");
+  $("overallList").innerHTML = topBy("overall",10).map((p,i)=>rankHtml(p,i,"overall","初期",{section:"overall"})).join("") || `<div class="empty">初期総合力が登録された選手がいません</div>`;
+  $("maxList").innerHTML = topBy("maxUpgrade",10).map((p,i)=>rankHtml(p,i,"maxUpgrade","最大",{section:"max"})).join("") || `<div class="empty">最大強化が登録された選手がいません</div>`;
   const realRows=topByGetter(getRealTotal,10);
   $("realRankList").innerHTML = realRows.length
     ? realRows.map((x,i)=>rankHtmlValue(x.p,i,x.value,"実数値",{section:"filter",metric:"realTotal"})).join("")
@@ -542,6 +548,55 @@ function facetUniq(values){
     .sort((a,b)=>String(a).localeCompare(String(b),"ja",{numeric:true}));
 }
 
+const PLAYSTYLE_GROUPS = [
+  {
+    "label": "FW系",
+    "styles": [
+      "ストライカー",
+      "ラインブレーカー",
+      "ポストプレーヤー",
+      "ワイドストライカー",
+      "サイドアタッカー",
+      "ドリブラー",
+      "ボックスストライカー",
+      "スペーススナッチャー",
+      "カットインシューター"
+    ]
+  },
+  {
+    "label": "MF系",
+    "styles": [
+      "アタッカー",
+      "パサー",
+      "セントラルMF",
+      "ハードマーカー",
+      "ナンバー10",
+      "ボックストゥボックス",
+      "チャンスメーカー"
+    ]
+  },
+  {
+    "label": "DE系",
+    "styles": [
+      "ストッパー",
+      "組立CB",
+      "スプリントCB",
+      "攻撃的FB",
+      "守備的FB",
+      "クリエイティブFB",
+      "ウィングバック"
+    ]
+  },
+  {
+    "label": "GK系",
+    "styles": [
+      "オーソドックスGK",
+      "スイーパーGK"
+    ]
+  }
+];
+const PLAYSTYLE_ORDER = PLAYSTYLE_GROUPS.flatMap(g=>g.styles);
+
 const FACETS = [
   {id:"fNationality", label:"国籍", values:p=>[p.nationality]},
   {id:"fRarity", label:"レアリティ", values:p=>[p.rarity], formatter:v=>String(v).includes("★") ? v : (Number.isFinite(Number(v)) ? `★${Number(v)}` : v)},
@@ -572,7 +627,17 @@ function matchesAllFacets(p, state, exceptId=""){
 function setFacetOptions(facet, items, selectedValue){
   const sel=$(facet.id);
   const formatter=facet.formatter || (v=>v);
-  sel.innerHTML=`<option value="">${facet.label}</option>` + items.map(v=>`<option value="${esc(v)}">${esc(formatter(v))}</option>`).join("");
+  const option=v=>`<option value="${esc(v)}">${esc(formatter(v))}</option>`;
+  let options=items.map(option).join("");
+  if(facet.id==="fStyle"){
+    options=PLAYSTYLE_GROUPS.map(g=>{
+      const group=g.styles.filter(v=>items.includes(v));
+      return group.length?`<optgroup label="${esc(g.label)}">${group.map(option).join("")}</optgroup>`:"";
+    }).join("");
+    const others=items.filter(v=>!PLAYSTYLE_ORDER.includes(v));
+    if(others.length) options+=`<optgroup label="その他">${others.map(option).join("")}</optgroup>`;
+  }
+  sel.innerHTML=`<option value="">${facet.label}</option>` + options;
   sel.value = selectedValue && items.includes(selectedValue) ? selectedValue : "";
 }
 
@@ -649,15 +714,26 @@ function renderFiltered(){
   $("filteredList").innerHTML=arr.map((p,i)=>`<a class="miniCard" href="${esc(playerPageUrl(p,returnContext))}"><div class="miniRank">#${i+1}</div><div class="miniCardThumb">${playerThumbHtml(p,"miniCardThumbInner").replace('class="miniCardThumbInner"','class="miniCardThumbInner" style="height:68px;display:flex;align-items:center;justify-content:center"')}</div><div class="miniName">${esc(p.name)}</div><div class="miniScore">${fmt(getRankingValue(p,key))}</div><div class="miniMeta">${esc(p.rarity || "-")} / ${esc(getSuitablePositions(p).join("/") || "-")}<br>${esc(p.policy || "-")} / ${esc((p.playStyle || "-") + (p.playStyleLv ? " " + romanLv(p.playStyleLv) : ""))}</div></a>`).join("");
 }
 
-function renderBars(containerId, key, order=[]){
-  const m=new Map(); PLAYERS.forEach(p=>{const k=p[key]; if(k)m.set(k,(m.get(k)||0)+1);});
-  const total=PLAYERS.length||1;
+function renderBars(containerId, key, order=[], groups=[]){
+  const pool=PLAYERS.filter(p=>p.category === "SP選手");
+  const target=$(containerId);
+  if(!pool.length){target.innerHTML=`<div class="empty">登録SP選手がいません</div>`;return;}
+  const m=new Map(); let missing=0;
+  pool.forEach(p=>{const k=normalized(p[key]); if(k)m.set(k,(m.get(k)||0)+1);else missing++;});
+  const total=pool.length;
   const names=[...new Set([...order, ...m.keys()])].filter(Boolean).sort((a,b)=>{const ia=order.indexOf(a), ib=order.indexOf(b); if(ia>=0||ib>=0) return (ia<0?999:ia)-(ib<0?999:ib); return String(a).localeCompare(String(b),"ja");});
-  $(containerId).innerHTML=names.map(name=>{const pct=((m.get(name)||0)/total)*100;return `<div class="barRow"><div class="barName" title="${esc(name)}">${esc(name)}</div><div class="barTrack"><div class="barFill" style="width:${pct.toFixed(1)}%"></div></div><div class="barPct">${pct.toFixed(1)}%</div></div>`}).join("");
+  const bar=(name,count)=>{const pct=count/total*100;return `<div class="barRow" data-count="${count}"><div class="barName" title="${esc(name)}">${esc(name)}</div><div class="barTrack"><div class="barFill" style="width:${pct.toFixed(1)}%"></div></div><div class="barPct">${pct.toFixed(1)}%</div></div>`;};
+  let html;
+  if(groups.length){
+    html=groups.map(g=>`<div class="styleShareGroup"><div class="styleShareHeading">【${esc(g.label)}】</div>${g.styles.map(name=>bar(name,m.get(name)||0)).join("")}</div>`).join("");
+    const others=names.filter(name=>!order.includes(name));
+    if(others.length)html+=`<div class="styleShareGroup"><div class="styleShareHeading">【その他】</div>${others.map(name=>bar(name,m.get(name)||0)).join("")}</div>`;
+  }else html=names.map(name=>bar(name,m.get(name)||0)).join("");
+  target.innerHTML=html+(missing?bar("未取得",missing):"");
 }
 function renderShare(){
   renderBars("barsPolicy","policy",["ポゼッション","カウンター","ムービング","リアクション"]);
-  renderBars("barsStyle","playStyle",["ストライカー","ラインブレーカー","ポストプレーヤー","ワイドストライカー","サイドアタッカー","ドリブラー","アタッカー","パサー","セントラルMF","ハードマーカー","ストッパー","組立CB","スプリントCB","攻撃的FB","守備的FB","クリエイティブFB","オーソドックスGK","スイーパーGK"]);
+  renderBars("barsStyle","playStyle",PLAYSTYLE_ORDER,PLAYSTYLE_GROUPS);
   renderBars("barsPos","mainPosition",["CF","LW","RW","AM","LM","RM","DM","CB","LB","RB","GK"]);
 }
 function openModal(p){

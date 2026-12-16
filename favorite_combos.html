@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-<title>フォメコン診断｜お気に入り選手から発動コンボを逆引き｜サカつく2026攻略DB</title>
-  <meta name="description" content="選手図鑑でお気に入り登録した選手から、発動できるフォーメーションコンボを自動診断。あと1名で発動できるコンボと不足条件に合う候補選手も確認できます。">
+<title>フォメコン診断｜お気に入り選手から発動コンボを逆引き｜サカつく2027攻略DB</title>
+  <meta name="description" content="サカつく2027のフォメコン診断。お気に入り選手から発動条件を満たすコンボとあと1名の候補選手を確認。虹ランク・プレイスタイル条件なしのコンボにも対応。">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <link rel="canonical" href="https://sakatsuku2026-db.com/favorite_combos.html">
-  <meta property="og:title" content="フォメコン診断｜お気に入り選手から発動コンボを逆引き｜サカつく2026攻略DB">
-  <meta property="og:description" content="選手図鑑でお気に入り登録した選手から、発動できるフォーメーションコンボを自動診断。あと1名で発動できるコンボと不足条件に合う候補選手も確認できます。">
+  <meta property="og:title" content="フォメコン診断｜お気に入り選手から発動コンボを逆引き｜サカつく2027攻略DB">
+  <meta property="og:description" content="サカつく2027のフォメコン診断。お気に入り選手から発動条件を満たすコンボとあと1名の候補選手を確認。虹ランク・プレイスタイル条件なしのコンボにも対応。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sakatsuku2026-db.com/favorite_combos.html">
   <meta name="twitter:card" content="summary">
@@ -30,6 +30,7 @@
     --gold:#d2b451;
     --silver:#b7b7b7;
     --bronze:#c8894a;
+    --rainbow-rank:linear-gradient(135deg,#f5b6cb 0%,#ffe3a2 25%,#b7ead0 50%,#a8d5fa 75%,#d9b9f5 100%);
   }
   *{ box-sizing:border-box; }
   html{ scroll-behavior:smooth; }
@@ -72,10 +73,13 @@
     padding:10px 16px; font-weight:900; cursor:pointer; min-width:86px;
     box-shadow:0 8px 16px rgba(0,0,0,.06);
   }
-  .rankBtn.active{ color:#fff; border-color:#111; background:#111; }
-  .rankBtn[data-rank="金"].active{ background:var(--gold); color:#111; }
-  .rankBtn[data-rank="銀"].active{ background:#8e8e8e; color:#fff; }
-  .rankBtn[data-rank="銅"].active{ background:var(--bronze); color:#fff; }
+  /* ランク色は未選択時も維持し、選択中は黒枠で明示（トップページと同じ配色） */
+  .rankBtn[data-rank="虹"]{ background:var(--rainbow-rank); color:#242136; border-color:#9475b6; }
+  .rankBtn[data-rank="金"]{ background:linear-gradient(180deg,#f6df7b,#d2b451); color:#111; border-color:#a2872f; }
+  .rankBtn[data-rank="銀"]{ background:linear-gradient(180deg,#e9e9e9,#b7b7b7); color:#111; border-color:#8d8d8d; }
+  .rankBtn[data-rank="銅"]{ background:linear-gradient(180deg,#f0c39a,#c8894a); color:#111; border-color:#8a5a2d; }
+  .rankBtn.active{ border-color:#111; box-shadow:0 0 0 2px #111,0 8px 16px rgba(0,0,0,.10); }
+  .rankBtn[data-rank=""].active{ color:#fff; background:#111; }
   .sectionHead{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px; }
   .sectionTitle{ font-weight:900; font-size:22px; margin:0; }
   .sectionSub{ color:var(--muted); font-weight:800; line-height:1.6; margin:4px 0 0; }
@@ -86,6 +90,7 @@
     border:1px solid var(--line); border-left:7px solid var(--blue); border-radius:18px;
     background:#fff; padding:14px; box-shadow:0 8px 18px rgba(0,0,0,.05);
   }
+  .comboCard.rank-rainbow{ border-left-color:#9874c4; background:linear-gradient(135deg,#fff2f7,#fff8e5,#eefcf5,#eff5ff,#f7efff); }
   .comboCard.rank-gold{ border-left-color:var(--gold); background:#fff9e2; }
   .comboCard.rank-silver{ border-left-color:var(--silver); background:#f8f8f8; }
   .comboCard.rank-bronze{ border-left-color:var(--bronze); background:#fff3e7; }
@@ -144,6 +149,14 @@
     color:inherit;
   }
 
+  .noConditionInfo{margin-top:12px;padding:10px 12px;border:1px solid #b7cfe5;border-radius:12px;background:#f3f8ff;color:#173d64;font-size:13px;font-weight:800;line-height:1.6;overflow-wrap:anywhere}
+  .simulationLink{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;padding:8px 10px;border:1px solid #a9c8e8;border-radius:12px;background:#edf6ff;color:#0b5bd3;text-decoration:none;font-size:13px;font-weight:900;text-align:center}
+  .simulationLink:focus-visible,.rankBtn:focus-visible{outline:3px solid #155f80;outline-offset:2px}
+  .candidateNotice{margin:0 0 8px;color:#555;font-size:12px;font-weight:800;line-height:1.5}
+  .candidatePower.is-unknown{background:#f1f3f8;color:#555}
+  .candidate>div:first-child{min-width:0;overflow-wrap:anywhere}
+  .playerPageLink span{min-width:0;overflow-wrap:anywhere}
+  .comboCard{min-width:0;overflow-wrap:anywhere}
   .error{ background:#fff1f1; border-color:#ffd0d0; color:#9b1c1c; }
   .toTop{ position:fixed; right:16px; bottom:16px; z-index:999; border:none; border-radius:999px; background:var(--green); color:#fff; font-weight:900; padding:14px 16px; box-shadow:0 12px 20px rgba(0,0,0,.18); cursor:pointer; display:none; }
   .toTop.show{ display:block; }
@@ -152,7 +165,11 @@
     h1{ font-size:27px; }
     .sectionTitle{ font-size:20px; }
     .comboMeta{ grid-template-columns:78px 1fr; font-size:13px; }
-    .rankBtn{ flex:1 1 calc(50% - 10px); }
+    .rankFilter{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+    .rankBtn{min-width:0;min-height:44px;padding:8px 4px}
+    .rankBtn[data-rank=""]{grid-column:1/-1}
+    .candidatePower{padding:5px 6px}
+    .favoritePlayerChip,.memberChip{max-width:100%;min-width:0;overflow-wrap:anywhere}
   }
 </style>
 
@@ -182,7 +199,8 @@
   <h1>フォメコン診断</h1>
   <div class="note">
     選手図鑑でお気に入り登録した選手から、発動できるフォーメーションコンボを自動診断します。<br>
-    「あと1名で発動できるコンボ」では、不足条件に合う選手を総合力上位3名で表示します。
+    「あと1名で発動できるコンボ」では、不足条件に合う選手を最大3名表示します。<br>
+    プレイスタイル条件なしのコンボ（虹・金など）は独立して確認できます。
   </div>
 
   <div class="card hero">
@@ -199,10 +217,11 @@
       </div>
     </div>
     <div class="rankFilter" aria-label="コンボランク絞り込み">
-      <button type="button" class="rankBtn active" data-rank="">すべて</button>
-      <button type="button" class="rankBtn" data-rank="金">金</button>
-      <button type="button" class="rankBtn" data-rank="銀">銀</button>
-      <button type="button" class="rankBtn" data-rank="銅">銅</button>
+      <button type="button" class="rankBtn active" data-rank="" aria-pressed="true">すべて</button>
+      <button type="button" class="rankBtn" data-rank="虹" aria-pressed="false">虹</button>
+      <button type="button" class="rankBtn" data-rank="金" aria-pressed="false">金</button>
+      <button type="button" class="rankBtn" data-rank="銀" aria-pressed="false">銀</button>
+      <button type="button" class="rankBtn" data-rank="銅" aria-pressed="false">銅</button>
     </div>
   </div>
 
@@ -210,7 +229,7 @@
     <div class="sectionHead">
       <div>
         <h2 class="sectionTitle">お気に入り選手だけで発動できるコンボ</h2>
-        <div class="sectionSub">同じ選手を複数条件に重複使用しない形で判定します。</div>
+        <div class="sectionSub">同じ選手を複数条件に重複使用せず、必須選手の条件を判定します。11人の編成成立を保証するものではありません。</div>
       </div>
       <div class="countBadge" id="availableCount">0件</div>
     </div>
@@ -223,11 +242,24 @@
     <div class="sectionHead">
       <div>
         <h2 class="sectionTitle">あと1名で発動できるコンボ</h2>
-        <div class="sectionSub">不足している条件と、その条件に該当する総合力上位3名を表示します。</div>
+        <div class="sectionSub">不足条件に該当する選手を、ポジション適性・総合力・最大強化の順で最大3名表示します。能力値未取得の候補は順位付けしません。</div>
       </div>
       <div class="countBadge" id="oneAwayCount">0件</div>
     </div>
     <div id="oneAwayCombos" class="comboList">
+      <div class="empty">読み込み中です…</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="sectionHead">
+      <div>
+        <h2 class="sectionTitle">プレイスタイル条件なしのコンボ</h2>
+        <div class="sectionSub">ランクを問わず、必須選手0人・プレイスタイルとLvの指定なしのコンボを表示します。お気に入りの人数とは無関係な一覧で、11人の編成成立は判定していません。</div>
+      </div>
+      <div class="countBadge" id="noConditionCount">0件</div>
+    </div>
+    <div id="noConditionCombos" class="comboList">
       <div class="empty">読み込み中です…</div>
     </div>
   </div>
@@ -251,7 +283,9 @@
     <h2 id="favorite-combo-guide-title">フォメコン診断の仕組みと活用法</h2>
     <p>フォメコン診断は、選手図鑑でお気に入り登録した選手を「現在使いたい手持ち候補」として扱い、その組み合わせで発動条件を満たせるフォーメーションコンボを逆引きするツールです。選手を1人ずつ条件入力する手間を減らし、手持ち全体から編成の方向性を探せます。</p>
     <h3>「発動できる」と「あと1名」を分けて確認</h3>
-    <p>必要条件を満たしているコンボに加え、あと1名条件を満たせば発動できるコンボも確認できます。「あと1名」の場合は不足している条件に対応する選手候補を総合力上位から表示するため、次に補強したいポジションやプレイスタイルを探す材料になります。</p>
+    <p>必要条件を満たしているコンボに加え、あと1名条件を満たせば発動できるコンボも確認できます。「あと1名」の場合は不足している条件に対応する選手候補をポジション適性・総合力などから表示するため、次に補強したいポジションやプレイスタイルを探す材料になります。</p>
+    <h3>プレイスタイル条件なしのコンボ</h3>
+    <p>虹ランクや一部の金ランクなど、プレイスタイル・Lvの指定がなく必須人数が0人のコンボは別枠で表示します。お気に入りが未登録でも確認できますが、実際に11人を配置できるかは最強チームシミュレーションで確認してください。</p>
     <h3>お気に入りはブラウザ内に保存</h3>
     <p>お気に入り情報は選手図鑑と共通のブラウザ保存領域を利用します。選手図鑑で登録内容を変更したあと、このページを再読み込みすると最新のお気に入りを使って再診断できます。</p>
     <h3>ガチャや編成変更の前に使う</h3>
@@ -271,6 +305,7 @@ const $ = (id)=>document.getElementById(id);
 const esc = (s)=>String(s ?? "").replace(/[&<>"']/g, m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 const normalize = (s)=>String(s ?? "").trim();
 const toNum = (v)=>{
+  if(v == null || (typeof v !== "number" && typeof v !== "string") || String(v).trim() === "") return null;
   const n = Number(v);
   return Number.isFinite(n) ? n : null;
 };
@@ -358,6 +393,14 @@ function comboConditions(c){
   const v = comboField(c, ["combo_requirements","comboRequirements","requirements","reqs","conditions","conditionList"], []);
   return Array.isArray(v) ? v : [];
 }
+// 空配列を欠損と区別し、明示的な0人・空配列のみを条件なしとする。
+function isNoPlayStyleCombo(c){
+  const n = comboField(c, ["requiredPlayers","requiredCount","needCount","必要人数"], null);
+  const keys = ["combo_requirements","comboRequirements","requirements","reqs","conditions","conditionList"];
+  const key = keys.find(k=>c && Object.prototype.hasOwnProperty.call(c,k));
+  const raw = key === undefined ? null : c[key];
+  return (n === 0 || n === "0") && Array.isArray(raw) && raw.length === 0;
+}
 function comboPolicies(c){
   const v = comboField(c, ["combo_policys","comboPolicies","policies"], null);
   if(Array.isArray(v)) return v.map(normalize).filter(Boolean);
@@ -373,12 +416,14 @@ function comboPolicies(c){
 }
 function comboRank(c){
   const s = normalize(comboField(c, ["rank","ランク"], ""));
+  if(s.includes("虹")) return "虹";
   if(s.includes("金")) return "金";
   if(s.includes("銀")) return "銀";
   if(s.includes("銅")) return "銅";
   return s;
 }
 function comboRankClass(rank){
+  if(rank === "虹") return "rank-rainbow";
   if(rank === "金") return "rank-gold";
   if(rank === "銀") return "rank-silver";
   if(rank === "銅") return "rank-bronze";
@@ -434,13 +479,13 @@ function comparePlayersForCondition(a, b, cond){
 
   const ac = getPlayerCore(a);
   const bc = getPlayerCore(b);
-  const ao = Number(ac.overall) || 0;
-  const bo = Number(bc.overall) || 0;
-  if(bo !== ao) return bo - ao;
+  const ao = toNum(ac.overall);
+  const bo = toNum(bc.overall);
+  if(ao !== bo) return ao === null ? 1 : bo === null ? -1 : bo - ao;
 
-  const au = Number(ac.maxUpgrade) || 0;
-  const bu = Number(bc.maxUpgrade) || 0;
-  if(bu !== au) return bu - au;
+  const au = toNum(ac.maxUpgrade);
+  const bu = toNum(bc.maxUpgrade);
+  if(au !== bu) return au === null ? 1 : bu === null ? -1 : bu - au;
 
   const nameCompare = normalize(ac.name).localeCompare(normalize(bc.name), "ja");
   if(nameCompare !== 0) return nameCompare;
@@ -490,7 +535,7 @@ function loadFavoritePlayerIds(){
   }
 }
 function sortCombos(list){
-  const rankScore = {"金":3,"銀":2,"銅":1};
+  const rankScore = {"虹":4,"金":3,"銀":2,"銅":1};
   return list.sort((a,b)=>{
     const ar = rankScore[comboRank(a.combo)] || 0;
     const br = rankScore[comboRank(b.combo)] || 0;
@@ -507,8 +552,13 @@ function buildDiagnostics(){
   const favPlayers = PLAYERS.filter(p => favoritePlayerIds.has(getPlayerCore(p).playerId));
   const available = [];
   const oneAway = [];
+  const noCondition = [];
 
   for(const combo of getRankFilteredCombos()){
+    if(isNoPlayStyleCombo(combo)){
+      noCondition.push({combo});
+      continue;
+    }
     const conds = comboConditions(combo);
     if(!conds.length) continue;
     const full = findAssignment(combo, favPlayers);
@@ -523,24 +573,28 @@ function buildDiagnostics(){
       const partial = findAssignment(combo, favPlayers, missingIndex);
       if(!partial) continue;
       const usedIds = new Set(partial.filter(Boolean).map(p=>getPlayerCore(p).playerId));
-      const candidates = PLAYERS
+      const matching = PLAYERS
         .filter(p => {
           const id = getPlayerCore(p).playerId;
           if(!id || favoritePlayerIds.has(id) || usedIds.has(id)) return false;
           return playerSatisfiesComboCondition(p, conds[missingIndex], policies);
-        })
-        .sort((a,b)=>comparePlayersForCondition(a, b, conds[missingIndex]))
-        .slice(0,3);
+        });
+      // 未取得の総合力は順位付けに使用しない。条件適合のみ確認できた候補も、
+      // 数値取得済み候補が皆無の場合には参考として表示する。
+      const known = matching.filter(p=>toNum(getPlayerCore(p).overall) !== null);
+      const candidates = known.length
+        ? known.sort((a,b)=>comparePlayersForCondition(a, b, conds[missingIndex])).slice(0,3)
+        : matching.slice().sort((a,b)=>getPlayerCore(a).playerId.localeCompare(getPlayerCore(b).playerId,"ja",{numeric:true})).slice(0,3);
       if(candidates.length){
-        const score = Number(getPlayerCore(candidates[0]).overall) || 0;
-        if(!best || score > best.score){
+        const score = toNum(getPlayerCore(candidates[0]).overall);
+        if(!best || (score !== null && (best.score === null || score > best.score))){
           best = { combo, assignment: partial, missingIndex, candidates, score };
         }
       }
     }
     if(best) oneAway.push(best);
   }
-  return { available: sortCombos(available), oneAway: sortCombos(oneAway), favPlayers };
+  return { available: sortCombos(available), oneAway: sortCombos(oneAway), noCondition: sortCombos(noCondition), favPlayers };
 }
 function comboBaseHtml(combo){
   const name = comboField(combo, ["name","comboName","formationName","title"], "名称なし");
@@ -595,6 +649,7 @@ function renderOneAway(list){
       const pos = normalize(comboField(cond, ["position","pos","ポジション"], core.mainPosition || "-"));
       return `<span class="memberChip">${esc(pos)}：${playerPageLink(core, core.name || core.playerId || "選手")}</span>`;
     }).filter(Boolean).join("");
+    const unknownOnly = candidates.every(p=>toNum(getPlayerCore(p).overall) === null);
     const candidateHtml = candidates.map(p=>{
       const core = getPlayerCore(p);
       const lv = romanLv(core.playStyleLv);
@@ -607,7 +662,7 @@ function renderOneAway(list){
               入手場所：${esc(core.acquisitionPlace || "-")}
             </div>
           </div>
-          <div class="candidatePower">総合力 ${esc(core.overall || "-")}</div>
+          <div class="candidatePower${toNum(core.overall) === null ? " is-unknown" : ""}">総合力 ${esc(toNum(core.overall) === null ? "未取得" : core.overall)}</div>
         </div>`;
     }).join("");
     return `
@@ -622,8 +677,34 @@ function renderOneAway(list){
         <div class="memberList">${members}</div>
         <div class="missingBox">
           <div class="missingTitle">不足条件：${esc(conditionText(cond))}</div>
+          ${unknownOnly ? '<div class="candidateNotice">総合力取得済みの候補がいないため、条件に合う未取得選手を参考表示します（順位なし・最大3名）。</div>' : ""}
           <div class="candidateList">${candidateHtml}</div>
         </div>
+      </article>`;
+  }).join("");
+}
+function renderNoCondition(list){
+  $("noConditionCount").textContent = `${list.length}件`;
+  const root = $("noConditionCombos");
+  if(!list.length){
+    root.innerHTML = `<div class="empty">選択中のランクにプレイスタイル条件なしのコンボはありません。</div>`;
+    return;
+  }
+  root.innerHTML = list.map(({combo})=>{
+    const base = comboBaseHtml(combo);
+    const id = normalize(comboField(combo,["comboId","combo_id","id","ID"],""));
+    const href = id ? `strongest_team_simulation.html?combo=${encodeURIComponent(id)}` : "strongest_team_simulation.html";
+    return `
+      <article class="comboCard ${esc(comboRankClass(base.rank))}">
+        <div class="comboName">${comboPageLink(combo, base.name)}</div>
+        <div class="comboMeta">
+          <div class="k">フォメ</div><div class="v">${esc(base.formation)}</div>
+          <div class="k">ランク</div><div class="v">${esc(base.rank)}</div>
+          <div class="k">ポリシー</div><div class="v">${esc(base.policies)}</div>
+          <div class="k">効果</div><div class="v">${esc(base.effect)}</div>
+        </div>
+        <div class="noConditionInfo">プレイスタイル・Lv指定なし（必要人数：0人）</div>
+        <a class="simulationLink" href="${esc(href)}">最強チームSimで編成を確認 →</a>
       </article>`;
   }).join("");
 }
@@ -641,24 +722,29 @@ function renderFavorites(favPlayers){
     .join("");
 }
 function renderAll(){
-  const { available, oneAway, favPlayers } = buildDiagnostics();
+  const { available, oneAway, noCondition, favPlayers } = buildDiagnostics();
   renderAvailable(available);
   renderOneAway(oneAway);
+  renderNoCondition(noCondition);
   renderFavorites(favPlayers);
 }
 function setError(message){
   $("availableCount").textContent = "読み込み失敗";
   $("oneAwayCount").textContent = "読み込み失敗";
+  $("noConditionCount").textContent = "読み込み失敗";
   const html = `<div class="empty error">${esc(message)}</div>`;
   $("availableCombos").innerHTML = html;
   $("oneAwayCombos").innerHTML = html;
+  $("noConditionCombos").innerHTML = html;
 }
 function setupRankButtons(){
   document.querySelectorAll(".rankBtn").forEach(btn=>{
     btn.addEventListener("click", ()=>{
       activeRank = btn.getAttribute("data-rank") || "";
-      document.querySelectorAll(".rankBtn").forEach(b=>b.classList.remove("active"));
-      btn.classList.add("active");
+      document.querySelectorAll(".rankBtn").forEach(b=>{
+        b.classList.toggle("active", b === btn);
+        b.setAttribute("aria-pressed", String(b === btn));
+      });
       renderAll();
     });
   });
@@ -674,7 +760,6 @@ function setupToTopButton(){
   btn.addEventListener("click", ()=>window.scrollTo({ top:0, behavior:"smooth" }));
 }
 async function init(){
-  setupRankButtons();
   setupToTopButton();
   favoritePlayerIds = loadFavoritePlayerIds();
   try{
@@ -689,6 +774,7 @@ async function init(){
     if(!Array.isArray(PLAYERS)) throw new Error("players.json の形式が不正です。");
     if(!Array.isArray(COMBOS)) throw new Error("combos.json の形式が不正です。");
     $("comboTotalCount").textContent = `コンボ：${COMBOS.length}件`;
+    setupRankButtons();
     renderAll();
   }catch(error){
     console.error(error);

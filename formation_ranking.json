@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "algorithmVersion": "team-optimizer-v2-20261028",
-  "sourceHash": "bcb4d7952fa9668fe854e69ae8c7dc5f9c199975ea9643de1b86910542197ade",
-  "generatedAt": "2026-12-14T17:01:39.991Z",
+  "sourceHash": "1cf2628f71324fc413a30ab73bf5c29f6a4303ed3cf63df7db7c3c85f844b8b4",
+  "generatedAt": "2026-12-16T09:17:56.779Z",
   "scoring": "per-stat-floor-policy5-combo-nation-and-favorable-match-count",
   "modes": {
     "all": {
