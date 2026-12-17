@@ -1611,6 +1611,10 @@
     font-size:11px;
   }
   .comparisonValue.is-missing{ color:#94a3b8; font-weight:800; }
+  /* 選手傾向：個別選手ページと同じ符号別配色（順位付けなし） */
+  .comparisonTendencyValue.is-positive{ color:#155fbd; }
+  .comparisonTendencyValue.is-negative{ color:#b91c1c; }
+  .comparisonTendencyValue.is-zero{ color:#111827; }
   .comparisonValue.comparisonInfoValue{
     white-space:normal;
     overflow-wrap:anywhere;
@@ -2518,6 +2522,30 @@ function renderComparisonInfoRow(label, values){
   `;
 }
 
+const COMPARISON_TENDENCY_SCHEMA = [
+  ["攻撃", "attack"],
+  ["守備", "defense"],
+  ["ドリブル", "dribble"],
+  ["シュート", "shoot"],
+  ["ロングシュート", "longShoot"],
+  ["ショートパス", "shortPass"],
+  ["ロングパス", "longPass"],
+  ["スルーパス", "throughPass"],
+  ["切り込み", "cutIn"],
+  ["キープ", "keep"],
+  ["ディレイ", "delay"],
+  ["飛び出し", "forwardRun"],
+  ["フェイント", "feint"],
+  ["プレス", "press"],
+];
+
+function comparisonTendencyValueHtml(player, key){
+  const value = player?.tendencies?.[key];
+  if(![-2,-1,0,1,2].includes(value)) return "-";
+  const tone = value > 0 ? "is-positive" : value < 0 ? "is-negative" : "is-zero";
+  return `<span class="comparisonTendencyValue ${tone}">${value > 0 ? `+${value}` : value}</span>`;
+}
+
 function comparisonPlayStyleText(player){
   if(!player) return "-";
   const style = normalize(player.playStyle);
@@ -2645,6 +2673,10 @@ function renderComparisonView(){
     return `<div class="comparisonSubsection">${esc(category)}</div>${rows}`;
   }).join("");
 
+  const tendencyRows = COMPARISON_TENDENCY_SCHEMA.map(([label,key])=>
+    renderComparisonRow(label, players.map(p=>comparisonTendencyValueHtml(p,key)))
+  ).join("");
+
   const stickyMount = $("comparisonStickyMount");
   if(stickyMount){
     stickyMount.innerHTML = `
@@ -2652,7 +2684,7 @@ function renderComparisonView(){
         <div class="comparisonToolbar">
           <div class="comparisonToolbarTitle">
             <strong>詳細ステータス比較</strong>
-            <small>基本情報・基本数値・スキル・特徴・6カテゴリ・17項目を横並び比較／基本数値・6カテゴリ・17項目は表示切替対応</small>
+            <small>基本情報・基本数値・スキル・特徴・6カテゴリ・17項目・選手傾向を横並び比較／基本数値・6カテゴリ・17項目は表示切替対応</small>
           </div>
           <button type="button" id="comparisonDisplayToggle" class="comparisonDisplayToggle">表示：${COMPARISON_DISPLAY_MODE === "rank" ? "ランク" : "数値"}</button>
         </div>
@@ -2686,6 +2718,9 @@ function renderComparisonView(){
 
         <div class="comparisonSection">17詳細項目</div>
         ${detailRows}
+
+        <div class="comparisonSection">選手傾向（-2 ～ +2）</div>
+        ${tendencyRows}
       </div>
     </div>
   `;
