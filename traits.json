@@ -71,6 +71,16 @@
     "holderCount": 1
   },
   {
+    "id": "TR0188",
+    "name": "スパイダーウェブ",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0574"
+    ],
+    "holderCount": 1
+  },
+  {
     "id": "TR0023",
     "name": "スピード溢れる突破",
     "rank": "金",
@@ -98,6 +108,16 @@
     "condition": "好調",
     "playerIds": [
       "P0383"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0036",
+    "name": "パワフルマーカー",
+    "rank": "金",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0579"
     ],
     "holderCount": 1
   },
@@ -215,9 +235,10 @@
       "P0377",
       "P0416",
       "P0445",
-      "P0460"
+      "P0460",
+      "P0575"
     ],
-    "holderCount": 5
+    "holderCount": 6
   },
   {
     "id": "TR0177",
@@ -227,9 +248,10 @@
     "playerIds": [
       "P0437",
       "P0454",
-      "P0459"
+      "P0459",
+      "P0577"
     ],
-    "holderCount": 3
+    "holderCount": 4
   },
   {
     "id": "TR0174",
@@ -238,9 +260,10 @@
     "condition": "好調",
     "playerIds": [
       "P0426",
-      "P0466"
+      "P0466",
+      "P0571"
     ],
-    "holderCount": 2
+    "holderCount": 3
   },
   {
     "id": "TR0086",
@@ -248,7 +271,18 @@
     "rank": "金",
     "condition": "好調",
     "playerIds": [
-      "P0412"
+      "P0412",
+      "P0573"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0192",
+    "name": "強襲",
+    "rank": "金",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0580"
     ],
     "holderCount": 1
   },
@@ -278,9 +312,10 @@
     "rank": "金",
     "condition": "好調",
     "playerIds": [
-      "P0420"
+      "P0420",
+      "P0572"
     ],
-    "holderCount": 1
+    "holderCount": 2
   },
   {
     "id": "TR0148",
@@ -330,9 +365,10 @@
     "rank": "金",
     "condition": "好調",
     "playerIds": [
-      "P0390"
+      "P0390",
+      "P0569"
     ],
-    "holderCount": 1
+    "holderCount": 2
   },
   {
     "id": "TR0184",
@@ -365,6 +401,16 @@
     "holderCount": 1
   },
   {
+    "id": "TR0187",
+    "name": "絶え間ない寸断",
+    "rank": "金",
+    "condition": "好調",
+    "playerIds": [
+      "P0570"
+    ],
+    "holderCount": 1
+  },
+  {
     "id": "TR0127",
     "name": "肉弾戦術",
     "rank": "金",
@@ -393,6 +439,16 @@
     "condition": "好調",
     "playerIds": [
       "P0201"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0190",
+    "name": "躍動するステップ",
+    "rank": "金",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0578"
     ],
     "holderCount": 1
   },
@@ -449,9 +505,11 @@
       "P0229",
       "P0255",
       "P0301",
-      "P0456"
+      "P0456",
+      "P0508",
+      "P0595"
     ],
-    "holderCount": 7
+    "holderCount": 9
   },
   {
     "id": "TR0001",
@@ -479,6 +537,17 @@
     "holderCount": 2
   },
   {
+    "id": "TR0002",
+    "name": "アジャイルクラッシャー",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0514",
+      "P0602"
+    ],
+    "holderCount": 2
+  },
+  {
     "id": "TR0003",
     "name": "アジャイルジャンパー",
     "rank": "銀",
@@ -488,9 +557,10 @@
       "P0069",
       "P0094",
       "P0120",
-      "P0147"
+      "P0147",
+      "P0517"
     ],
-    "holderCount": 5
+    "holderCount": 6
   },
   {
     "id": "TR0004",
@@ -521,9 +591,13 @@
       "P0343",
       "P0358",
       "P0389",
-      "P0408"
+      "P0408",
+      "P0476",
+      "P0518",
+      "P0536",
+      "P0586"
     ],
-    "holderCount": 24
+    "holderCount": 28
   },
   {
     "id": "TR0005",
@@ -537,6 +611,17 @@
       "P0138"
     ],
     "holderCount": 4
+  },
+  {
+    "id": "TR0007",
+    "name": "インターセプター",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0517",
+      "P0601"
+    ],
+    "holderCount": 2
   },
   {
     "id": "TR0007",
@@ -580,9 +665,10 @@
       "P0398",
       "P0404",
       "P0424",
-      "P0441"
+      "P0441",
+      "P0592"
     ],
-    "holderCount": 10
+    "holderCount": 11
   },
   {
     "id": "TR0009",
@@ -608,9 +694,11 @@
       "P0319",
       "P0323",
       "P0329",
-      "P0442"
+      "P0442",
+      "P0475",
+      "P0514"
     ],
-    "holderCount": 9
+    "holderCount": 11
   },
   {
     "id": "TR0016",
@@ -645,9 +733,13 @@
       "P0387",
       "P0397",
       "P0406",
-      "P0459"
+      "P0459",
+      "P0472",
+      "P0494",
+      "P0569",
+      "P0577"
     ],
-    "holderCount": 10
+    "holderCount": 14
   },
   {
     "id": "TR0017",
@@ -661,9 +753,11 @@
       "P0332",
       "P0352",
       "P0410",
-      "P0423"
+      "P0423",
+      "P0505",
+      "P0567"
     ],
-    "holderCount": 7
+    "holderCount": 9
   },
   {
     "id": "TR0018",
@@ -676,9 +770,11 @@
       "P0262",
       "P0290",
       "P0322",
-      "P0435"
+      "P0435",
+      "P0487",
+      "P0542"
     ],
-    "holderCount": 6
+    "holderCount": 8
   },
   {
     "id": "TR0019",
@@ -694,9 +790,10 @@
       "P0288",
       "P0327",
       "P0353",
-      "P0362"
+      "P0362",
+      "P0551"
     ],
-    "holderCount": 9
+    "holderCount": 10
   },
   {
     "id": "TR0020",
@@ -709,9 +806,10 @@
       "P0219",
       "P0261",
       "P0422",
-      "P0443"
+      "P0443",
+      "P0497"
     ],
-    "holderCount": 6
+    "holderCount": 7
   },
   {
     "id": "TR0021",
@@ -728,9 +826,11 @@
       "P0324",
       "P0357",
       "P0358",
-      "P0408"
+      "P0408",
+      "P0524",
+      "P0528"
     ],
-    "holderCount": 10
+    "holderCount": 12
   },
   {
     "id": "TR0022",
@@ -754,9 +854,11 @@
       "P0396",
       "P0403",
       "P0414",
-      "P0451"
+      "P0451",
+      "P0480",
+      "P0504"
     ],
-    "holderCount": 17
+    "holderCount": 19
   },
   {
     "id": "TR0025",
@@ -811,9 +913,11 @@
       "P0363",
       "P0384",
       "P0394",
-      "P0467"
+      "P0467",
+      "P0484",
+      "P0547"
     ],
-    "holderCount": 15
+    "holderCount": 17
   },
   {
     "id": "TR0028",
@@ -845,9 +949,10 @@
       "P0285",
       "P0383",
       "P0384",
-      "P0415"
+      "P0415",
+      "P0579"
     ],
-    "holderCount": 13
+    "holderCount": 14
   },
   {
     "id": "TR0034",
@@ -859,9 +964,22 @@
       "P0050",
       "P0070",
       "P0297",
-      "P0405"
+      "P0405",
+      "P0509",
+      "P0526"
     ],
-    "holderCount": 5
+    "holderCount": 7
+  },
+  {
+    "id": "TR0035",
+    "name": "パワフルジャンパー",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0475",
+      "P0573"
+    ],
+    "holderCount": 2
   },
   {
     "id": "TR0035",
@@ -921,9 +1039,12 @@
       "P0266",
       "P0297",
       "P0298",
-      "P0427"
+      "P0427",
+      "P0490",
+      "P0552",
+      "P0556"
     ],
-    "holderCount": 6
+    "holderCount": 9
   },
   {
     "id": "TR0039",
@@ -938,9 +1059,16 @@
       "P0313",
       "P0415",
       "P0434",
-      "P0446"
+      "P0446",
+      "P0493",
+      "P0502",
+      "P0525",
+      "P0537",
+      "P0555",
+      "P0566",
+      "P0585"
     ],
-    "holderCount": 8
+    "holderCount": 15
   },
   {
     "id": "TR0038",
@@ -958,9 +1086,22 @@
       "P0288",
       "P0382",
       "P0391",
-      "P0465"
+      "P0465",
+      "P0471",
+      "P0492",
+      "P0570"
     ],
-    "holderCount": 11
+    "holderCount": 14
+  },
+  {
+    "id": "TR0196",
+    "name": "ブラウ・グラーナのキャプテン",
+    "rank": "銀",
+    "condition": "キャプテン",
+    "playerIds": [
+      "P0593"
+    ],
+    "holderCount": 1
   },
   {
     "id": "TR0040",
@@ -983,9 +1124,14 @@
       "P0283",
       "P0327",
       "P0338",
-      "P0399"
+      "P0399",
+      "P0488",
+      "P0489",
+      "P0544",
+      "P0560",
+      "P0589"
     ],
-    "holderCount": 16
+    "holderCount": 21
   },
   {
     "id": "TR0041",
@@ -1008,9 +1154,12 @@
       "P0440",
       "P0451",
       "P0452",
-      "P0453"
+      "P0453",
+      "P0483",
+      "P0564",
+      "P0576"
     ],
-    "holderCount": 16
+    "holderCount": 19
   },
   {
     "id": "TR0043",
@@ -1025,9 +1174,22 @@
       "P0265",
       "P0267",
       "P0318",
-      "P0430"
+      "P0430",
+      "P0503"
     ],
-    "holderCount": 8
+    "holderCount": 9
+  },
+  {
+    "id": "TR0044",
+    "name": "ムービングウォール",
+    "rank": "銀",
+    "condition": "好調",
+    "playerIds": [
+      "P0512",
+      "P0522",
+      "P0592"
+    ],
+    "holderCount": 3
   },
   {
     "id": "TR0044",
@@ -1080,9 +1242,13 @@
       "P0407",
       "P0413",
       "P0423",
-      "P0460"
+      "P0460",
+      "P0474",
+      "P0494",
+      "P0505",
+      "P0549"
     ],
-    "holderCount": 20
+    "holderCount": 24
   },
   {
     "id": "TR0046",
@@ -1101,9 +1267,12 @@
       "P0372",
       "P0380",
       "P0402",
-      "P0444"
+      "P0444",
+      "P0470",
+      "P0501",
+      "P0578"
     ],
-    "holderCount": 12
+    "holderCount": 15
   },
   {
     "id": "TR0047",
@@ -1129,9 +1298,10 @@
       "P0271",
       "P0319",
       "P0349",
-      "P0388"
+      "P0388",
+      "P0562"
     ],
-    "holderCount": 7
+    "holderCount": 8
   },
   {
     "id": "TR0050",
@@ -1141,9 +1311,10 @@
     "playerIds": [
       "P0148",
       "P0375",
-      "P0447"
+      "P0447",
+      "P0582"
     ],
-    "holderCount": 3
+    "holderCount": 4
   },
   {
     "id": "TR0051",
@@ -1172,9 +1343,10 @@
     "rank": "銀",
     "condition": "絶好調",
     "playerIds": [
-      "P0052"
+      "P0052",
+      "P0541"
     ],
-    "holderCount": 1
+    "holderCount": 2
   },
   {
     "id": "TR0053",
@@ -1183,9 +1355,11 @@
     "condition": "好調",
     "playerIds": [
       "P0180",
-      "P0392"
+      "P0392",
+      "P0506",
+      "P0572"
     ],
-    "holderCount": 2
+    "holderCount": 4
   },
   {
     "id": "TR0098",
@@ -1200,9 +1374,12 @@
       "P0326",
       "P0352",
       "P0359",
-      "P0406"
+      "P0406",
+      "P0472",
+      "P0546",
+      "P0554"
     ],
-    "holderCount": 8
+    "holderCount": 11
   },
   {
     "id": "TR0099",
@@ -1231,9 +1408,10 @@
       "P0238",
       "P0256",
       "P0294",
-      "P0400"
+      "P0400",
+      "P0540"
     ],
-    "holderCount": 10
+    "holderCount": 11
   },
   {
     "id": "TR0101",
@@ -1246,9 +1424,11 @@
       "P0344",
       "P0353",
       "P0385",
-      "P0447"
+      "P0447",
+      "P0580",
+      "P0582"
     ],
-    "holderCount": 6
+    "holderCount": 8
   },
   {
     "id": "TR0137",
@@ -1260,9 +1440,11 @@
       "P0057",
       "P0069",
       "P0195",
-      "P0276"
+      "P0276",
+      "P0499",
+      "P0591"
     ],
-    "holderCount": 5
+    "holderCount": 7
   },
   {
     "id": "TR0133",
@@ -1311,9 +1493,13 @@
       "P0285",
       "P0302",
       "P0315",
-      "P0394"
+      "P0394",
+      "P0473",
+      "P0485",
+      "P0535",
+      "P0565"
     ],
-    "holderCount": 9
+    "holderCount": 13
   },
   {
     "id": "TR0136",
@@ -1325,9 +1511,10 @@
       "P0137",
       "P0139",
       "P0338",
-      "P0462"
+      "P0462",
+      "P0508"
     ],
-    "holderCount": 5
+    "holderCount": 6
   },
   {
     "id": "TR0092",
@@ -1337,9 +1524,11 @@
     "playerIds": [
       "P0174",
       "P0258",
-      "P0425"
+      "P0425",
+      "P0588",
+      "P0603"
     ],
-    "holderCount": 3
+    "holderCount": 5
   },
   {
     "id": "TR0093",
@@ -1369,9 +1558,15 @@
       "P0321",
       "P0326",
       "P0339",
-      "P0461"
+      "P0461",
+      "P0498",
+      "P0513",
+      "P0538",
+      "P0557",
+      "P0583",
+      "P0596"
     ],
-    "holderCount": 23
+    "holderCount": 29
   },
   {
     "id": "TR0094",
@@ -1408,9 +1603,19 @@
       "P0432",
       "P0433",
       "P0444",
-      "P0457"
+      "P0457",
+      "P0481",
+      "P0482",
+      "P0501",
+      "P0521",
+      "P0531",
+      "P0553",
+      "P0587",
+      "P0594",
+      "P0597",
+      "P0600"
     ],
-    "holderCount": 30
+    "holderCount": 40
   },
   {
     "id": "TR0095",
@@ -1424,9 +1629,11 @@
       "P0222",
       "P0345",
       "P0348",
-      "P0416"
+      "P0416",
+      "P0573",
+      "P0575"
     ],
-    "holderCount": 7
+    "holderCount": 9
   },
   {
     "id": "TR0096",
@@ -1467,9 +1674,10 @@
       "P0185",
       "P0266",
       "P0304",
-      "P0406"
+      "P0406",
+      "P0496"
     ],
-    "holderCount": 7
+    "holderCount": 8
   },
   {
     "id": "TR0142",
@@ -1512,9 +1720,12 @@
       "P0287",
       "P0361",
       "P0419",
-      "P0439"
+      "P0439",
+      "P0478",
+      "P0515",
+      "P0550"
     ],
-    "holderCount": 8
+    "holderCount": 11
   },
   {
     "id": "TR0168",
@@ -1590,9 +1801,12 @@
       "P0252",
       "P0405",
       "P0416",
-      "P0449"
+      "P0449",
+      "P0482",
+      "P0526",
+      "P0539"
     ],
-    "holderCount": 14
+    "holderCount": 17
   },
   {
     "id": "TR0158",
@@ -1604,9 +1818,10 @@
       "P0112",
       "P0156",
       "P0160",
-      "P0340"
+      "P0340",
+      "P0487"
     ],
-    "holderCount": 5
+    "holderCount": 6
   },
   {
     "id": "TR0159",
@@ -1628,9 +1843,10 @@
       "P0320",
       "P0351",
       "P0356",
-      "P0380"
+      "P0380",
+      "P0568"
     ],
-    "holderCount": 15
+    "holderCount": 16
   },
   {
     "id": "TR0160",
@@ -1640,9 +1856,10 @@
     "playerIds": [
       "P0110",
       "P0244",
-      "P0437"
+      "P0437",
+      "P0559"
     ],
-    "holderCount": 3
+    "holderCount": 4
   },
   {
     "id": "TR0162",
@@ -1652,9 +1869,11 @@
     "playerIds": [
       "P0079",
       "P0300",
-      "P0339"
+      "P0339",
+      "P0490",
+      "P0496"
     ],
-    "holderCount": 3
+    "holderCount": 5
   },
   {
     "id": "TR0161",
@@ -1686,9 +1905,10 @@
       "P0094",
       "P0223",
       "P0294",
-      "P0400"
+      "P0400",
+      "P0477"
     ],
-    "holderCount": 6
+    "holderCount": 7
   },
   {
     "id": "TR0138",
@@ -1698,9 +1918,10 @@
     "playerIds": [
       "P0138",
       "P0225",
-      "P0366"
+      "P0366",
+      "P0484"
     ],
-    "holderCount": 3
+    "holderCount": 4
   },
   {
     "id": "TR0109",
@@ -1728,9 +1949,10 @@
     "playerIds": [
       "P0065",
       "P0239",
-      "P0308"
+      "P0308",
+      "P0523"
     ],
-    "holderCount": 3
+    "holderCount": 4
   },
   {
     "id": "TR0103",
@@ -1754,9 +1976,10 @@
       "P0275",
       "P0279",
       "P0350",
-      "P0438"
+      "P0438",
+      "P0570"
     ],
-    "holderCount": 6
+    "holderCount": 7
   },
   {
     "id": "TR0151",
@@ -1774,9 +1997,10 @@
       "P0316",
       "P0388",
       "P0411",
-      "P0431"
+      "P0431",
+      "P0469"
     ],
-    "holderCount": 11
+    "holderCount": 12
   },
   {
     "id": "TR0152",
@@ -1811,9 +2035,10 @@
       "P0212",
       "P0323",
       "P0328",
-      "P0393"
+      "P0393",
+      "P0574"
     ],
-    "holderCount": 4
+    "holderCount": 5
   },
   {
     "id": "TR0167",
@@ -1863,9 +2088,13 @@
       "P0280",
       "P0296",
       "P0414",
-      "P0425"
+      "P0425",
+      "P0533",
+      "P0583",
+      "P0584",
+      "P0599"
     ],
-    "holderCount": 13
+    "holderCount": 17
   },
   {
     "id": "TR0118",
@@ -1899,6 +2128,16 @@
       "P0396"
     ],
     "holderCount": 2
+  },
+  {
+    "id": "TR0193",
+    "name": "孤高（GK）",
+    "rank": "銀",
+    "condition": "なし",
+    "playerIds": [
+      "P0581"
+    ],
+    "holderCount": 1
   },
   {
     "id": "TR0166",
@@ -1958,9 +2197,11 @@
       "P0386",
       "P0419",
       "P0439",
-      "P0468"
+      "P0468",
+      "P0478",
+      "P0581"
     ],
-    "holderCount": 10
+    "holderCount": 12
   },
   {
     "id": "TR0065",
@@ -1985,9 +2226,10 @@
     "rank": "銀",
     "condition": "絶好調",
     "playerIds": [
-      "P0193"
+      "P0193",
+      "P0558"
     ],
-    "holderCount": 1
+    "holderCount": 2
   },
   {
     "id": "TR0069",
@@ -1997,9 +2239,10 @@
     "playerIds": [
       "P0130",
       "P0270",
-      "P0361"
+      "P0361",
+      "P0511"
     ],
-    "holderCount": 3
+    "holderCount": 4
   },
   {
     "id": "TR0068",
@@ -2022,9 +2265,10 @@
     "playerIds": [
       "P0066",
       "P0146",
-      "P0445"
+      "P0445",
+      "P0522"
     ],
-    "holderCount": 3
+    "holderCount": 4
   },
   {
     "id": "TR0058",
@@ -2038,9 +2282,10 @@
       "P0191",
       "P0200",
       "P0369",
-      "P0433"
+      "P0433",
+      "P0598"
     ],
-    "holderCount": 7
+    "holderCount": 8
   },
   {
     "id": "TR0059",
@@ -2071,9 +2316,13 @@
       "P0379",
       "P0420",
       "P0432",
-      "P0458"
+      "P0458",
+      "P0495",
+      "P0516",
+      "P0532",
+      "P0587"
     ],
-    "holderCount": 24
+    "holderCount": 28
   },
   {
     "id": "TR0060",
@@ -2115,9 +2364,21 @@
       "P0309",
       "P0333",
       "P0346",
-      "P0430"
+      "P0430",
+      "P0530",
+      "P0586"
     ],
-    "holderCount": 17
+    "holderCount": 19
+  },
+  {
+    "id": "TR0189",
+    "name": "日本のキャプテン",
+    "rank": "銀",
+    "condition": "キャプテン",
+    "playerIds": [
+      "P0576"
+    ],
+    "holderCount": 1
   },
   {
     "id": "TR0081",
@@ -2143,6 +2404,17 @@
     "holderCount": 2
   },
   {
+    "id": "TR0088",
+    "name": "柔と剛のタッチ",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0523",
+      "P0561"
+    ],
+    "holderCount": 2
+  },
+  {
     "id": "TR0089",
     "name": "柔軟なキッカー",
     "rank": "銀",
@@ -2152,9 +2424,11 @@
       "P0101",
       "P0105",
       "P0121",
-      "P0463"
+      "P0463",
+      "P0502",
+      "P0519"
     ],
-    "holderCount": 5
+    "holderCount": 7
   },
   {
     "id": "TR0090",
@@ -2163,9 +2437,12 @@
     "condition": "途中出場",
     "playerIds": [
       "P0215",
-      "P0251"
+      "P0251",
+      "P0543",
+      "P0584",
+      "P0590"
     ],
-    "holderCount": 2
+    "holderCount": 5
   },
   {
     "id": "TR0061",
@@ -2176,9 +2453,11 @@
       "P0191",
       "P0234",
       "P0302",
-      "P0418"
+      "P0418",
+      "P0527",
+      "P0588"
     ],
-    "holderCount": 4
+    "holderCount": 6
   },
   {
     "id": "TR0072",
@@ -2195,6 +2474,16 @@
     "holderCount": 5
   },
   {
+    "id": "TR0197",
+    "name": "流れを切るロングパサー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0500"
+    ],
+    "holderCount": 1
+  },
+  {
     "id": "TR0150",
     "name": "流麗なマーカー",
     "rank": "銀",
@@ -2202,9 +2491,10 @@
     "playerIds": [
       "P0025",
       "P0046",
-      "P0198"
+      "P0198",
+      "P0589"
     ],
-    "holderCount": 3
+    "holderCount": 4
   },
   {
     "id": "TR0071",
@@ -2236,9 +2526,12 @@
       "P0274",
       "P0377",
       "P0422",
-      "P0450"
+      "P0450",
+      "P0479",
+      "P0511",
+      "P0545"
     ],
-    "holderCount": 15
+    "holderCount": 18
   },
   {
     "id": "TR0114",
@@ -2249,9 +2542,11 @@
       "P0041",
       "P0056",
       "P0431",
-      "P0458"
+      "P0458",
+      "P0469",
+      "P0520"
     ],
-    "holderCount": 4
+    "holderCount": 6
   },
   {
     "id": "TR0170",
@@ -2341,9 +2636,13 @@
       "P0374",
       "P0399",
       "P0401",
-      "P0418"
+      "P0418",
+      "P0534",
+      "P0563",
+      "P0585",
+      "P0590"
     ],
-    "holderCount": 10
+    "holderCount": 14
   },
   {
     "id": "TR0054",
@@ -2392,9 +2691,20 @@
     "playerIds": [
       "P0021",
       "P0093",
-      "P0434"
+      "P0434",
+      "P0529"
     ],
-    "holderCount": 3
+    "holderCount": 4
+  },
+  {
+    "id": "TR0147",
+    "name": "裏への飛び出し",
+    "rank": "銀",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0486"
+    ],
+    "holderCount": 1
   },
   {
     "id": "TR0147",
@@ -2478,9 +2788,20 @@
     "playerIds": [
       "P0034",
       "P0284",
-      "P0335"
+      "P0335",
+      "P0571"
     ],
-    "holderCount": 3
+    "holderCount": 4
+  },
+  {
+    "id": "TR0063",
+    "name": "逆襲のドリブラー",
+    "rank": "銀",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0491"
+    ],
+    "holderCount": 1
   },
   {
     "id": "TR0124",
@@ -2492,9 +2813,10 @@
       "P0171",
       "P0250",
       "P0269",
-      "P0448"
+      "P0448",
+      "P0591"
     ],
-    "holderCount": 5
+    "holderCount": 6
   },
   {
     "id": "TR0070",
@@ -2516,9 +2838,10 @@
       "P0097",
       "P0290",
       "P0315",
-      "P0412"
+      "P0412",
+      "P0548"
     ],
-    "holderCount": 4
+    "holderCount": 5
   },
   {
     "id": "TR0077",
@@ -2540,9 +2863,12 @@
       "P0425",
       "P0436",
       "P0454",
-      "P0457"
+      "P0457",
+      "P0507",
+      "P0510",
+      "P0572"
     ],
-    "holderCount": 15
+    "holderCount": 18
   },
   {
     "id": "TR0079",
@@ -2562,9 +2888,10 @@
     "rank": "銅",
     "condition": "好調",
     "playerIds": [
-      "P0465"
+      "P0465",
+      "P0473"
     ],
-    "holderCount": 1
+    "holderCount": 2
   },
   {
     "id": "TR0001",
@@ -2583,9 +2910,30 @@
     "condition": "好調",
     "playerIds": [
       "P0171",
-      "P0363"
+      "P0363",
+      "P0525"
     ],
-    "holderCount": 2
+    "holderCount": 3
+  },
+  {
+    "id": "TR0004",
+    "name": "アジャイルターゲット",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0483"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0005",
+    "name": "アジャイルマーカー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0492"
+    ],
+    "holderCount": 1
   },
   {
     "id": "TR0007",
@@ -2596,9 +2944,10 @@
       "P0034",
       "P0038",
       "P0043",
-      "P0220"
+      "P0220",
+      "P0512"
     ],
-    "holderCount": 4
+    "holderCount": 5
   },
   {
     "id": "TR0016",
@@ -2643,9 +2992,21 @@
     "playerIds": [
       "P0165",
       "P0367",
-      "P0437"
+      "P0437",
+      "P0597"
     ],
-    "holderCount": 3
+    "holderCount": 4
+  },
+  {
+    "id": "TR0019",
+    "name": "ストロングマーカー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0489",
+      "P0529"
+    ],
+    "holderCount": 2
   },
   {
     "id": "TR0020",
@@ -2653,9 +3014,11 @@
     "rank": "銅",
     "condition": "途中出場",
     "playerIds": [
-      "P0467"
+      "P0467",
+      "P0506",
+      "P0583"
     ],
-    "holderCount": 1
+    "holderCount": 3
   },
   {
     "id": "TR0021",
@@ -2664,9 +3027,12 @@
     "condition": "途中出場",
     "playerIds": [
       "P0044",
-      "P0049"
+      "P0049",
+      "P0513",
+      "P0516",
+      "P0545"
     ],
-    "holderCount": 2
+    "holderCount": 5
   },
   {
     "id": "TR0022",
@@ -2674,7 +3040,29 @@
     "rank": "銅",
     "condition": "途中出場",
     "playerIds": [
-      "P0030"
+      "P0030",
+      "P0530",
+      "P0537"
+    ],
+    "holderCount": 3
+  },
+  {
+    "id": "TR0025",
+    "name": "ターゲットマン",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0568"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0171",
+    "name": "テイクオーバーターゲット",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0500"
     ],
     "holderCount": 1
   },
@@ -2686,9 +3074,11 @@
     "playerIds": [
       "P0219",
       "P0405",
-      "P0453"
+      "P0453",
+      "P0488",
+      "P0564"
     ],
-    "holderCount": 3
+    "holderCount": 5
   },
   {
     "id": "TR0029",
@@ -2696,9 +3086,21 @@
     "rank": "銅",
     "condition": "好調",
     "playerIds": [
-      "P0447"
+      "P0447",
+      "P0601"
     ],
-    "holderCount": 1
+    "holderCount": 2
+  },
+  {
+    "id": "TR0034",
+    "name": "パワフルキッカー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0556",
+      "P0559"
+    ],
+    "holderCount": 2
   },
   {
     "id": "TR0035",
@@ -2716,9 +3118,11 @@
     "rank": "銅",
     "condition": "途中出場",
     "playerIds": [
-      "P0439"
+      "P0439",
+      "P0550",
+      "P0582"
     ],
-    "holderCount": 1
+    "holderCount": 3
   },
   {
     "id": "TR0039",
@@ -2728,9 +3132,23 @@
     "playerIds": [
       "P0031",
       "P0424",
-      "P0443"
+      "P0443",
+      "P0497",
+      "P0558",
+      "P0576"
     ],
-    "holderCount": 3
+    "holderCount": 6
+  },
+  {
+    "id": "TR0191",
+    "name": "フィニッシュメイクセンス",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0578",
+      "P0586"
+    ],
+    "holderCount": 2
   },
   {
     "id": "TR0040",
@@ -2740,6 +3158,17 @@
     "playerIds": [
       "P0046",
       "P0051"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0041",
+    "name": "ボールハンター",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0493",
+      "P0566"
     ],
     "holderCount": 2
   },
@@ -2754,9 +3183,11 @@
       "P0398",
       "P0402",
       "P0426",
-      "P0441"
+      "P0441",
+      "P0563",
+      "P0593"
     ],
-    "holderCount": 6
+    "holderCount": 8
   },
   {
     "id": "TR0044",
@@ -2764,7 +3195,28 @@
     "rank": "銅",
     "condition": "絶好調",
     "playerIds": [
-      "P0464"
+      "P0464",
+      "P0571"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0045",
+    "name": "ムービングスナイパー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0503"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0046",
+    "name": "ムービングターゲット",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0569"
     ],
     "holderCount": 1
   },
@@ -2782,15 +3234,27 @@
     "holderCount": 4
   },
   {
+    "id": "TR0048",
+    "name": "ランニングジャンパー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0551"
+    ],
+    "holderCount": 1
+  },
+  {
     "id": "TR0050",
     "name": "ランニングマーカー",
     "rank": "銅",
     "condition": "絶好調",
     "playerIds": [
       "P0382",
-      "P0428"
+      "P0428",
+      "P0491",
+      "P0592"
     ],
-    "holderCount": 2
+    "holderCount": 4
   },
   {
     "id": "TR0051",
@@ -2800,9 +3264,20 @@
     "playerIds": [
       "P0212",
       "P0446",
-      "P0462"
+      "P0462",
+      "P0555"
     ],
-    "holderCount": 3
+    "holderCount": 4
+  },
+  {
+    "id": "TR0052",
+    "name": "リスクヘッジロングパサー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0602"
+    ],
+    "holderCount": 1
   },
   {
     "id": "TR0052",
@@ -2821,9 +3296,10 @@
     "condition": "好調",
     "playerIds": [
       "P0422",
-      "P0435"
+      "P0435",
+      "P0519"
     ],
-    "holderCount": 2
+    "holderCount": 3
   },
   {
     "id": "TR0099",
@@ -2856,6 +3332,26 @@
     "holderCount": 1
   },
   {
+    "id": "TR0134",
+    "name": "不屈のドリブル突破",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0590"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0135",
+    "name": "不屈のパサー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0481"
+    ],
+    "holderCount": 1
+  },
+  {
     "id": "TR0136",
     "name": "不屈の魂",
     "rank": "銅",
@@ -2874,9 +3370,10 @@
     "condition": "好調",
     "playerIds": [
       "P0386",
-      "P0456"
+      "P0456",
+      "P0584"
     ],
-    "holderCount": 2
+    "holderCount": 3
   },
   {
     "id": "TR0093",
@@ -2885,9 +3382,12 @@
     "condition": "絶好調",
     "playerIds": [
       "P0372",
-      "P0431"
+      "P0431",
+      "P0535",
+      "P0548",
+      "P0567"
     ],
-    "holderCount": 2
+    "holderCount": 5
   },
   {
     "id": "TR0094",
@@ -2896,9 +3396,15 @@
     "condition": "絶好調",
     "playerIds": [
       "P0048",
-      "P0420"
+      "P0420",
+      "P0470",
+      "P0486",
+      "P0510",
+      "P0520",
+      "P0543",
+      "P0562"
     ],
-    "holderCount": 2
+    "holderCount": 8
   },
   {
     "id": "TR0095",
@@ -2907,9 +3413,11 @@
     "condition": "好調",
     "playerIds": [
       "P0001",
-      "P0445"
+      "P0445",
+      "P0507",
+      "P0541"
     ],
-    "holderCount": 2
+    "holderCount": 4
   },
   {
     "id": "TR0096",
@@ -2967,9 +3475,11 @@
     "rank": "銅",
     "condition": "好調",
     "playerIds": [
-      "P0196"
+      "P0196",
+      "P0552",
+      "P0575"
     ],
-    "holderCount": 1
+    "holderCount": 3
   },
   {
     "id": "TR0157",
@@ -2977,7 +3487,18 @@
     "rank": "銅",
     "condition": "絶好調",
     "playerIds": [
-      "P0461"
+      "P0461",
+      "P0538"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0158",
+    "name": "冷静なボールキープ",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0524"
     ],
     "holderCount": 1
   },
@@ -2987,9 +3508,10 @@
     "rank": "銅",
     "condition": "絶好調",
     "playerIds": [
-      "P0455"
+      "P0455",
+      "P0531"
     ],
-    "holderCount": 1
+    "holderCount": 2
   },
   {
     "id": "TR0160",
@@ -2997,9 +3519,10 @@
     "rank": "銅",
     "condition": "途中出場",
     "playerIds": [
-      "P0033"
+      "P0033",
+      "P0536"
     ],
-    "holderCount": 1
+    "holderCount": 2
   },
   {
     "id": "TR0162",
@@ -3030,9 +3553,10 @@
     "condition": "好調",
     "playerIds": [
       "P0211",
-      "P0376"
+      "P0376",
+      "P0515"
     ],
-    "holderCount": 2
+    "holderCount": 3
   },
   {
     "id": "TR0151",
@@ -3040,9 +3564,11 @@
     "rank": "銅",
     "condition": "絶好調",
     "playerIds": [
-      "P0454"
+      "P0454",
+      "P0554",
+      "P0561"
     ],
-    "holderCount": 1
+    "holderCount": 3
   },
   {
     "id": "TR0132",
@@ -3065,6 +3591,16 @@
     "holderCount": 1
   },
   {
+    "id": "TR0130",
+    "name": "反攻のロングパサー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0485"
+    ],
+    "holderCount": 1
+  },
+  {
     "id": "TR0083",
     "name": "失わないドリブラー",
     "rank": "銅",
@@ -3072,9 +3608,12 @@
     "playerIds": [
       "P0050",
       "P0054",
-      "P0233"
+      "P0233",
+      "P0498",
+      "P0557",
+      "P0596"
     ],
-    "holderCount": 3
+    "holderCount": 6
   },
   {
     "id": "TR0118",
@@ -3083,9 +3622,10 @@
     "condition": "好調",
     "playerIds": [
       "P0205",
-      "P0451"
+      "P0451",
+      "P0585"
     ],
-    "holderCount": 2
+    "holderCount": 3
   },
   {
     "id": "TR0085",
@@ -3093,7 +3633,28 @@
     "rank": "銅",
     "condition": "絶好調",
     "playerIds": [
-      "P0201"
+      "P0201",
+      "P0477"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0075",
+    "name": "広域の守護神",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0603"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0065",
+    "name": "強引なフィニッシュ",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0518"
     ],
     "holderCount": 1
   },
@@ -3103,7 +3664,18 @@
     "rank": "銅",
     "condition": "絶好調",
     "playerIds": [
-      "P0037"
+      "P0037",
+      "P0589"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0195",
+    "name": "強靭な砦",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0591"
     ],
     "holderCount": 1
   },
@@ -3115,9 +3687,10 @@
     "playerIds": [
       "P0230",
       "P0377",
-      "P0466"
+      "P0466",
+      "P0577"
     ],
-    "holderCount": 3
+    "holderCount": 4
   },
   {
     "id": "TR0059",
@@ -3125,9 +3698,13 @@
     "rank": "銅",
     "condition": "絶好調",
     "playerIds": [
-      "P0035"
+      "P0035",
+      "P0504",
+      "P0553",
+      "P0588",
+      "P0595"
     ],
-    "holderCount": 1
+    "holderCount": 5
   },
   {
     "id": "TR0060",
@@ -3135,9 +3712,10 @@
     "rank": "銅",
     "condition": "絶好調",
     "playerIds": [
-      "P0450"
+      "P0450",
+      "P0521"
     ],
-    "holderCount": 1
+    "holderCount": 2
   },
   {
     "id": "TR0062",
@@ -3146,9 +3724,10 @@
     "condition": "途中出場",
     "playerIds": [
       "P0036",
-      "P0039"
+      "P0039",
+      "P0474"
     ],
-    "holderCount": 2
+    "holderCount": 3
   },
   {
     "id": "TR0088",
@@ -3159,9 +3738,11 @@
       "P0009",
       "P0368",
       "P0374",
-      "P0388"
+      "P0388",
+      "P0533",
+      "P0539"
     ],
-    "holderCount": 4
+    "holderCount": 6
   },
   {
     "id": "TR0089",
@@ -3181,9 +3762,42 @@
     "condition": "絶好調",
     "playerIds": [
       "P0032",
-      "P0167"
+      "P0167",
+      "P0471",
+      "P0479",
+      "P0599"
     ],
-    "holderCount": 2
+    "holderCount": 5
+  },
+  {
+    "id": "TR0061",
+    "name": "機敏なロングパサー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0495"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0072",
+    "name": "決めきる力",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0546"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0071",
+    "name": "激情のキック",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0547"
+    ],
+    "holderCount": 1
   },
   {
     "id": "TR0071",
@@ -3192,6 +3806,26 @@
     "condition": "途中出場",
     "playerIds": [
       "P0419"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0144",
+    "name": "無限のアジリティ",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0528"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0144",
+    "name": "無限のアジリティ",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0581"
     ],
     "holderCount": 1
   },
@@ -3214,6 +3848,18 @@
       "P0442"
     ],
     "holderCount": 1
+  },
+  {
+    "id": "TR0064",
+    "name": "競り合うロングパサー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0544",
+      "P0574",
+      "P0580"
+    ],
+    "holderCount": 3
   },
   {
     "id": "TR0105",
@@ -3263,9 +3909,10 @@
     "rank": "銅",
     "condition": "途中出場",
     "playerIds": [
-      "P0010"
+      "P0010",
+      "P0480"
     ],
-    "holderCount": 1
+    "holderCount": 2
   },
   {
     "id": "TR0056",
@@ -3274,9 +3921,10 @@
     "condition": "絶好調",
     "playerIds": [
       "P0047",
-      "P0221"
+      "P0221",
+      "P0598"
     ],
-    "holderCount": 2
+    "holderCount": 3
   },
   {
     "id": "TR0147",
@@ -3286,9 +3934,30 @@
     "playerIds": [
       "P0209",
       "P0216",
-      "P0235"
+      "P0235",
+      "P0549"
     ],
-    "holderCount": 3
+    "holderCount": 4
+  },
+  {
+    "id": "TR0116",
+    "name": "走り切るロングパサー",
+    "rank": "銅",
+    "condition": "途中出場",
+    "playerIds": [
+      "P0534"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0120",
+    "name": "超反応",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0540"
+    ],
+    "holderCount": 1
   },
   {
     "id": "TR0121",
@@ -3311,6 +3980,17 @@
     "holderCount": 1
   },
   {
+    "id": "TR0123",
+    "name": "跳躍のパサー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0499",
+      "P0560"
+    ],
+    "holderCount": 2
+  },
+  {
     "id": "TR0063",
     "name": "逆襲のドリブラー",
     "rank": "銅",
@@ -3330,9 +4010,44 @@
       "P0383",
       "P0391",
       "P0417",
-      "P0463"
+      "P0463",
+      "P0509",
+      "P0532",
+      "P0579"
     ],
-    "holderCount": 5
+    "holderCount": 8
+  },
+  {
+    "id": "TR0070",
+    "name": "駆け引きの美学",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0527"
+    ],
+    "holderCount": 1
+  },
+  {
+    "id": "TR0076",
+    "name": "高性能ロングパサー",
+    "rank": "銅",
+    "condition": "好調",
+    "playerIds": [
+      "P0542",
+      "P0565"
+    ],
+    "holderCount": 2
+  },
+  {
+    "id": "TR0194",
+    "name": "高速のキッカー",
+    "rank": "銅",
+    "condition": "絶好調",
+    "playerIds": [
+      "P0476",
+      "P0587"
+    ],
+    "holderCount": 2
   },
   {
     "id": "TR0077",
@@ -3341,8 +4056,10 @@
     "condition": "好調",
     "playerIds": [
       "P0045",
-      "P0423"
+      "P0423",
+      "P0594",
+      "P0600"
     ],
-    "holderCount": 2
+    "holderCount": 4
   }
 ]

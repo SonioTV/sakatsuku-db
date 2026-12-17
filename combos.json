@@ -3202,5 +3202,334 @@
         "conditionNo": 4
       }
     ]
+  },
+  {
+    "comboId": "C063",
+    "name": "ブラウ・グラーナ'26",
+    "formation": "4-3-3B",
+    "rank": "金",
+    "combo_policys": [
+      "ポゼッション"
+    ],
+    "requiredPlayers": 0,
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "FCバルセロナ実装記念プレゼント",
+    "availablePeriod": "2027年1月20日まで",
+    "effect": "ショートパス、ボールタッチ、タックル、マークが80%アップ",
+    "effects": [
+      {
+        "status": "ショートパス",
+        "value": 80
+      },
+      {
+        "status": "ボールタッチ",
+        "value": 80
+      },
+      {
+        "status": "タックル",
+        "value": 80
+      },
+      {
+        "status": "マーク",
+        "value": 80
+      }
+    ],
+    "combo_requirements": []
+  },
+  {
+    "comboId": "C064",
+    "name": "ジャロロッソ'98",
+    "formation": "3-4-3C",
+    "rank": "虹",
+    "combo_policys": [
+      "カウンター"
+    ],
+    "requiredPlayers": 0,
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "フォーメーションコンボプレゼント！",
+    "availablePeriod": "終了日未定",
+    "effect": "タックルが100%アップ、マークが100%アップ、パスカットが90%アップ、突破力が60%アップ、決定力が50%アップ",
+    "effects": [
+      {
+        "status": "タックル",
+        "value": 100
+      },
+      {
+        "status": "マーク",
+        "value": 100
+      },
+      {
+        "status": "パスカット",
+        "value": 90
+      },
+      {
+        "status": "突破力",
+        "value": 60
+      },
+      {
+        "status": "決定力",
+        "value": 50
+      }
+    ],
+    "combo_requirements": []
+  },
+  {
+    "comboId": "C065",
+    "name": "ディアボロ・ディ・ミラノ'05",
+    "formation": "4-5-1B",
+    "rank": "虹",
+    "combo_policys": [
+      "カウンター"
+    ],
+    "requiredPlayers": 0,
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "フォーメーションコンボプレゼント！",
+    "availablePeriod": "終了日未定",
+    "effect": "タックルが100%アップ、マークが100%アップ、パスカットが100%アップ、決定力が50%アップ、突破力が50%アップ",
+    "effects": [
+      {
+        "status": "タックル",
+        "value": 100
+      },
+      {
+        "status": "マーク",
+        "value": 100
+      },
+      {
+        "status": "パスカット",
+        "value": 100
+      },
+      {
+        "status": "決定力",
+        "value": 50
+      },
+      {
+        "status": "突破力",
+        "value": 50
+      }
+    ],
+    "combo_requirements": []
+  },
+  {
+    "comboId": "C066",
+    "name": "イ・フリウラーニ’98",
+    "formation": "3-4-3C",
+    "rank": "虹",
+    "combo_policys": [
+      "リアクション"
+    ],
+    "requiredPlayers": 0,
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "フォーメーションコンボプレゼント！",
+    "availablePeriod": "終了日未定",
+    "effect": "タックルが90%アップ、マークが90%アップ、パスカットが90%アップ、ショートパスが70%アップ、突破力が60%アップ",
+    "effects": [
+      {
+        "status": "タックル",
+        "value": 90
+      },
+      {
+        "status": "マーク",
+        "value": 90
+      },
+      {
+        "status": "パスカット",
+        "value": 90
+      },
+      {
+        "status": "ショートパス",
+        "value": 70
+      },
+      {
+        "status": "突破力",
+        "value": 60
+      }
+    ],
+    "combo_requirements": []
+  },
+  {
+    "comboId": "C067",
+    "name": "アクイロッティ'00",
+    "formation": "4-4-2B",
+    "rank": "虹",
+    "combo_policys": [
+      "リアクション"
+    ],
+    "requiredPlayers": 0,
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "フォーメーションコンボプレゼント！",
+    "availablePeriod": "終了日未定",
+    "effect": "タックルが100%アップ、マークが100%アップ、パスカットが100%アップ、ショートパスが50%アップ、コンタクトが50%アップ",
+    "effects": [
+      {
+        "status": "タックル",
+        "value": 100
+      },
+      {
+        "status": "マーク",
+        "value": 100
+      },
+      {
+        "status": "パスカット",
+        "value": 100
+      },
+      {
+        "status": "ショートパス",
+        "value": 50
+      },
+      {
+        "status": "コンタクト",
+        "value": 50
+      }
+    ],
+    "combo_requirements": []
+  },
+  {
+    "comboId": "C068",
+    "name": "クロチャーティ'03",
+    "formation": "3-4-3C",
+    "rank": "虹",
+    "combo_policys": [
+      "ポゼッション"
+    ],
+    "requiredPlayers": 0,
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "フォーメーションコンボプレゼント！",
+    "availablePeriod": "終了日未定",
+    "effect": "タックルが100%アップ、マークが100%アップ、パスカットが70%アップ、ショートパスが70%アップ、決定力が60%アップ",
+    "effects": [
+      {
+        "status": "タックル",
+        "value": 100
+      },
+      {
+        "status": "マーク",
+        "value": 100
+      },
+      {
+        "status": "パスカット",
+        "value": 70
+      },
+      {
+        "status": "ショートパス",
+        "value": 70
+      },
+      {
+        "status": "決定力",
+        "value": 60
+      }
+    ],
+    "combo_requirements": []
+  },
+  {
+    "comboId": "C069",
+    "name": "ロス・カフェテロス'13",
+    "formation": "4-4-2B",
+    "rank": "虹",
+    "combo_policys": [
+      "ポゼッション"
+    ],
+    "requiredPlayers": 0,
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "フォーメーションコンボプレゼント！",
+    "availablePeriod": "終了日未定",
+    "effect": "タックルが100%アップ、マークが100%アップ、パスカットが90%アップ、ショートパスが60%アップ、決定力が50%アップ",
+    "effects": [
+      {
+        "status": "タックル",
+        "value": 100
+      },
+      {
+        "status": "マーク",
+        "value": 100
+      },
+      {
+        "status": "パスカット",
+        "value": 90
+      },
+      {
+        "status": "ショートパス",
+        "value": 60
+      },
+      {
+        "status": "決定力",
+        "value": 50
+      }
+    ],
+    "combo_requirements": []
+  },
+  {
+    "comboId": "C070",
+    "name": "ザ・ピーコックス'21",
+    "formation": "3-4-3C",
+    "rank": "虹",
+    "combo_policys": [
+      "ムービング"
+    ],
+    "requiredPlayers": 0,
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "フォーメーションコンボプレゼント！",
+    "availablePeriod": "終了日未定",
+    "effect": "タックルが110%アップ、マークが110%アップ、パスカットが80%アップ、ショートパスが50%アップ、突破力が50%アップ",
+    "effects": [
+      {
+        "status": "タックル",
+        "value": 110
+      },
+      {
+        "status": "マーク",
+        "value": 110
+      },
+      {
+        "status": "パスカット",
+        "value": 80
+      },
+      {
+        "status": "ショートパス",
+        "value": 50
+      },
+      {
+        "status": "突破力",
+        "value": 50
+      }
+    ],
+    "combo_requirements": []
+  },
+  {
+    "comboId": "C071",
+    "name": "シュヴァルツ・ローテン'02",
+    "formation": "4-4-2A",
+    "rank": "虹",
+    "combo_policys": [
+      "ムービング"
+    ],
+    "requiredPlayers": 0,
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "フォーメーションコンボプレゼント！",
+    "availablePeriod": "終了日未定",
+    "effect": "タックルが100%アップ、マークが100%アップ、パスカットが100%アップ、ショートパスが50%アップ、突破力が50%アップ",
+    "effects": [
+      {
+        "status": "タックル",
+        "value": 100
+      },
+      {
+        "status": "マーク",
+        "value": 100
+      },
+      {
+        "status": "パスカット",
+        "value": 100
+      },
+      {
+        "status": "ショートパス",
+        "value": 50
+      },
+      {
+        "status": "突破力",
+        "value": 50
+      }
+    ],
+    "combo_requirements": []
   }
 ]
