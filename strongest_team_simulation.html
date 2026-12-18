@@ -1696,8 +1696,7 @@ COMBOS  = (c||[]).filter(x=>x && x.comboId);
     for(const req of required){
       const sn=String(req.slotNo??req.slot_no??"");
       const p=assigned.get(sn);
-      if(p && String(p.playStyle||"")===String(req.playStyle||"") &&
-        Number(p.playStyleLv||0)===Number(req.playStyleLv||0)) matched++;
+      if(window.SakaTeamOptimizer.matchesRequirement(p,req)) matched++;
     }
     const valid=filled===11&&slots.length===11&&unique&&matched===required.length&&!definitionError;
     return {valid,filled,matched,required:required.length,unique,definitionError};
@@ -2308,9 +2307,7 @@ function simulate(){
   const playerMatchesSlotReq = (player, slot)=>{
     const reqs = getSlotReqs(slot);
     if(!reqs.length) return true;
-    const ps = String(player?.playStyle ?? "");
-    const lv = Number(player?.playStyleLv ?? 0);
-    return reqs.every(r=>String(r.playStyle??"")===ps && lv === Number(r.playStyleLv ?? 0));
+    return reqs.every(r=>optimizer.matchesRequirement(player,r));
   };
 
   // 2つのHTMLとランキング生成が利用する共通エンジン。
@@ -2342,7 +2339,7 @@ function simulate(){
   const picksA=resultA.picks,picksB=resultB.picks;
   const highlightOK=(player,slot)=>{
     const rs=reqMap.bySlot.get(String(slot?.slotNo))||[];
-    return rs.length>0&&rs.every(r=>r.playStyle===player?.playStyle&&Number(r.playStyleLv)===Number(player?.playStyleLv));
+    return rs.length>0&&rs.every(r=>optimizer.matchesRequirement(player,r));
   };
   const slotPlaceMap = new Map((combo.combo_requirements||[])
     .filter(r=>r && (r.slotNo!==undefined && r.slotNo!==null) && r.positionPlace)

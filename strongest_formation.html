@@ -525,43 +525,17 @@ $('rankingList').addEventListener('click',e=>{const target=e.target.closest('but
 function currentComboRow(id){return currentResults().find(r=>r.comboId===id);}
 function chosenRow(id){return manualTeams.get(manualKey(id))||selectedDetail(currentComboRow(id));}
 function getComboDefinition(id){return SOURCE?.combos.find(c=>c.comboId===id);}
-// コンボ条件枠のみ、要求Lv以上の同プレースタイル選手を許可する。
-// ポジション適性などは既存の計算エンジンの判定を引き続き使う。
-function isReplacementCandidate(player,slot,combo,validatedRequirements){
- const requirements=validatedRequirements||[];
- const required=(combo.combo_requirements||[]).filter(r=>Number(r.slotNo)===Number(slot.slotNo));
- if(!required.length)return O.isCandidate(player,slot,requirements);
- const level=Number(player.playStyleLv);
- if(!Number.isFinite(level)||!required.every(r=>
-   String(player.playStyle||'')===String(r.playStyle||'') && level>=Number(r.playStyleLv)
- ))return false;
- // エンジンが完全一致判定の場合も、条件枠の上位Lvを受け入れられるようにする。
- const compatibleRequirements=requirements.map(r=>({...r,playStyleLv:level}));
- return O.isCandidate(player,slot,compatibleRequirements);
-}
-// 手動入れ替えの評価に限り、上位Lvを発動条件の充足として計算する。
-// 元のコンボデータやランキング用の最適化条件は変更しない。
-function compatibleComboForPicks(combo,slots,picks){
- const bySlot=new Map(slots.map((s,i)=>[Number(s.slotNo),picks[i]]));
- let changed=false;
- const reqs=(combo.combo_requirements||[]).map(r=>{
-   const player=bySlot.get(Number(r.slotNo));
-   const level=Number(player?.playStyleLv),requiredLv=Number(r.playStyleLv);
-   if(player && String(player.playStyle||'')===String(r.playStyle||'') && Number.isFinite(level) && Number.isFinite(requiredLv) && level>requiredLv){
-     changed=true;
-     return {...r,playStyleLv:level};
-   }
-   return r;
- });
- return changed?{...combo,combo_requirements:reqs}:combo;
+// 発動条件は自動編成と同じ共通エンジンで判定する。
+function isReplacementCandidate(player,slot,validatedRequirements){
+ return O.isCandidate(player,slot,validatedRequirements||[]);
 }
 function evaluateReplacement(result,slotNo,candidate){
  const combo=getComboDefinition(result.comboId),slots=SOURCE?.slotMap[result.comboId];if(!combo||!slots||!result.formed)return null;
  const picks=[];
  for(const slot of slots){const row=result.players.find(p=>p.slotNo===slot.slotNo);const p=slot.slotNo===slotNo?candidate:sourcePlayerMap.get(row?.playerId);if(!p)return null;picks.push(p);}
  const info=O.validate(combo,slots),slot=slots.find(s=>s.slotNo===slotNo);
- if(info.error||!slot||!isReplacementCandidate(candidate,slot,combo,info.requirements[slotNo]||[]))return null;
- const metric=O.evaluate(compatibleComboForPicks(combo,slots,picks),slots,picks,scoreMode);
+ if(info.error||!slot||!isReplacementCandidate(candidate,slot,info.requirements[slotNo]||[]))return null;
+ const metric=O.evaluate(combo,slots,picks,scoreMode);
  return metric?{...result,...metric,formed:true,optimization:'manual'}:null;
 }
 function pickCandidates(comboId,slotNo){
@@ -570,7 +544,7 @@ function pickCandidates(comboId,slotNo){
  const info=O.validate(combo,slots);if(info.error)return null;
  const existing=new Set(result.players.filter(p=>p.slotNo!==slotNo).map(p=>p.playerId));
  const scope=candidateModes.get(scoreMode+'|'+mode+'|'+comboId)||detailScope(comboId),favorites=new Set(loadFavoriteIds());
- const pool=SOURCE.players.filter(p=>!existing.has(playerId(p))&&isReplacementCandidate(p,slot,combo,info.requirements[slotNo]||[])&&(scope!=='available'||p.available===true)&&(scope!=='favorite'||favorites.has(playerId(p))));
+ const pool=SOURCE.players.filter(p=>!existing.has(playerId(p))&&isReplacementCandidate(p,slot,info.requirements[slotNo]||[])&&(scope!=='available'||p.available===true)&&(scope!=='favorite'||favorites.has(playerId(p))));
  const rows=pool.map(p=>{const evaluated=evaluateReplacement(result,slotNo,p);return evaluated?{p,result:evaluated,diff:evaluated.score-result.score}:null;}).filter(Boolean);
  rows.sort((a,b)=>b.result.score-a.result.score||playerId(a.p).localeCompare(playerId(b.p),'ja'));
  return {result,slot,scope,rows:rows.filter(x=>playerId(x.p)!==result.players.find(y=>y.slotNo===slotNo)?.playerId).slice(0,10)};

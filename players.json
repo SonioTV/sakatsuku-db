@@ -2873,7 +2873,7 @@
     "mainPosition": "CF",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "コントロールトラップ",
     "mainTrait": "不屈のドリブル突破",
     "category": "SP選手",
@@ -2881,7 +2881,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "CF"
     ],
@@ -2970,7 +2970,7 @@
     "mainPosition": "DM",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "鋭角的なタックル",
     "mainTrait": "ボールハンター",
     "category": "SP選手",
@@ -2978,7 +2978,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "DM"
     ],
@@ -3067,7 +3067,7 @@
     "mainPosition": "RW",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "高速クロス",
     "mainTrait": "懐の深いパサー",
     "category": "SP選手",
@@ -3075,7 +3075,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "RW"
     ],
@@ -3164,7 +3164,7 @@
     "mainPosition": "LW",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "狙いすましたシュート",
     "mainTrait": "ゴール前の落ち着き",
     "category": "SP選手",
@@ -3172,7 +3172,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "LW"
     ],
@@ -3261,7 +3261,7 @@
     "mainPosition": "CB",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "意外性のあるミドルパス",
     "mainTrait": "跳躍のパサー",
     "category": "SP選手",
@@ -3269,7 +3269,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "CB"
     ],
@@ -3358,7 +3358,7 @@
     "mainPosition": "CF",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "コントロールトラップ",
     "mainTrait": "切り裂くパサー",
     "category": "SP選手",
@@ -3366,7 +3366,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "CF"
     ],
@@ -3455,7 +3455,7 @@
     "mainPosition": "LM",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "華麗なトラップ",
     "mainTrait": "アジャイルターゲット",
     "category": "SP選手",
@@ -3463,7 +3463,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "LM"
     ],
@@ -3552,7 +3552,7 @@
     "mainPosition": "AM",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "コントロールトラップ",
     "mainTrait": "柔軟なキッカー",
     "category": "SP選手",
@@ -3560,7 +3560,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "AM"
     ],
@@ -3649,7 +3649,7 @@
     "mainPosition": "CB",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "冴え渡るインターセプト",
     "mainTrait": "アジャイルジャンパー",
     "category": "SP選手",
@@ -3657,7 +3657,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "CB"
     ],
@@ -3746,7 +3746,7 @@
     "mainPosition": "AM",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "強引な中央突破",
     "mainTrait": "懐の深いパサー",
     "category": "SP選手",
@@ -3754,7 +3754,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "AM"
     ],
@@ -3843,7 +3843,7 @@
     "mainPosition": "GK",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "驚異的なセービング",
     "mainTrait": "不動の守護神",
     "category": "SP選手",
@@ -3851,7 +3851,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "GK"
     ],
@@ -3940,7 +3940,7 @@
     "mainPosition": "CF",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "点で合わせるシュート",
     "mainTrait": "狙いすました強振",
     "category": "SP選手",
@@ -3948,7 +3948,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "CF"
     ],
@@ -4037,7 +4037,7 @@
     "mainPosition": "AM",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "狙いすましたシュート",
     "mainTrait": "冷静なチャンスメイク",
     "category": "SP選手",
@@ -4045,7 +4045,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "AM"
     ],
@@ -4134,7 +4134,7 @@
     "mainPosition": "LB",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "鋭角的なタックル",
     "mainTrait": "エアバトラー",
     "category": "SP選手",
@@ -4142,7 +4142,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "LB"
     ],
@@ -4231,7 +4231,7 @@
     "mainPosition": "RM",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "高速クロス",
     "mainTrait": "アジャイルターゲット",
     "category": "SP選手",
@@ -4239,7 +4239,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "RM"
     ],
@@ -4328,7 +4328,7 @@
     "mainPosition": "RM",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "華麗なトラップ",
     "mainTrait": "俊敏なドリブラー",
     "category": "SP選手",
@@ -4336,7 +4336,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "RM"
     ],
@@ -4425,7 +4425,7 @@
     "mainPosition": "DM",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "冴え渡るインターセプト",
     "mainTrait": "流麗なマーカー",
     "category": "SP選手",
@@ -4433,7 +4433,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "DM"
     ],
@@ -4522,7 +4522,7 @@
     "mainPosition": "LB",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "ダイナミックタックル",
     "mainTrait": "ムービングウォール",
     "category": "SP選手",
@@ -4530,7 +4530,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "LB"
     ],
@@ -4619,7 +4619,7 @@
     "mainPosition": "RW",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "切り裂くドリブル",
     "mainTrait": "ムービングターゲット",
     "category": "SP選手",
@@ -4627,7 +4627,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "RW"
     ],
@@ -4716,7 +4716,7 @@
     "mainPosition": "RB",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "テクニカルドリブル",
     "mainTrait": "無限のアジリティ",
     "category": "SP選手",
@@ -4724,7 +4724,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "RB"
     ],
@@ -4813,7 +4813,7 @@
     "mainPosition": "LW",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "確信のロングシュート",
     "mainTrait": "パワフルキッカー",
     "category": "SP選手",
@@ -4821,7 +4821,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "LW"
     ],
@@ -4910,7 +4910,7 @@
     "mainPosition": "RB",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "冴え渡るインターセプト",
     "mainTrait": "エンドレスマーカー",
     "category": "SP選手",
@@ -4918,7 +4918,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "RB"
     ],
@@ -5007,7 +5007,7 @@
     "mainPosition": "DM",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "確信のロングシュート",
     "mainTrait": "ロングキッカー",
     "category": "SP選手",
@@ -5015,7 +5015,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "DM"
     ],
@@ -5104,7 +5104,7 @@
     "mainPosition": "GK",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "コントロールフィード",
     "mainTrait": "守勢のキッカー",
     "category": "SP選手",
@@ -5112,7 +5112,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "GK"
     ],
@@ -5201,7 +5201,7 @@
     "mainPosition": "LM",
     "acquisitionMethod": "ガチャ",
     "acquisitionPlace": "SP選手スカウト（R1/R2）",
-    "availablePeriod": "終了日未定",
+    "availablePeriod": "2026年12月16日まで",
     "mainSkill": "テクニカルドリブル",
     "mainTrait": "スピードランナー",
     "category": "SP選手",
@@ -5209,7 +5209,7 @@
     "growthType": "超早熟",
     "implementedDate": "2026-01-22",
     "rarity": "★2",
-    "available": true,
+    "available": false,
     "suitablePositions": [
       "LM"
     ],
