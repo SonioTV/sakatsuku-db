@@ -2425,10 +2425,18 @@
 .comboRankRainbow{background:var(--rainbow-rank);color:#242136}
 .comboDetailCard.rank-rainbow{border-color:#cdb9e5;border-left-color:#9874c4;background:linear-gradient(135deg,#fff5f9,#f5f0ff,#f0f9ff)}
 #playStyleGrid .imgTile{min-width:0;max-width:100%;height:100%}
-#playStyleGrid .lbl{white-space:normal;overflow-wrap:anywhere}
+/* コンボ検索：タイルの内幅と文字数に合わせてラベルを1行に収める */
+#playStyleGrid{--style-label-size:17px}
+#playStyleGrid .imgTile{container-type:inline-size}
+#playStyleGrid .imgTile .lbl{
+  white-space:nowrap;
+  overflow-wrap:normal;
+  font-size:min(var(--style-label-size),calc((100cqi - 2px) / var(--style-label-length)));
+}
+@media(max-width:768px){#playStyleGrid{--style-label-size:12px}}
+@media(max-width:390px){#playStyleGrid{--style-label-size:11px}}
 #playStyleGrid .styleIconFallback{width:120px;height:80px;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;background:#eef3f9;color:#35516b;border:1px dashed #a9bdd1;border-radius:10px;font-size:12px;font-weight:900;max-width:100%}
 #playStyleGrid .styleIconFallback[hidden],#playStyleGrid img[hidden]{display:none}
-#playStyleGrid .newStyleMark{display:block;color:#155f80;font-size:10px;font-weight:900;margin-top:3px}
 .comboNoConditionInfo{padding:10px 12px;border:1px solid #b7cfe5;border-radius:12px;background:#f3f8ff;color:#173d64;font-weight:800;line-height:1.6;overflow-wrap:anywhere}
 .freePositionPicker{margin:12px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .freePositionPicker button{flex:0 0 auto;min-width:52px;min-height:44px;padding:7px;border-radius:10px;border:2px solid #bfc6d6;background:#fff;color:#173d64;font-weight:900;cursor:pointer}
@@ -3529,7 +3537,7 @@ const PLAYSTYLES = [
   {key:"パサー", group:"MF", img:"img/style/passer.png"},
   {key:"セントラルMF", group:"MF", img:"img/style/centralmf.png"},
 
-  {key:"ハードマーカー", group:"MF", img:"img/style/hardmarker.png"},
+  {key:"ハードマーカー", group:"DE", img:"img/style/hardmarker.png"},
   {key:"ストッパー", group:"DE", img:"img/style/stopper.png"},
   {key:"組立CB", group:"DE", img:"img/style/buildupcb.png"},
 
@@ -3542,13 +3550,13 @@ const PLAYSTYLES = [
   {key:"スイーパーGK", group:"GK", img:"img/style/sweepergk.png"},
 
   // ロスター3：配列順は既存の集計用に維持。検索UIでは group 別に表示。
-  {key:"ボックスストライカー", group:"FW", img:"img/style/boxstriker.png", isNew:true},
-  {key:"スペーススナッチャー", group:"FW", img:"img/style/spacesnatcher.png", isNew:true},
-  {key:"カットインシューター", group:"FW", img:"img/style/cutinshooter.png", isNew:true},
-  {key:"ナンバー10", group:"MF", img:"img/style/number10.png", isNew:true},
-  {key:"ボックストゥボックス", group:"MF", img:"img/style/boxtobox.png", isNew:true},
-  {key:"チャンスメーカー", group:"MF", img:"img/style/chancemaker.png", isNew:true},
-  {key:"ウィングバック", group:"DE", img:"img/style/wingback.png", isNew:true},
+  {key:"ボックスストライカー", group:"FW", img:"img/style/boxstriker.png"},
+  {key:"スペーススナッチャー", group:"FW", img:"img/style/spacesnatcher.png"},
+  {key:"カットインシューター", group:"FW", img:"img/style/cutinshooter.png"},
+  {key:"ナンバー10", group:"MF", img:"img/style/number10.png"},
+  {key:"ボックストゥボックス", group:"MF", img:"img/style/boxtobox.png"},
+  {key:"チャンスメーカー", group:"MF", img:"img/style/chancemaker.png"},
+  {key:"ウィングバック", group:"DE", img:"img/style/wingback.png"},
 ];
 
 const POS_LAYOUT = [
@@ -3605,15 +3613,17 @@ renderSelectedConditions();
 
   // playstyle tiles
   const sg = document.getElementById("playStyleGrid");
-  // 表示のみを4系統に分類。配列順・検索キーは変更しない。
+  // 表示のみを4系統に分類。集計用の配列順・検索キーは維持する。
+  const displayStyles = [...PLAYSTYLES];
+  const hardMarker = displayStyles.splice(displayStyles.findIndex(s=>s.key==="ハードマーカー"), 1)[0];
+  displayStyles.splice(displayStyles.findIndex(s=>s.key==="クリエイティブFB") + 1, 0, hardMarker);
   sg.innerHTML = ["FW","MF","DE","GK"].map(group=>`
     <div class="styleGroupHeading" data-style-group="${group}" role="heading" aria-level="4">【${group}系】</div>
-    ${PLAYSTYLES.filter(s=>s.group===group).map(s=>`
+    ${displayStyles.filter(s=>s.group===group).map(s=>`
     <div class="imgTile" data-style="${esc(s.key)}" role="button" tabindex="0">
       <img src="${esc(s.img)}" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
       <div class="styleIconFallback" hidden aria-hidden="true">PS</div>
-      <div class="lbl">${esc(s.key)}</div>
-      ${s.isNew ? '<span class="newStyleMark">NEW</span>' : ''}
+      <div class="lbl" style="--style-label-length:${[...s.key].length}">${esc(s.key)}</div>
     </div>
     `).join("")}
   `).join("");
@@ -4867,7 +4877,64 @@ function setupFilterUI(){
 
   fPolicy.innerHTML = `<option value="">（ポリシー）</option>` + policies.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("");
   fPos.innerHTML = `<option value="">（ポジション）</option>` + pos.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("");
-  fStyle.innerHTML = `<option value="">（プレイスタイル）</option>` + styles.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("");
+  const PLAYSTYLE_GROUPS = [
+  {
+    "label": "FW系",
+    "styles": [
+      "ストライカー",
+      "ラインブレーカー",
+      "ポストプレーヤー",
+      "ワイドストライカー",
+      "サイドアタッカー",
+      "ドリブラー",
+      "ボックスストライカー",
+      "スペーススナッチャー",
+      "カットインシューター"
+    ]
+  },
+  {
+    "label": "MF系",
+    "styles": [
+      "アタッカー",
+      "パサー",
+      "セントラルMF",
+      "ナンバー10",
+      "ボックストゥボックス",
+      "チャンスメーカー"
+    ]
+  },
+  {
+    "label": "DE系",
+    "styles": [
+      "ストッパー",
+      "組立CB",
+      "スプリントCB",
+      "攻撃的FB",
+      "守備的FB",
+      "クリエイティブFB",
+      "ハードマーカー",
+      "ウィングバック"
+    ]
+  },
+  {
+    "label": "GK系",
+    "styles": [
+      "オーソドックスGK",
+      "スイーパーGK"
+    ]
+  }
+];
+const PLAYSTYLE_ORDER = PLAYSTYLE_GROUPS.flatMap(g=>g.styles);
+
+function groupedPlaystyleOptions(values, option){
+  const grouped = PLAYSTYLE_GROUPS.map(g=>{
+    const items = g.styles.filter(v=>values.includes(v));
+    return items.length ? `<optgroup label="${g.label}">${items.map(option).join("")}</optgroup>` : "";
+  }).join("");
+  const others = values.filter(v=>!PLAYSTYLE_ORDER.includes(v));
+  return grouped + (others.length ? `<optgroup label="その他">${others.map(option).join("")}</optgroup>` : "");
+}
+  fStyle.innerHTML = `<option value="">（プレイスタイル）</option>` + groupedPlaystyleOptions(styles, x=>`<option value="${esc(x)}">${esc(x)}</option>`);
   fMetric.innerHTML = `<option value="overall">（参照値：初期総合力）</option><option value="maxUpgrade">（参照値：最大強化）</option>`;
   fPlace.innerHTML = `<option value="">（入手場所）</option>` + places.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("");
 

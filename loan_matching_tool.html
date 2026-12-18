@@ -524,11 +524,67 @@ function setError(msg){
   els.err.style.display = "block";
   els.err.textContent = msg;
 }
+const PLAYSTYLE_GROUPS = [
+  {
+    "label": "FW系",
+    "styles": [
+      "ストライカー",
+      "ラインブレーカー",
+      "ポストプレーヤー",
+      "ワイドストライカー",
+      "サイドアタッカー",
+      "ドリブラー",
+      "ボックスストライカー",
+      "スペーススナッチャー",
+      "カットインシューター"
+    ]
+  },
+  {
+    "label": "MF系",
+    "styles": [
+      "アタッカー",
+      "パサー",
+      "セントラルMF",
+      "ナンバー10",
+      "ボックストゥボックス",
+      "チャンスメーカー"
+    ]
+  },
+  {
+    "label": "DE系",
+    "styles": [
+      "ストッパー",
+      "組立CB",
+      "スプリントCB",
+      "攻撃的FB",
+      "守備的FB",
+      "クリエイティブFB",
+      "ハードマーカー",
+      "ウィングバック"
+    ]
+  },
+  {
+    "label": "GK系",
+    "styles": [
+      "オーソドックスGK",
+      "スイーパーGK"
+    ]
+  }
+];
+const PLAYSTYLE_ORDER = PLAYSTYLE_GROUPS.flatMap(g=>g.styles);
+
+function groupedPlaystyleOptions(values, option){
+  const grouped = PLAYSTYLE_GROUPS.map(g=>{
+    const items = g.styles.filter(v=>values.includes(v));
+    return items.length ? `<optgroup label="${g.label}">${items.map(option).join("")}</optgroup>` : "";
+  }).join("");
+  const others = values.filter(v=>!PLAYSTYLE_ORDER.includes(v));
+  return grouped + (others.length ? `<optgroup label="その他">${others.map(option).join("")}</optgroup>` : "");
+}
 function buildSelect(selectEl, options, placeholder){
   const current = selectEl.value;
-  const list = [`<option value="">${esc(placeholder)}</option>`]
-    .concat(options.map(v => `<option value="${esc(v)}">${esc(v)}</option>`));
-  selectEl.innerHTML = list.join("");
+  const option = v=>`<option value="${esc(v)}">${esc(v)}</option>`;
+  selectEl.innerHTML = `<option value="">${esc(placeholder)}</option>` + (selectEl === els.playStyle ? groupedPlaystyleOptions(options, option) : options.map(option).join(""));
   if(options.includes(current)) selectEl.value = current;
 }
 function parseLoan(entry){
