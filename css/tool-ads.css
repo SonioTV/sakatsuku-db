@@ -1,0 +1,31 @@
+/* Tool-only manual AdSense slots. No fixed/sticky ads. */
+.tool-ads {
+  box-sizing: border-box;
+  position: static;
+  display: block;
+  width: 100%;
+  max-width: 728px;
+  min-width: 0;
+  margin: 24px auto;
+  padding: 0;
+  text-align: center;
+  clear: both;
+}
+body > .tool-ads { width: calc(100% - 24px); }
+.tool-ads--bottom { margin-top: 32px; margin-bottom: 80px; }
+.tool-ads__label {
+  display: block;
+  margin: 0 0 6px;
+  color: #64748b;
+  font: 12px/1.5 system-ui, sans-serif;
+  font-weight: 400;
+  text-align: center;
+}
+.tool-ads > ins.adsbygoogle { min-width: 0; }
+/* Google recommends 150px separation from game controls. */
+.tool-ads--game.tool-ads--top { margin-bottom: 150px; }
+.tool-ads--game.tool-ads--bottom { margin-top: 150px; }
+/* Collapse only confirmed unfilled units; never hide filled ads. */
+.tool-ads:has(> ins[data-ad-status="unfilled"]) { display: none; }
+/* Only the site's own floating control is temporarily hidden on overlap. */
+.tool-ads-control-obscured { visibility: hidden !important; }
