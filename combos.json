@@ -3531,5 +3531,52 @@
       }
     ],
     "combo_requirements": []
+  },
+  {
+    "comboId": "C072",
+    "name": "ブルー・トライアンフ'26",
+    "formation": "4-3-3B",
+    "rank": "虹",
+    "combo_policys": [
+      "ポゼッション"
+    ],
+    "requiredPlayers": 0,
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "日本代表強化ログインボーナス",
+    "availablePeriod": "2027年2月3日まで",
+    "effect": "ショートパス、キープ力、ボールタッチ、タックル、敏捷性が80%アップ。フィールド上にいる日本選手1人あたり、上記能力が追加で、上記能力が追加で3%強化される",
+    "effects": [
+      {
+        "status": "ショートパス",
+        "value": 80,
+        "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+        "additionalValue": 3
+      },
+      {
+        "status": "キープ力",
+        "value": 80,
+        "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+        "additionalValue": 3
+      },
+      {
+        "status": "ボールタッチ",
+        "value": 80,
+        "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+        "additionalValue": 3
+      },
+      {
+        "status": "タックル",
+        "value": 80,
+        "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+        "additionalValue": 3
+      },
+      {
+        "status": "敏捷性",
+        "value": 80,
+        "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+        "additionalValue": 3
+      }
+    ],
+    "combo_requirements": []
   }
 ]

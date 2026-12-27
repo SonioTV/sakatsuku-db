@@ -1,15 +1,250 @@
 {
   "schemaVersion": 1,
   "algorithmVersion": "team-optimizer-v2-20261028",
-  "sourceHash": "e2949153432034db59b69dd98ef8f0d1173d0334de156a4306e498509838eced",
-  "generatedAt": "2026-12-18T05:45:11.275Z",
+  "sourceHash": "b627a4ed143d525bb783ddc1eb3cb9000495a5788fa5f7f1883cf8c285253ff6",
+  "generatedAt": "2026-12-27T07:51:48.504Z",
   "scoring": "per-stat-floor-policy5-combo-nation-and-favorable-match-count",
   "modes": {
     "all": {
       "eligiblePlayers": 544,
-      "formed": 71,
+      "formed": 72,
       "unformed": 0,
       "results": [
+        {
+          "comboId": "C072",
+          "name": "ブルー・トライアンフ'26",
+          "rank": "虹",
+          "policy": "ポゼッション",
+          "formation": "4-3-3B",
+          "effects": [
+            {
+              "status": "ショートパス",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "キープ力",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "ボールタッチ",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "タックル",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "敏捷性",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            }
+          ],
+          "requirements": [],
+          "formed": true,
+          "reason": "",
+          "baseReal": 176547,
+          "policyGain": 7919,
+          "buffGain": 58838,
+          "buffedReal": 243304,
+          "advantageGain": 24330,
+          "advantageReal": 267634,
+          "score": 243304,
+          "players": [
+            {
+              "slotNo": 1,
+              "position": "GK",
+              "x": 50,
+              "y": 90,
+              "playerId": "P0511",
+              "playerName": "中村航輔〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "オーソドックスGK",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15572,
+              "policyGain": 769,
+              "buffGain": 4033,
+              "buffedReal": 20374
+            },
+            {
+              "slotNo": 2,
+              "position": "CB",
+              "x": 60,
+              "y": 70,
+              "playerId": "P0475",
+              "playerName": "宮本優太〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ハードマーカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15999,
+              "policyGain": 792,
+              "buffGain": 5205,
+              "buffedReal": 21996
+            },
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "x": 40,
+              "y": 70,
+              "playerId": "P0219",
+              "playerName": "坪井慶介［J12025GOAL!DEN］",
+              "nationality": "日本",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15898,
+              "policyGain": 785,
+              "buffGain": 5331,
+              "buffedReal": 22014
+            },
+            {
+              "slotNo": 4,
+              "position": "LB",
+              "x": 15,
+              "y": 60,
+              "playerId": "P0508",
+              "playerName": "初瀬亮〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ウィングバック",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16349,
+              "policyGain": 809,
+              "buffGain": 5524,
+              "buffedReal": 22682
+            },
+            {
+              "slotNo": 5,
+              "position": "RB",
+              "x": 85,
+              "y": 60,
+              "playerId": "P0111",
+              "playerName": "藤原奏哉",
+              "nationality": "日本",
+              "playStyle": "攻撃的FB",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15477,
+              "policyGain": 767,
+              "buffGain": 5370,
+              "buffedReal": 21614
+            },
+            {
+              "slotNo": 6,
+              "position": "DM",
+              "x": 60,
+              "y": 50,
+              "playerId": "P0576",
+              "playerName": "遠藤航〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ハードマーカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16566,
+              "policyGain": 821,
+              "buffGain": 5645,
+              "buffedReal": 23032
+            },
+            {
+              "slotNo": 7,
+              "position": "DM",
+              "x": 40,
+              "y": 50,
+              "playerId": "P0215",
+              "playerName": "中村憲剛［J12025GOAL!DEN］",
+              "nationality": "日本",
+              "playStyle": "セントラルMF",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16220,
+              "policyGain": 804,
+              "buffGain": 5585,
+              "buffedReal": 22609
+            },
+            {
+              "slotNo": 8,
+              "position": "AM",
+              "x": 50,
+              "y": 30,
+              "playerId": "P0548",
+              "playerName": "奥村晃司〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ナンバー10",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16057,
+              "policyGain": 795,
+              "buffGain": 5448,
+              "buffedReal": 22300
+            },
+            {
+              "slotNo": 9,
+              "position": "LW",
+              "x": 15,
+              "y": 18,
+              "playerId": "P0009",
+              "playerName": "三苫薫",
+              "nationality": "日本",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15936,
+              "policyGain": 787,
+              "buffGain": 5566,
+              "buffedReal": 22289
+            },
+            {
+              "slotNo": 10,
+              "position": "RW",
+              "x": 85,
+              "y": 18,
+              "playerId": "P0425",
+              "playerName": "久保建英〔2026〕",
+              "nationality": "日本",
+              "playStyle": "アタッカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16542,
+              "policyGain": 0,
+              "buffGain": 5643,
+              "buffedReal": 22185
+            },
+            {
+              "slotNo": 11,
+              "position": "CF",
+              "x": 50,
+              "y": 10,
+              "playerId": "P0216",
+              "playerName": "柿谷曜一朗［J12025GOAL!DEN］",
+              "nationality": "日本",
+              "playStyle": "ラインブレーカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 15931,
+              "policyGain": 790,
+              "buffGain": 5488,
+              "buffedReal": 22209
+            }
+          ],
+          "policyCount": 10,
+          "advantageRate": 10,
+          "nationalityBonus": {
+            "nationality": "日本",
+            "count": 11
+          },
+          "optimization": "exact",
+          "overallRank": 1
+        },
         {
           "comboId": "C060",
           "name": "レ・ブルー'26",
@@ -270,7 +505,7 @@
             "count": 10
           },
           "optimization": "exact",
-          "overallRank": 1
+          "overallRank": 2
         },
         {
           "comboId": "C061",
@@ -532,7 +767,7 @@
             "count": 11
           },
           "optimization": "exact",
-          "overallRank": 2
+          "overallRank": 3
         },
         {
           "comboId": "C066",
@@ -754,7 +989,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 3
+          "overallRank": 4
         },
         {
           "comboId": "C070",
@@ -976,7 +1211,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 4
+          "overallRank": 5
         },
         {
           "comboId": "C067",
@@ -1198,7 +1433,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 5
+          "overallRank": 6
         },
         {
           "comboId": "C064",
@@ -1420,7 +1655,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 6
+          "overallRank": 7
         },
         {
           "comboId": "C065",
@@ -1642,7 +1877,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 7
+          "overallRank": 8
         },
         {
           "comboId": "C071",
@@ -1864,7 +2099,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 8
+          "overallRank": 9
         },
         {
           "comboId": "C068",
@@ -2086,7 +2321,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 9
+          "overallRank": 10
         },
         {
           "comboId": "C059",
@@ -2348,7 +2583,7 @@
             "count": 10
           },
           "optimization": "exact",
-          "overallRank": 10
+          "overallRank": 11
         },
         {
           "comboId": "C058",
@@ -2610,7 +2845,7 @@
             "count": 10
           },
           "optimization": "exact",
-          "overallRank": 11
+          "overallRank": 12
         },
         {
           "comboId": "C069",
@@ -2832,7 +3067,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 12
+          "overallRank": 13
         },
         {
           "comboId": "C026",
@@ -3075,7 +3310,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 13
+          "overallRank": 14
         },
         {
           "comboId": "C029",
@@ -3318,7 +3553,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 14
+          "overallRank": 15
         },
         {
           "comboId": "C025",
@@ -3561,7 +3796,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 15
+          "overallRank": 16
         },
         {
           "comboId": "C062",
@@ -3812,7 +4047,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 16
+          "overallRank": 17
         },
         {
           "comboId": "C027",
@@ -4055,7 +4290,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 17
+          "overallRank": 18
         },
         {
           "comboId": "C045",
@@ -4298,7 +4533,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 18
+          "overallRank": 19
         },
         {
           "comboId": "C030",
@@ -4541,7 +4776,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 19
+          "overallRank": 20
         },
         {
           "comboId": "C031",
@@ -4784,7 +5019,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 20
+          "overallRank": 21
         },
         {
           "comboId": "C053",
@@ -5027,7 +5262,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 21
+          "overallRank": 22
         },
         {
           "comboId": "C046",
@@ -5270,7 +5505,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 22
+          "overallRank": 23
         },
         {
           "comboId": "C057",
@@ -5513,7 +5748,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 23
+          "overallRank": 24
         },
         {
           "comboId": "C056",
@@ -5756,7 +5991,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 24
+          "overallRank": 25
         },
         {
           "comboId": "C063",
@@ -5974,7 +6209,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 25
+          "overallRank": 26
         },
         {
           "comboId": "C055",
@@ -6217,7 +6452,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 26
+          "overallRank": 27
         },
         {
           "comboId": "C032",
@@ -6460,7 +6695,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 27
+          "overallRank": 28
         },
         {
           "comboId": "C047",
@@ -6703,7 +6938,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 28
+          "overallRank": 29
         },
         {
           "comboId": "C054",
@@ -6946,7 +7181,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 29
+          "overallRank": 30
         },
         {
           "comboId": "C048",
@@ -7189,7 +7424,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 30
+          "overallRank": 31
         },
         {
           "comboId": "C028",
@@ -7432,7 +7667,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 31
+          "overallRank": 32
         },
         {
           "comboId": "C043",
@@ -7671,7 +7906,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 32
+          "overallRank": 33
         },
         {
           "comboId": "C034",
@@ -7910,7 +8145,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 33
+          "overallRank": 34
         },
         {
           "comboId": "C022",
@@ -8149,7 +8384,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 34
+          "overallRank": 35
         },
         {
           "comboId": "C051",
@@ -8388,7 +8623,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 35
+          "overallRank": 36
         },
         {
           "comboId": "C041",
@@ -8627,7 +8862,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 36
+          "overallRank": 37
         },
         {
           "comboId": "C052",
@@ -8866,7 +9101,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 37
+          "overallRank": 38
         },
         {
           "comboId": "C038",
@@ -9105,7 +9340,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 38
+          "overallRank": 39
         },
         {
           "comboId": "C035",
@@ -9344,7 +9579,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 39
+          "overallRank": 40
         },
         {
           "comboId": "C044",
@@ -9583,7 +9818,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 40
+          "overallRank": 41
         },
         {
           "comboId": "C039",
@@ -9822,7 +10057,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 41
+          "overallRank": 42
         },
         {
           "comboId": "C036",
@@ -10061,7 +10296,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 42
+          "overallRank": 43
         },
         {
           "comboId": "C049",
@@ -10300,7 +10535,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 43
+          "overallRank": 44
         },
         {
           "comboId": "C037",
@@ -10539,7 +10774,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 44
+          "overallRank": 45
         },
         {
           "comboId": "C050",
@@ -10778,7 +11013,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 45
+          "overallRank": 46
         },
         {
           "comboId": "C024",
@@ -11017,7 +11252,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 46
+          "overallRank": 47
         },
         {
           "comboId": "C042",
@@ -11256,7 +11491,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 47
+          "overallRank": 48
         },
         {
           "comboId": "C033",
@@ -11495,7 +11730,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 48
+          "overallRank": 49
         },
         {
           "comboId": "C023",
@@ -11734,7 +11969,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 49
+          "overallRank": 50
         },
         {
           "comboId": "C040",
@@ -11973,7 +12208,7 @@
           "advantageRate": 3.5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 50
+          "overallRank": 51
         },
         {
           "comboId": "C019",
@@ -12204,7 +12439,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 51
+          "overallRank": 52
         },
         {
           "comboId": "C020",
@@ -12435,7 +12670,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 52
+          "overallRank": 53
         },
         {
           "comboId": "C018",
@@ -12666,7 +12901,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 53
+          "overallRank": 54
         },
         {
           "comboId": "C021",
@@ -12905,7 +13140,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 54
+          "overallRank": 55
         },
         {
           "comboId": "C015",
@@ -13136,7 +13371,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 55
+          "overallRank": 56
         },
         {
           "comboId": "C016",
@@ -13367,7 +13602,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 56
+          "overallRank": 57
         },
         {
           "comboId": "C013",
@@ -13598,7 +13833,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 57
+          "overallRank": 58
         },
         {
           "comboId": "C017",
@@ -13829,7 +14064,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 58
+          "overallRank": 59
         },
         {
           "comboId": "C014",
@@ -14060,7 +14295,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 59
+          "overallRank": 60
         },
         {
           "comboId": "C011",
@@ -14279,7 +14514,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 60
+          "overallRank": 61
         },
         {
           "comboId": "C012",
@@ -14498,7 +14733,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 61
+          "overallRank": 62
         },
         {
           "comboId": "C009",
@@ -14717,7 +14952,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 62
+          "overallRank": 63
         },
         {
           "comboId": "C005",
@@ -14936,7 +15171,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 63
+          "overallRank": 64
         },
         {
           "comboId": "C010",
@@ -15155,7 +15390,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 64
+          "overallRank": 65
         },
         {
           "comboId": "C007",
@@ -15374,7 +15609,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 65
+          "overallRank": 66
         },
         {
           "comboId": "C004",
@@ -15593,7 +15828,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 66
+          "overallRank": 67
         },
         {
           "comboId": "C003",
@@ -15812,7 +16047,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 67
+          "overallRank": 68
         },
         {
           "comboId": "C008",
@@ -16031,7 +16266,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 68
+          "overallRank": 69
         },
         {
           "comboId": "C006",
@@ -16250,7 +16485,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 69
+          "overallRank": 70
         },
         {
           "comboId": "C001",
@@ -16469,7 +16704,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 70
+          "overallRank": 71
         },
         {
           "comboId": "C002",
@@ -16688,15 +16923,250 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 71
+          "overallRank": 72
         }
       ]
     },
     "available": {
       "eligiblePlayers": 150,
-      "formed": 60,
+      "formed": 61,
       "unformed": 11,
       "results": [
+        {
+          "comboId": "C072",
+          "name": "ブルー・トライアンフ'26",
+          "rank": "虹",
+          "policy": "ポゼッション",
+          "formation": "4-3-3B",
+          "effects": [
+            {
+              "status": "ショートパス",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "キープ力",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "ボールタッチ",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "タックル",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "敏捷性",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            }
+          ],
+          "requirements": [],
+          "formed": true,
+          "reason": "",
+          "baseReal": 176907,
+          "policyGain": 7950,
+          "buffGain": 56979,
+          "buffedReal": 241836,
+          "advantageGain": 24183,
+          "advantageReal": 266019,
+          "score": 241836,
+          "players": [
+            {
+              "slotNo": 1,
+              "position": "GK",
+              "x": 50,
+              "y": 90,
+              "playerId": "P0511",
+              "playerName": "中村航輔〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "オーソドックスGK",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15572,
+              "policyGain": 769,
+              "buffGain": 3925,
+              "buffedReal": 20266
+            },
+            {
+              "slotNo": 2,
+              "position": "CB",
+              "x": 60,
+              "y": 70,
+              "playerId": "P0475",
+              "playerName": "宮本優太〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ハードマーカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15999,
+              "policyGain": 792,
+              "buffGain": 5068,
+              "buffedReal": 21859
+            },
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "x": 40,
+              "y": 70,
+              "playerId": "P0544",
+              "playerName": "山田奈央〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ハードマーカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15782,
+              "policyGain": 781,
+              "buffGain": 5200,
+              "buffedReal": 21763
+            },
+            {
+              "slotNo": 4,
+              "position": "LB",
+              "x": 15,
+              "y": 60,
+              "playerId": "P0508",
+              "playerName": "初瀬亮〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ウィングバック",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16349,
+              "policyGain": 809,
+              "buffGain": 5377,
+              "buffedReal": 22535
+            },
+            {
+              "slotNo": 5,
+              "position": "RB",
+              "x": 85,
+              "y": 60,
+              "playerId": "P0491",
+              "playerName": "中村帆高〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "攻撃的FB",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16129,
+              "policyGain": 0,
+              "buffGain": 5332,
+              "buffedReal": 21461
+            },
+            {
+              "slotNo": 6,
+              "position": "DM",
+              "x": 60,
+              "y": 50,
+              "playerId": "P0542",
+              "playerName": "藤原健介〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "パサー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16092,
+              "policyGain": 797,
+              "buffGain": 5342,
+              "buffedReal": 22231
+            },
+            {
+              "slotNo": 7,
+              "position": "DM",
+              "x": 40,
+              "y": 50,
+              "playerId": "P0576",
+              "playerName": "遠藤航〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ハードマーカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16566,
+              "policyGain": 821,
+              "buffGain": 5495,
+              "buffedReal": 22882
+            },
+            {
+              "slotNo": 8,
+              "position": "AM",
+              "x": 50,
+              "y": 30,
+              "playerId": "P0513",
+              "playerName": "横山夢樹〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "アタッカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16065,
+              "policyGain": 792,
+              "buffGain": 5297,
+              "buffedReal": 22154
+            },
+            {
+              "slotNo": 9,
+              "position": "LW",
+              "x": 15,
+              "y": 18,
+              "playerId": "P0569",
+              "playerName": "キリアン・エンバペ〔2026-2027〕",
+              "nationality": "フランス",
+              "playStyle": "ストライカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16598,
+              "policyGain": 821,
+              "buffGain": 5385,
+              "buffedReal": 22804
+            },
+            {
+              "slotNo": 10,
+              "position": "RW",
+              "x": 85,
+              "y": 18,
+              "playerId": "P0476",
+              "playerName": "金子拓郎〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15799,
+              "policyGain": 780,
+              "buffGain": 5350,
+              "buffedReal": 21929
+            },
+            {
+              "slotNo": 11,
+              "position": "CF",
+              "x": 50,
+              "y": 10,
+              "playerId": "P0494",
+              "playerName": "小林悠〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ラインブレーカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15956,
+              "policyGain": 788,
+              "buffGain": 5208,
+              "buffedReal": 21952
+            }
+          ],
+          "policyCount": 10,
+          "advantageRate": 10,
+          "nationalityBonus": {
+            "nationality": "日本",
+            "count": 10
+          },
+          "optimization": "exact",
+          "overallRank": 1
+        },
         {
           "comboId": "C065",
           "name": "ディアボロ・ディ・ミラノ'05",
@@ -16917,7 +17387,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 1
+          "overallRank": 2
         },
         {
           "comboId": "C068",
@@ -17139,7 +17609,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 2
+          "overallRank": 3
         },
         {
           "comboId": "C066",
@@ -17361,7 +17831,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 3
+          "overallRank": 4
         },
         {
           "comboId": "C067",
@@ -17583,7 +18053,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 4
+          "overallRank": 5
         },
         {
           "comboId": "C064",
@@ -17805,7 +18275,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 5
+          "overallRank": 6
         },
         {
           "comboId": "C071",
@@ -18027,7 +18497,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 6
+          "overallRank": 7
         },
         {
           "comboId": "C070",
@@ -18249,7 +18719,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 7
+          "overallRank": 8
         },
         {
           "comboId": "C069",
@@ -18471,7 +18941,7 @@
           "advantageRate": 3,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 8
+          "overallRank": 9
         },
         {
           "comboId": "C061",
@@ -18733,7 +19203,7 @@
             "count": 4
           },
           "optimization": "exact",
-          "overallRank": 9
+          "overallRank": 10
         },
         {
           "comboId": "C059",
@@ -18995,7 +19465,7 @@
             "count": 4
           },
           "optimization": "exact",
-          "overallRank": 10
+          "overallRank": 11
         },
         {
           "comboId": "C025",
@@ -19238,7 +19708,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 11
+          "overallRank": 12
         },
         {
           "comboId": "C063",
@@ -19456,7 +19926,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 12
+          "overallRank": 13
         },
         {
           "comboId": "C030",
@@ -19699,7 +20169,7 @@
           "advantageRate": 3.5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 13
+          "overallRank": 14
         },
         {
           "comboId": "C060",
@@ -19961,7 +20431,7 @@
             "count": 2
           },
           "optimization": "exact",
-          "overallRank": 14
+          "overallRank": 15
         },
         {
           "comboId": "C026",
@@ -20204,7 +20674,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 15
+          "overallRank": 16
         },
         {
           "comboId": "C062",
@@ -20455,7 +20925,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 16
+          "overallRank": 17
         },
         {
           "comboId": "C045",
@@ -20698,7 +21168,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 17
+          "overallRank": 18
         },
         {
           "comboId": "C031",
@@ -20941,7 +21411,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 18
+          "overallRank": 19
         },
         {
           "comboId": "C048",
@@ -21184,7 +21654,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 19
+          "overallRank": 20
         },
         {
           "comboId": "C046",
@@ -21427,7 +21897,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 20
+          "overallRank": 21
         },
         {
           "comboId": "C054",
@@ -21670,7 +22140,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 21
+          "overallRank": 22
         },
         {
           "comboId": "C056",
@@ -21913,7 +22383,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 22
+          "overallRank": 23
         },
         {
           "comboId": "C053",
@@ -22156,7 +22626,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 23
+          "overallRank": 24
         },
         {
           "comboId": "C034",
@@ -22395,7 +22865,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 24
+          "overallRank": 25
         },
         {
           "comboId": "C050",
@@ -22634,7 +23104,7 @@
           "advantageRate": 3.5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 25
+          "overallRank": 26
         },
         {
           "comboId": "C044",
@@ -22873,7 +23343,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 26
+          "overallRank": 27
         },
         {
           "comboId": "C041",
@@ -23112,7 +23582,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 27
+          "overallRank": 28
         },
         {
           "comboId": "C022",
@@ -23351,7 +23821,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 28
+          "overallRank": 29
         },
         {
           "comboId": "C036",
@@ -23590,7 +24060,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 29
+          "overallRank": 30
         },
         {
           "comboId": "C052",
@@ -23829,7 +24299,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 30
+          "overallRank": 31
         },
         {
           "comboId": "C042",
@@ -24068,7 +24538,7 @@
           "advantageRate": 3.5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 31
+          "overallRank": 32
         },
         {
           "comboId": "C035",
@@ -24307,7 +24777,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 32
+          "overallRank": 33
         },
         {
           "comboId": "C043",
@@ -24546,7 +25016,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 33
+          "overallRank": 34
         },
         {
           "comboId": "C051",
@@ -24785,7 +25255,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 34
+          "overallRank": 35
         },
         {
           "comboId": "C039",
@@ -25024,7 +25494,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 35
+          "overallRank": 36
         },
         {
           "comboId": "C040",
@@ -25263,7 +25733,7 @@
           "advantageRate": 3.5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 36
+          "overallRank": 37
         },
         {
           "comboId": "C037",
@@ -25502,7 +25972,7 @@
           "advantageRate": 3.5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 37
+          "overallRank": 38
         },
         {
           "comboId": "C024",
@@ -25741,7 +26211,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 38
+          "overallRank": 39
         },
         {
           "comboId": "C049",
@@ -25980,7 +26450,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 39
+          "overallRank": 40
         },
         {
           "comboId": "C033",
@@ -26219,7 +26689,7 @@
           "advantageRate": 3.5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 40
+          "overallRank": 41
         },
         {
           "comboId": "C015",
@@ -26450,7 +26920,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 41
+          "overallRank": 42
         },
         {
           "comboId": "C018",
@@ -26681,7 +27151,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 42
+          "overallRank": 43
         },
         {
           "comboId": "C019",
@@ -26912,7 +27382,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 43
+          "overallRank": 44
         },
         {
           "comboId": "C020",
@@ -27143,7 +27613,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 44
+          "overallRank": 45
         },
         {
           "comboId": "C013",
@@ -27374,7 +27844,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 45
+          "overallRank": 46
         },
         {
           "comboId": "C021",
@@ -27613,7 +28083,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 46
+          "overallRank": 47
         },
         {
           "comboId": "C016",
@@ -27844,7 +28314,7 @@
           "advantageRate": 3.5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 47
+          "overallRank": 48
         },
         {
           "comboId": "C017",
@@ -28075,7 +28545,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 48
+          "overallRank": 49
         },
         {
           "comboId": "C014",
@@ -28306,7 +28776,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 49
+          "overallRank": 50
         },
         {
           "comboId": "C012",
@@ -28525,7 +28995,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 50
+          "overallRank": 51
         },
         {
           "comboId": "C011",
@@ -28744,7 +29214,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 51
+          "overallRank": 52
         },
         {
           "comboId": "C010",
@@ -28963,7 +29433,7 @@
           "advantageRate": 3.5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 52
+          "overallRank": 53
         },
         {
           "comboId": "C009",
@@ -29182,7 +29652,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 53
+          "overallRank": 54
         },
         {
           "comboId": "C005",
@@ -29401,7 +29871,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 54
+          "overallRank": 55
         },
         {
           "comboId": "C008",
@@ -29620,7 +30090,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 55
+          "overallRank": 56
         },
         {
           "comboId": "C004",
@@ -29839,7 +30309,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 56
+          "overallRank": 57
         },
         {
           "comboId": "C007",
@@ -30058,7 +30528,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 57
+          "overallRank": 58
         },
         {
           "comboId": "C003",
@@ -30277,7 +30747,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 58
+          "overallRank": 59
         },
         {
           "comboId": "C001",
@@ -30496,7 +30966,7 @@
           "advantageRate": 3.5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 59
+          "overallRank": 60
         },
         {
           "comboId": "C002",
@@ -30715,7 +31185,7 @@
           "advantageRate": 4,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 60
+          "overallRank": 61
         },
         {
           "comboId": "C006",
@@ -31389,9 +31859,244 @@
   "advantageModes": {
     "all": {
       "eligiblePlayers": 544,
-      "formed": 71,
+      "formed": 72,
       "unformed": 0,
       "results": [
+        {
+          "comboId": "C072",
+          "name": "ブルー・トライアンフ'26",
+          "rank": "虹",
+          "policy": "ポゼッション",
+          "formation": "4-3-3B",
+          "effects": [
+            {
+              "status": "ショートパス",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "キープ力",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "ボールタッチ",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "タックル",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "敏捷性",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            }
+          ],
+          "requirements": [],
+          "formed": true,
+          "reason": "",
+          "baseReal": 175804,
+          "policyGain": 8699,
+          "buffGain": 58691,
+          "buffedReal": 243194,
+          "advantageGain": 48638,
+          "advantageReal": 291832,
+          "score": 291832,
+          "players": [
+            {
+              "slotNo": 1,
+              "position": "GK",
+              "x": 50,
+              "y": 90,
+              "playerId": "P0511",
+              "playerName": "中村航輔〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "オーソドックスGK",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15572,
+              "policyGain": 769,
+              "buffGain": 4033,
+              "buffedReal": 20374
+            },
+            {
+              "slotNo": 2,
+              "position": "CB",
+              "x": 60,
+              "y": 70,
+              "playerId": "P0475",
+              "playerName": "宮本優太〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ハードマーカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15999,
+              "policyGain": 792,
+              "buffGain": 5205,
+              "buffedReal": 21996
+            },
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "x": 40,
+              "y": 70,
+              "playerId": "P0219",
+              "playerName": "坪井慶介［J12025GOAL!DEN］",
+              "nationality": "日本",
+              "playStyle": "ストッパー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15898,
+              "policyGain": 785,
+              "buffGain": 5331,
+              "buffedReal": 22014
+            },
+            {
+              "slotNo": 4,
+              "position": "LB",
+              "x": 15,
+              "y": 60,
+              "playerId": "P0508",
+              "playerName": "初瀬亮〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ウィングバック",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16349,
+              "policyGain": 809,
+              "buffGain": 5524,
+              "buffedReal": 22682
+            },
+            {
+              "slotNo": 5,
+              "position": "RB",
+              "x": 85,
+              "y": 60,
+              "playerId": "P0111",
+              "playerName": "藤原奏哉",
+              "nationality": "日本",
+              "playStyle": "攻撃的FB",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15477,
+              "policyGain": 767,
+              "buffGain": 5370,
+              "buffedReal": 21614
+            },
+            {
+              "slotNo": 6,
+              "position": "DM",
+              "x": 60,
+              "y": 50,
+              "playerId": "P0576",
+              "playerName": "遠藤航〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ハードマーカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16566,
+              "policyGain": 821,
+              "buffGain": 5645,
+              "buffedReal": 23032
+            },
+            {
+              "slotNo": 7,
+              "position": "DM",
+              "x": 40,
+              "y": 50,
+              "playerId": "P0215",
+              "playerName": "中村憲剛［J12025GOAL!DEN］",
+              "nationality": "日本",
+              "playStyle": "セントラルMF",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16220,
+              "policyGain": 804,
+              "buffGain": 5585,
+              "buffedReal": 22609
+            },
+            {
+              "slotNo": 8,
+              "position": "AM",
+              "x": 50,
+              "y": 30,
+              "playerId": "P0548",
+              "playerName": "奥村晃司〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ナンバー10",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16057,
+              "policyGain": 795,
+              "buffGain": 5448,
+              "buffedReal": 22300
+            },
+            {
+              "slotNo": 9,
+              "position": "LW",
+              "x": 15,
+              "y": 18,
+              "playerId": "P0009",
+              "playerName": "三苫薫",
+              "nationality": "日本",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15936,
+              "policyGain": 787,
+              "buffGain": 5566,
+              "buffedReal": 22289
+            },
+            {
+              "slotNo": 10,
+              "position": "RW",
+              "x": 85,
+              "y": 18,
+              "playerId": "P0476",
+              "playerName": "金子拓郎〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15799,
+              "policyGain": 780,
+              "buffGain": 5496,
+              "buffedReal": 22075
+            },
+            {
+              "slotNo": 11,
+              "position": "CF",
+              "x": 50,
+              "y": 10,
+              "playerId": "P0216",
+              "playerName": "柿谷曜一朗［J12025GOAL!DEN］",
+              "nationality": "日本",
+              "playStyle": "ラインブレーカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 15931,
+              "policyGain": 790,
+              "buffGain": 5488,
+              "buffedReal": 22209
+            }
+          ],
+          "policyCount": 11,
+          "advantageRate": 20,
+          "nationalityBonus": {
+            "nationality": "日本",
+            "count": 11
+          },
+          "optimization": "exact",
+          "overallRank": 1
+        },
         {
           "comboId": "C060",
           "name": "レ・ブルー'26",
@@ -31652,7 +32357,7 @@
             "count": 10
           },
           "optimization": "exact",
-          "overallRank": 1
+          "overallRank": 2
         },
         {
           "comboId": "C061",
@@ -31914,7 +32619,7 @@
             "count": 11
           },
           "optimization": "exact",
-          "overallRank": 2
+          "overallRank": 3
         },
         {
           "comboId": "C066",
@@ -32136,7 +32841,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 3
+          "overallRank": 4
         },
         {
           "comboId": "C070",
@@ -32358,7 +33063,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 4
+          "overallRank": 5
         },
         {
           "comboId": "C067",
@@ -32580,7 +33285,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 5
+          "overallRank": 6
         },
         {
           "comboId": "C064",
@@ -32802,7 +33507,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 6
+          "overallRank": 7
         },
         {
           "comboId": "C065",
@@ -33024,7 +33729,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 7
+          "overallRank": 8
         },
         {
           "comboId": "C071",
@@ -33246,7 +33951,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 8
+          "overallRank": 9
         },
         {
           "comboId": "C068",
@@ -33468,7 +34173,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 9
+          "overallRank": 10
         },
         {
           "comboId": "C059",
@@ -33730,7 +34435,7 @@
             "count": 10
           },
           "optimization": "exact",
-          "overallRank": 10
+          "overallRank": 11
         },
         {
           "comboId": "C058",
@@ -33992,7 +34697,7 @@
             "count": 10
           },
           "optimization": "exact",
-          "overallRank": 11
+          "overallRank": 12
         },
         {
           "comboId": "C069",
@@ -34214,7 +34919,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 12
+          "overallRank": 13
         },
         {
           "comboId": "C029",
@@ -34457,7 +35162,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 13
+          "overallRank": 14
         },
         {
           "comboId": "C026",
@@ -34700,7 +35405,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 14
+          "overallRank": 15
         },
         {
           "comboId": "C025",
@@ -34943,7 +35648,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 15
+          "overallRank": 16
         },
         {
           "comboId": "C062",
@@ -35194,7 +35899,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 16
+          "overallRank": 17
         },
         {
           "comboId": "C027",
@@ -35437,7 +36142,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 17
+          "overallRank": 18
         },
         {
           "comboId": "C045",
@@ -35680,7 +36385,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 18
+          "overallRank": 19
         },
         {
           "comboId": "C031",
@@ -35923,7 +36628,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 19
+          "overallRank": 20
         },
         {
           "comboId": "C030",
@@ -36166,7 +36871,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 20
+          "overallRank": 21
         },
         {
           "comboId": "C053",
@@ -36409,7 +37114,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 21
+          "overallRank": 22
         },
         {
           "comboId": "C046",
@@ -36652,7 +37357,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 22
+          "overallRank": 23
         },
         {
           "comboId": "C057",
@@ -36895,7 +37600,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 23
+          "overallRank": 24
         },
         {
           "comboId": "C056",
@@ -37138,7 +37843,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 24
+          "overallRank": 25
         },
         {
           "comboId": "C063",
@@ -37356,7 +38061,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 25
+          "overallRank": 26
         },
         {
           "comboId": "C032",
@@ -37599,7 +38304,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 26
+          "overallRank": 27
         },
         {
           "comboId": "C047",
@@ -37842,7 +38547,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 27
+          "overallRank": 28
         },
         {
           "comboId": "C054",
@@ -38085,7 +38790,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 28
+          "overallRank": 29
         },
         {
           "comboId": "C055",
@@ -38328,7 +39033,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 29
+          "overallRank": 30
         },
         {
           "comboId": "C048",
@@ -38571,7 +39276,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 30
+          "overallRank": 31
         },
         {
           "comboId": "C028",
@@ -38814,7 +39519,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 31
+          "overallRank": 32
         },
         {
           "comboId": "C043",
@@ -39053,7 +39758,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 32
+          "overallRank": 33
         },
         {
           "comboId": "C034",
@@ -39292,7 +39997,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 33
+          "overallRank": 34
         },
         {
           "comboId": "C022",
@@ -39531,7 +40236,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 34
+          "overallRank": 35
         },
         {
           "comboId": "C051",
@@ -39770,7 +40475,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 35
+          "overallRank": 36
         },
         {
           "comboId": "C041",
@@ -40009,7 +40714,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 36
+          "overallRank": 37
         },
         {
           "comboId": "C052",
@@ -40248,7 +40953,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 37
+          "overallRank": 38
         },
         {
           "comboId": "C038",
@@ -40487,7 +41192,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 38
+          "overallRank": 39
         },
         {
           "comboId": "C035",
@@ -40726,7 +41431,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 39
+          "overallRank": 40
         },
         {
           "comboId": "C044",
@@ -40965,7 +41670,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 40
+          "overallRank": 41
         },
         {
           "comboId": "C039",
@@ -41204,7 +41909,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 41
+          "overallRank": 42
         },
         {
           "comboId": "C036",
@@ -41443,7 +42148,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 42
+          "overallRank": 43
         },
         {
           "comboId": "C050",
@@ -41682,7 +42387,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 43
+          "overallRank": 44
         },
         {
           "comboId": "C037",
@@ -41921,7 +42626,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 44
+          "overallRank": 45
         },
         {
           "comboId": "C024",
@@ -42160,7 +42865,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 45
+          "overallRank": 46
         },
         {
           "comboId": "C049",
@@ -42399,7 +43104,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 46
+          "overallRank": 47
         },
         {
           "comboId": "C042",
@@ -42638,7 +43343,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 47
+          "overallRank": 48
         },
         {
           "comboId": "C033",
@@ -42877,7 +43582,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 48
+          "overallRank": 49
         },
         {
           "comboId": "C023",
@@ -43116,7 +43821,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 49
+          "overallRank": 50
         },
         {
           "comboId": "C040",
@@ -43355,7 +44060,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 50
+          "overallRank": 51
         },
         {
           "comboId": "C019",
@@ -43586,7 +44291,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 51
+          "overallRank": 52
         },
         {
           "comboId": "C020",
@@ -43817,7 +44522,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 52
+          "overallRank": 53
         },
         {
           "comboId": "C021",
@@ -44056,7 +44761,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 53
+          "overallRank": 54
         },
         {
           "comboId": "C015",
@@ -44287,7 +44992,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 54
+          "overallRank": 55
         },
         {
           "comboId": "C018",
@@ -44518,7 +45223,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 55
+          "overallRank": 56
         },
         {
           "comboId": "C017",
@@ -44749,7 +45454,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 56
+          "overallRank": 57
         },
         {
           "comboId": "C014",
@@ -44980,7 +45685,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 57
+          "overallRank": 58
         },
         {
           "comboId": "C012",
@@ -45199,7 +45904,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 58
+          "overallRank": 59
         },
         {
           "comboId": "C005",
@@ -45418,7 +46123,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 59
+          "overallRank": 60
         },
         {
           "comboId": "C011",
@@ -45637,7 +46342,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 60
+          "overallRank": 61
         },
         {
           "comboId": "C004",
@@ -45856,7 +46561,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 61
+          "overallRank": 62
         },
         {
           "comboId": "C007",
@@ -46075,7 +46780,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 62
+          "overallRank": 63
         },
         {
           "comboId": "C010",
@@ -46294,7 +46999,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 63
+          "overallRank": 64
         },
         {
           "comboId": "C003",
@@ -46513,7 +47218,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 64
+          "overallRank": 65
         },
         {
           "comboId": "C008",
@@ -46732,7 +47437,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 65
+          "overallRank": 66
         },
         {
           "comboId": "C006",
@@ -46951,7 +47656,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 66
+          "overallRank": 67
         },
         {
           "comboId": "C001",
@@ -47170,7 +47875,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 67
+          "overallRank": 68
         },
         {
           "comboId": "C002",
@@ -47389,7 +48094,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 68
+          "overallRank": 69
         },
         {
           "comboId": "C016",
@@ -47620,7 +48325,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 69
+          "overallRank": 70
         },
         {
           "comboId": "C013",
@@ -47851,7 +48556,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 70
+          "overallRank": 71
         },
         {
           "comboId": "C009",
@@ -48070,13 +48775,13 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 71
+          "overallRank": 72
         }
       ]
     },
     "available": {
       "eligiblePlayers": 150,
-      "formed": 60,
+      "formed": 61,
       "unformed": 11,
       "results": [
         {
@@ -49412,6 +50117,241 @@
           "overallRank": 6
         },
         {
+          "comboId": "C072",
+          "name": "ブルー・トライアンフ'26",
+          "rank": "虹",
+          "policy": "ポゼッション",
+          "formation": "4-3-3B",
+          "effects": [
+            {
+              "status": "ショートパス",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "キープ力",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "ボールタッチ",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "タックル",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            },
+            {
+              "status": "敏捷性",
+              "value": 80,
+              "additionalCondition": "フィールド上にいる日本選手1人あたり、上記能力が追加で",
+              "additionalValue": 3
+            }
+          ],
+          "requirements": [],
+          "formed": true,
+          "reason": "",
+          "baseReal": 176907,
+          "policyGain": 7950,
+          "buffGain": 56979,
+          "buffedReal": 241836,
+          "advantageGain": 24183,
+          "advantageReal": 266019,
+          "score": 266019,
+          "players": [
+            {
+              "slotNo": 1,
+              "position": "GK",
+              "x": 50,
+              "y": 90,
+              "playerId": "P0511",
+              "playerName": "中村航輔〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "オーソドックスGK",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15572,
+              "policyGain": 769,
+              "buffGain": 3925,
+              "buffedReal": 20266
+            },
+            {
+              "slotNo": 2,
+              "position": "CB",
+              "x": 60,
+              "y": 70,
+              "playerId": "P0475",
+              "playerName": "宮本優太〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ハードマーカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15999,
+              "policyGain": 792,
+              "buffGain": 5068,
+              "buffedReal": 21859
+            },
+            {
+              "slotNo": 3,
+              "position": "CB",
+              "x": 40,
+              "y": 70,
+              "playerId": "P0544",
+              "playerName": "山田奈央〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ハードマーカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15782,
+              "policyGain": 781,
+              "buffGain": 5200,
+              "buffedReal": 21763
+            },
+            {
+              "slotNo": 4,
+              "position": "LB",
+              "x": 15,
+              "y": 60,
+              "playerId": "P0508",
+              "playerName": "初瀬亮〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ウィングバック",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16349,
+              "policyGain": 809,
+              "buffGain": 5377,
+              "buffedReal": 22535
+            },
+            {
+              "slotNo": 5,
+              "position": "RB",
+              "x": 85,
+              "y": 60,
+              "playerId": "P0491",
+              "playerName": "中村帆高〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "攻撃的FB",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16129,
+              "policyGain": 0,
+              "buffGain": 5332,
+              "buffedReal": 21461
+            },
+            {
+              "slotNo": 6,
+              "position": "DM",
+              "x": 60,
+              "y": 50,
+              "playerId": "P0542",
+              "playerName": "藤原健介〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "パサー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16092,
+              "policyGain": 797,
+              "buffGain": 5342,
+              "buffedReal": 22231
+            },
+            {
+              "slotNo": 7,
+              "position": "DM",
+              "x": 40,
+              "y": 50,
+              "playerId": "P0576",
+              "playerName": "遠藤航〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ハードマーカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16566,
+              "policyGain": 821,
+              "buffGain": 5495,
+              "buffedReal": 22882
+            },
+            {
+              "slotNo": 8,
+              "position": "AM",
+              "x": 50,
+              "y": 30,
+              "playerId": "P0513",
+              "playerName": "横山夢樹〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "アタッカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 16065,
+              "policyGain": 792,
+              "buffGain": 5297,
+              "buffedReal": 22154
+            },
+            {
+              "slotNo": 9,
+              "position": "LW",
+              "x": 15,
+              "y": 18,
+              "playerId": "P0569",
+              "playerName": "キリアン・エンバペ〔2026-2027〕",
+              "nationality": "フランス",
+              "playStyle": "ストライカー",
+              "playStyleLv": 3,
+              "required": false,
+              "baseReal": 16598,
+              "policyGain": 821,
+              "buffGain": 5385,
+              "buffedReal": 22804
+            },
+            {
+              "slotNo": 10,
+              "position": "RW",
+              "x": 85,
+              "y": 18,
+              "playerId": "P0476",
+              "playerName": "金子拓郎〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ドリブラー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15799,
+              "policyGain": 780,
+              "buffGain": 5350,
+              "buffedReal": 21929
+            },
+            {
+              "slotNo": 11,
+              "position": "CF",
+              "x": 50,
+              "y": 10,
+              "playerId": "P0494",
+              "playerName": "小林悠〔2026-2027〕",
+              "nationality": "日本",
+              "playStyle": "ラインブレーカー",
+              "playStyleLv": 2,
+              "required": false,
+              "baseReal": 15956,
+              "policyGain": 788,
+              "buffGain": 5208,
+              "buffedReal": 21952
+            }
+          ],
+          "policyCount": 10,
+          "advantageRate": 10,
+          "nationalityBonus": {
+            "nationality": "日本",
+            "count": 10
+          },
+          "optimization": "heuristic",
+          "overallRank": 7
+        },
+        {
           "comboId": "C034",
           "name": "シュヴァルツ・ゲルベン'16",
           "rank": "銀",
@@ -49648,7 +50588,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 7
+          "overallRank": 8
         },
         {
           "comboId": "C044",
@@ -49887,7 +50827,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 8
+          "overallRank": 9
         },
         {
           "comboId": "C022",
@@ -50126,7 +51066,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 9
+          "overallRank": 10
         },
         {
           "comboId": "C043",
@@ -50365,7 +51305,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 10
+          "overallRank": 11
         },
         {
           "comboId": "C036",
@@ -50604,7 +51544,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 11
+          "overallRank": 12
         },
         {
           "comboId": "C061",
@@ -50866,7 +51806,7 @@
             "count": 4
           },
           "optimization": "heuristic",
-          "overallRank": 12
+          "overallRank": 13
         },
         {
           "comboId": "C062",
@@ -51117,7 +52057,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 13
+          "overallRank": 14
         },
         {
           "comboId": "C063",
@@ -51335,7 +52275,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 14
+          "overallRank": 15
         },
         {
           "comboId": "C017",
@@ -51566,7 +52506,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 15
+          "overallRank": 16
         },
         {
           "comboId": "C060",
@@ -51828,7 +52768,7 @@
             "count": 1
           },
           "optimization": "heuristic",
-          "overallRank": 16
+          "overallRank": 17
         },
         {
           "comboId": "C071",
@@ -52050,7 +52990,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 17
+          "overallRank": 18
         },
         {
           "comboId": "C054",
@@ -52293,7 +53233,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 18
+          "overallRank": 19
         },
         {
           "comboId": "C031",
@@ -52536,7 +53476,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 19
+          "overallRank": 20
         },
         {
           "comboId": "C046",
@@ -52779,7 +53719,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 20
+          "overallRank": 21
         },
         {
           "comboId": "C056",
@@ -53022,7 +53962,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 21
+          "overallRank": 22
         },
         {
           "comboId": "C025",
@@ -53265,7 +54205,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 22
+          "overallRank": 23
         },
         {
           "comboId": "C069",
@@ -53487,7 +54427,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 23
+          "overallRank": 24
         },
         {
           "comboId": "C026",
@@ -53730,7 +54670,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 24
+          "overallRank": 25
         },
         {
           "comboId": "C030",
@@ -53973,7 +54913,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 25
+          "overallRank": 26
         },
         {
           "comboId": "C048",
@@ -54216,7 +55156,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 26
+          "overallRank": 27
         },
         {
           "comboId": "C045",
@@ -54459,7 +55399,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 27
+          "overallRank": 28
         },
         {
           "comboId": "C050",
@@ -54698,7 +55638,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 28
+          "overallRank": 29
         },
         {
           "comboId": "C052",
@@ -54937,7 +55877,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 29
+          "overallRank": 30
         },
         {
           "comboId": "C041",
@@ -55176,7 +56116,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 30
+          "overallRank": 31
         },
         {
           "comboId": "C051",
@@ -55415,7 +56355,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 31
+          "overallRank": 32
         },
         {
           "comboId": "C039",
@@ -55654,7 +56594,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 32
+          "overallRank": 33
         },
         {
           "comboId": "C005",
@@ -55873,7 +56813,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 33
+          "overallRank": 34
         },
         {
           "comboId": "C008",
@@ -56092,7 +57032,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 34
+          "overallRank": 35
         },
         {
           "comboId": "C004",
@@ -56311,7 +57251,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 35
+          "overallRank": 36
         },
         {
           "comboId": "C059",
@@ -56573,7 +57513,7 @@
             "count": 3
           },
           "optimization": "heuristic",
-          "overallRank": 36
+          "overallRank": 37
         },
         {
           "comboId": "C003",
@@ -56792,7 +57732,7 @@
           "advantageRate": 20,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 37
+          "overallRank": 38
         },
         {
           "comboId": "C024",
@@ -57031,7 +57971,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 38
+          "overallRank": 39
         },
         {
           "comboId": "C037",
@@ -57270,7 +58210,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 39
+          "overallRank": 40
         },
         {
           "comboId": "C033",
@@ -57509,7 +58449,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 40
+          "overallRank": 41
         },
         {
           "comboId": "C053",
@@ -57752,7 +58692,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 41
+          "overallRank": 42
         },
         {
           "comboId": "C015",
@@ -57983,7 +58923,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 42
+          "overallRank": 43
         },
         {
           "comboId": "C035",
@@ -58222,7 +59162,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 43
+          "overallRank": 44
         },
         {
           "comboId": "C018",
@@ -58453,7 +59393,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 44
+          "overallRank": 45
         },
         {
           "comboId": "C019",
@@ -58684,7 +59624,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 45
+          "overallRank": 46
         },
         {
           "comboId": "C020",
@@ -58915,7 +59855,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 46
+          "overallRank": 47
         },
         {
           "comboId": "C049",
@@ -59154,7 +60094,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 47
+          "overallRank": 48
         },
         {
           "comboId": "C042",
@@ -59393,7 +60333,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 48
+          "overallRank": 49
         },
         {
           "comboId": "C040",
@@ -59632,7 +60572,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 49
+          "overallRank": 50
         },
         {
           "comboId": "C014",
@@ -59863,7 +60803,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 50
+          "overallRank": 51
         },
         {
           "comboId": "C021",
@@ -60102,7 +61042,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 51
+          "overallRank": 52
         },
         {
           "comboId": "C013",
@@ -60333,7 +61273,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 52
+          "overallRank": 53
         },
         {
           "comboId": "C016",
@@ -60564,7 +61504,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 53
+          "overallRank": 54
         },
         {
           "comboId": "C012",
@@ -60783,7 +61723,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 54
+          "overallRank": 55
         },
         {
           "comboId": "C009",
@@ -61002,7 +61942,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 55
+          "overallRank": 56
         },
         {
           "comboId": "C007",
@@ -61221,7 +62161,7 @@
           "advantageRate": 10,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 56
+          "overallRank": 57
         },
         {
           "comboId": "C011",
@@ -61440,7 +62380,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 57
+          "overallRank": 58
         },
         {
           "comboId": "C010",
@@ -61659,7 +62599,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 58
+          "overallRank": 59
         },
         {
           "comboId": "C002",
@@ -61878,7 +62818,7 @@
           "advantageRate": 7,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 59
+          "overallRank": 60
         },
         {
           "comboId": "C001",
@@ -62097,7 +63037,7 @@
           "advantageRate": 5,
           "nationalityBonus": null,
           "optimization": "exact",
-          "overallRank": 60
+          "overallRank": 61
         },
         {
           "comboId": "C006",
