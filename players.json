@@ -59539,5 +59539,1663 @@
         "traitDescription": "絶好調"
       }
     ]
+  },
+  {
+    "player_id": "P0604",
+    "playerId": "P0604",
+    "name": "山度士",
+    "overall": 6100,
+    "maxUpgrade": 13344,
+    "policy": "カウンター",
+    "playStyle": "アタッカー",
+    "playStyleLv": 2,
+    "mainPosition": "AM",
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "香港レジェンドSP選手パック",
+    "availablePeriod": "2026年12月30日まで",
+    "mainSkill": "敵陣を切り裂くパス",
+    "mainTrait": "懐の深いパサー",
+    "category": "SP選手",
+    "nationality": "香港特別行政区",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-16",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "AM"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 898,
+        "kickPower": 785,
+        "composure": 898
+      },
+      "PAS": {
+        "shortPass": 927,
+        "longPass": 909,
+        "kickAccuracy": 891
+      },
+      "DRB": {
+        "breakthrough": 905,
+        "ballKeeping": 914,
+        "ballTouch": 916
+      },
+      "DEF": {
+        "tackleSaving": 795,
+        "passCutReaction": 766,
+        "markOneOnOne": 743
+      },
+      "PHY": {
+        "jump": 755,
+        "contact": 713,
+        "stamina": 773
+      },
+      "SPD": {
+        "speed": 749,
+        "agility": 858
+      }
+    },
+    "tendencies": {
+      "attack": 0,
+      "defense": 0,
+      "dribble": 0,
+      "shoot": 0,
+      "longShoot": 0,
+      "shortPass": 0,
+      "longPass": 1,
+      "throughPass": 0,
+      "cutIn": 0,
+      "keep": 0,
+      "delay": 0,
+      "forwardRun": -1,
+      "feint": 0,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "敵陣を切り裂くパス",
+        "skillId": "SK0051",
+        "skillRank": "銅",
+        "skillCategory": "ショートパス"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "懐の深いパサー",
+        "traitId": "TR0058",
+        "traitRank": "銀",
+        "traitDescription": "絶好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "柔軟なロングパサー",
+        "traitId": "TR0090",
+        "traitRank": "銅",
+        "traitDescription": "絶好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0605",
+    "playerId": "P0605",
+    "name": "鄭兆聰",
+    "overall": 5948,
+    "maxUpgrade": 13192,
+    "policy": "カウンター",
+    "playStyle": "ラインブレーカー",
+    "playStyleLv": 2,
+    "mainPosition": "CF",
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "香港レジェンドSP選手パック",
+    "availablePeriod": "2026年12月30日まで",
+    "mainSkill": "狙いすましたシュート",
+    "mainTrait": "アジャイルキッカー",
+    "category": "SP選手",
+    "nationality": "香港特別行政区",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-16",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "CF"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 891,
+        "kickPower": 892,
+        "composure": 869
+      },
+      "PAS": {
+        "shortPass": 840,
+        "longPass": 836,
+        "kickAccuracy": 834
+      },
+      "DRB": {
+        "breakthrough": 869,
+        "ballKeeping": 875,
+        "ballTouch": 840
+      },
+      "DEF": {
+        "tackleSaving": 737,
+        "passCutReaction": 755,
+        "markOneOnOne": 739
+      },
+      "PHY": {
+        "jump": 789,
+        "contact": 884,
+        "stamina": 760
+      },
+      "SPD": {
+        "speed": 886,
+        "agility": 887
+      }
+    },
+    "tendencies": {
+      "attack": 2,
+      "defense": -1,
+      "dribble": 0,
+      "shoot": 2,
+      "longShoot": 1,
+      "shortPass": -1,
+      "longPass": -1,
+      "throughPass": -1,
+      "cutIn": 0,
+      "keep": -1,
+      "delay": -1,
+      "forwardRun": 2,
+      "feint": 0,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "狙いすましたシュート",
+        "skillId": "SK0047",
+        "skillRank": "銅",
+        "skillCategory": "シュート"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "アジャイルキッカー",
+        "traitId": "TR0001",
+        "traitRank": "銀",
+        "traitDescription": "絶好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "力強いボールキープ",
+        "traitId": "TR0152",
+        "traitRank": "銅",
+        "traitDescription": "好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0606",
+    "playerId": "P0606",
+    "name": "ラゴス武威",
+    "overall": 5616,
+    "maxUpgrade": 11503,
+    "policy": "ポゼッション",
+    "playStyle": "パサー",
+    "playStyleLv": 2,
+    "mainPosition": "AM",
+    "acquisitionMethod": "その他",
+    "acquisitionPlace": "第6回サカつくチャレンジ累計スコア報酬",
+    "availablePeriod": "2026年12月31日まで",
+    "mainSkill": "敵陣を切り裂くパス",
+    "mainTrait": "懐の深いパサー",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-23",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "AM"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": null,
+        "kickPower": null,
+        "composure": null
+      },
+      "PAS": {
+        "shortPass": null,
+        "longPass": null,
+        "kickAccuracy": null
+      },
+      "DRB": {
+        "breakthrough": null,
+        "ballKeeping": null,
+        "ballTouch": null
+      },
+      "DEF": {
+        "tackleSaving": null,
+        "passCutReaction": null,
+        "markOneOnOne": null
+      },
+      "PHY": {
+        "jump": null,
+        "contact": null,
+        "stamina": null
+      },
+      "SPD": {
+        "speed": null,
+        "agility": null
+      }
+    },
+    "tendencies": {
+      "attack": 1,
+      "defense": 0,
+      "dribble": 0,
+      "shoot": 0,
+      "longShoot": 0,
+      "shortPass": 2,
+      "longPass": -1,
+      "throughPass": 0,
+      "cutIn": 0,
+      "keep": 0,
+      "delay": 0,
+      "forwardRun": -1,
+      "feint": 0,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "敵陣を切り裂くパス",
+        "skillId": "SK0051",
+        "skillRank": "銅",
+        "skillCategory": "ショートパス"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "懐の深いパサー",
+        "traitId": "TR0058",
+        "traitRank": "銀",
+        "traitDescription": "絶好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "柔軟なキッカー",
+        "traitId": "TR0089",
+        "traitRank": "銅",
+        "traitDescription": "途中出場"
+      }
+    ]
+  },
+  {
+    "player_id": "P0607",
+    "playerId": "P0607",
+    "name": "上田綺世〔2026 Ver.2〕",
+    "overall": 7275,
+    "maxUpgrade": 15935,
+    "policy": "ポゼッション",
+    "playStyle": "ボックスストライカー",
+    "playStyleLv": 2,
+    "mainPosition": "CF",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "アンストッパブルショット",
+    "mainTrait": "上空のハンター",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "CF"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 1098,
+        "kickPower": 1073,
+        "composure": 1090
+      },
+      "PAS": {
+        "shortPass": 918,
+        "longPass": 901,
+        "kickAccuracy": 934
+      },
+      "DRB": {
+        "breakthrough": 946,
+        "ballKeeping": 1058,
+        "ballTouch": 1008
+      },
+      "DEF": {
+        "tackleSaving": 782,
+        "passCutReaction": 786,
+        "markOneOnOne": 793
+      },
+      "PHY": {
+        "jump": 1091,
+        "contact": 1054,
+        "stamina": 994
+      },
+      "SPD": {
+        "speed": 936,
+        "agility": 1066
+      }
+    },
+    "tendencies": {
+      "attack": 2,
+      "defense": -2,
+      "dribble": 0,
+      "shoot": 2,
+      "longShoot": 0,
+      "shortPass": -1,
+      "longPass": -1,
+      "throughPass": -1,
+      "cutIn": -1,
+      "keep": 1,
+      "delay": -2,
+      "forwardRun": 0,
+      "feint": 0,
+      "press": -1
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "アンストッパブルショット",
+        "skillId": "SK0002",
+        "skillRank": "金",
+        "skillCategory": "シュート"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "上空のハンター",
+        "traitId": "TR0198",
+        "traitRank": "金",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "アジャイルキッカー",
+        "traitId": "TR0001",
+        "traitRank": "銀",
+        "traitDescription": "絶好調"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "力強いボールキープ",
+        "traitId": "TR0152",
+        "traitRank": "銅",
+        "traitDescription": "好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0608",
+    "playerId": "P0608",
+    "name": "前田大然〔2026 Ver.2〕",
+    "overall": 7118,
+    "maxUpgrade": 15574,
+    "policy": "ポゼッション",
+    "playStyle": "サイドアタッカー",
+    "playStyleLv": 2,
+    "mainPosition": "LW",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "カッティングエッジ",
+    "mainTrait": "ロケットスタート",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "LW",
+      "AM",
+      "CF"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 1039,
+        "kickPower": 943,
+        "composure": 1001
+      },
+      "PAS": {
+        "shortPass": 937,
+        "longPass": 920,
+        "kickAccuracy": 838
+      },
+      "DRB": {
+        "breakthrough": 1042,
+        "ballKeeping": 957,
+        "ballTouch": 995
+      },
+      "DEF": {
+        "tackleSaving": 848,
+        "passCutReaction": 911,
+        "markOneOnOne": 913
+      },
+      "PHY": {
+        "jump": 862,
+        "contact": 884,
+        "stamina": 1023
+      },
+      "SPD": {
+        "speed": 1085,
+        "agility": 1085
+      }
+    },
+    "tendencies": {
+      "attack": 1,
+      "defense": -1,
+      "dribble": 1,
+      "shoot": 0,
+      "longShoot": 0,
+      "shortPass": 0,
+      "longPass": 0,
+      "throughPass": 0,
+      "cutIn": -1,
+      "keep": 0,
+      "delay": -1,
+      "forwardRun": 2,
+      "feint": 1,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "カッティングエッジ",
+        "skillId": "SK0005",
+        "skillRank": "金",
+        "skillCategory": "ドリブル"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "ロケットスタート",
+        "traitId": "TR0199",
+        "traitRank": "金",
+        "traitDescription": "スタメン"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "スピードランナー",
+        "traitId": "TR0022",
+        "traitRank": "銀",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "強引なフィニッシュ",
+        "traitId": "TR0065",
+        "traitRank": "銅",
+        "traitDescription": "好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0609",
+    "playerId": "P0609",
+    "name": "中村敬斗〔2026 Ver.2〕",
+    "overall": 7100,
+    "maxUpgrade": 15437,
+    "policy": "ポゼッション",
+    "playStyle": "サイドアタッカー",
+    "playStyleLv": 2,
+    "mainPosition": "LW",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "シャペウトラップ",
+    "mainTrait": "切り札",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "LW"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 1059,
+        "kickPower": 984,
+        "composure": 1040
+      },
+      "PAS": {
+        "shortPass": 966,
+        "longPass": 959,
+        "kickAccuracy": 959
+      },
+      "DRB": {
+        "breakthrough": 1066,
+        "ballKeeping": 1041,
+        "ballTouch": 995
+      },
+      "DEF": {
+        "tackleSaving": 803,
+        "passCutReaction": 822,
+        "markOneOnOne": 829
+      },
+      "PHY": {
+        "jump": 860,
+        "contact": 910,
+        "stamina": 962
+      },
+      "SPD": {
+        "speed": 1015,
+        "agility": 995
+      }
+    },
+    "tendencies": {
+      "attack": 1,
+      "defense": -1,
+      "dribble": 1,
+      "shoot": 0,
+      "longShoot": 0,
+      "shortPass": 0,
+      "longPass": 0,
+      "throughPass": 0,
+      "cutIn": -1,
+      "keep": 0,
+      "delay": -1,
+      "forwardRun": 2,
+      "feint": 1,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "シャペウトラップ",
+        "skillId": "SK0012",
+        "skillRank": "銀",
+        "skillCategory": "トラップ"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "切り札",
+        "traitId": "TR0200",
+        "traitRank": "銀",
+        "traitDescription": "途中出場"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "強引なフィニッシュ",
+        "traitId": "TR0065",
+        "traitRank": "銀",
+        "traitDescription": "途中出場"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "冷静なボールキープ",
+        "traitId": "TR0158",
+        "traitRank": "銅",
+        "traitDescription": "途中出場"
+      }
+    ]
+  },
+  {
+    "player_id": "P0610",
+    "playerId": "P0610",
+    "name": "堂安律〔2026 Ver.2〕",
+    "overall": 7259,
+    "maxUpgrade": 16022,
+    "policy": "ポゼッション",
+    "playStyle": "ドリブラー",
+    "playStyleLv": 2,
+    "mainPosition": "RW",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "裂空の一撃",
+    "mainTrait": "多彩な足技",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "RW",
+      "AM"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 955,
+        "kickPower": 966,
+        "composure": 955
+      },
+      "PAS": {
+        "shortPass": 1017,
+        "longPass": 1027,
+        "kickAccuracy": 968
+      },
+      "DRB": {
+        "breakthrough": 1096,
+        "ballKeeping": 1087,
+        "ballTouch": 1070
+      },
+      "DEF": {
+        "tackleSaving": 873,
+        "passCutReaction": 848,
+        "markOneOnOne": 836
+      },
+      "PHY": {
+        "jump": 852,
+        "contact": 924,
+        "stamina": 1003
+      },
+      "SPD": {
+        "speed": 1065,
+        "agility": 1095
+      }
+    },
+    "tendencies": {
+      "attack": 2,
+      "defense": -1,
+      "dribble": 2,
+      "shoot": 1,
+      "longShoot": 0,
+      "shortPass": 0,
+      "longPass": -1,
+      "throughPass": 0,
+      "cutIn": 1,
+      "keep": 1,
+      "delay": -1,
+      "forwardRun": 1,
+      "feint": 2,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "裂空の一撃",
+        "skillId": "SK0089",
+        "skillRank": "銀",
+        "skillCategory": "ロングシュート"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "多彩な足技",
+        "traitId": "TR0177",
+        "traitRank": "金",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "高速のボールタッチ",
+        "traitId": "TR0077",
+        "traitRank": "銀",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "長短のキック",
+        "traitId": "TR0124",
+        "traitRank": "銅",
+        "traitDescription": "好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0611",
+    "playerId": "P0611",
+    "name": "久保建英〔2026 Ver.2〕",
+    "overall": 7377,
+    "maxUpgrade": 15860,
+    "policy": "ポゼッション",
+    "playStyle": "アタッカー",
+    "playStyleLv": 2,
+    "mainPosition": "AM",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "ファントムエッジ",
+    "mainTrait": "変幻自在のドリブラー",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "AM",
+      "RW"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 1053,
+        "kickPower": 977,
+        "composure": 1001
+      },
+      "PAS": {
+        "shortPass": 992,
+        "longPass": 1035,
+        "kickAccuracy": 1049
+      },
+      "DRB": {
+        "breakthrough": 1095,
+        "ballKeeping": 1097,
+        "ballTouch": 1090
+      },
+      "DEF": {
+        "tackleSaving": 894,
+        "passCutReaction": 930,
+        "markOneOnOne": 911
+      },
+      "PHY": {
+        "jump": 891,
+        "contact": 948,
+        "stamina": 958
+      },
+      "SPD": {
+        "speed": 1002,
+        "agility": 1021
+      }
+    },
+    "tendencies": {
+      "attack": 0,
+      "defense": 0,
+      "dribble": 0,
+      "shoot": 0,
+      "longShoot": 0,
+      "shortPass": 1,
+      "longPass": 0,
+      "throughPass": 0,
+      "cutIn": 0,
+      "keep": 0,
+      "delay": 0,
+      "forwardRun": -1,
+      "feint": 0,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "ファントムエッジ",
+        "skillId": "SK0090",
+        "skillRank": "金",
+        "skillCategory": "ドリブル"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "変幻自在のドリブラー",
+        "traitId": "TR0140",
+        "traitRank": "金",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "精密なフィニッシュ",
+        "traitId": "TR0106",
+        "traitRank": "銀",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "快速のロングパサー",
+        "traitId": "TR0057",
+        "traitRank": "銅",
+        "traitDescription": "絶好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0612",
+    "playerId": "P0612",
+    "name": "伊東純也〔2026 Ver.2〕",
+    "overall": 7197,
+    "maxUpgrade": 15434,
+    "policy": "ポゼッション",
+    "playStyle": "ウィングバック",
+    "playStyleLv": 2,
+    "mainPosition": "RM",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "オープンスペースの演出家",
+    "mainTrait": "切り札",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "RM",
+      "RB",
+      "RW"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 857,
+        "kickPower": 834,
+        "composure": 860
+      },
+      "PAS": {
+        "shortPass": 1014,
+        "longPass": 1051,
+        "kickAccuracy": 1015
+      },
+      "DRB": {
+        "breakthrough": 1070,
+        "ballKeeping": 993,
+        "ballTouch": 994
+      },
+      "DEF": {
+        "tackleSaving": 939,
+        "passCutReaction": 964,
+        "markOneOnOne": 954
+      },
+      "PHY": {
+        "jump": 789,
+        "contact": 840,
+        "stamina": 991
+      },
+      "SPD": {
+        "speed": 1073,
+        "agility": 1044
+      }
+    },
+    "tendencies": {
+      "attack": 1,
+      "defense": 1,
+      "dribble": 0,
+      "shoot": 0,
+      "longShoot": 0,
+      "shortPass": 1,
+      "longPass": 1,
+      "throughPass": 1,
+      "cutIn": -2,
+      "keep": -1,
+      "delay": 0,
+      "forwardRun": 1,
+      "feint": 0,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "オープンスペースの演出家",
+        "skillId": "SK0004",
+        "skillRank": "銀",
+        "skillCategory": "ドリブル"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "切り札",
+        "traitId": "TR0200",
+        "traitRank": "銀",
+        "traitDescription": "途中出場"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "スピードドリブラー",
+        "traitId": "TR0021",
+        "traitRank": "銀",
+        "traitDescription": "途中出場"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "機敏なロングパサー",
+        "traitId": "TR0061",
+        "traitRank": "銅",
+        "traitDescription": "途中出場"
+      }
+    ]
+  },
+  {
+    "player_id": "P0613",
+    "playerId": "P0613",
+    "name": "鎌田大地〔2026 Ver.2〕",
+    "overall": 7148,
+    "maxUpgrade": 15797,
+    "policy": "ポゼッション",
+    "playStyle": "パサー",
+    "playStyleLv": 2,
+    "mainPosition": "DM",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "攻撃の号令",
+    "mainTrait": "正確無比なキック",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "DM"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 961,
+        "kickPower": 917,
+        "composure": 958
+      },
+      "PAS": {
+        "shortPass": 1092,
+        "longPass": 1083,
+        "kickAccuracy": 1080
+      },
+      "DRB": {
+        "breakthrough": 996,
+        "ballKeeping": 1048,
+        "ballTouch": 1064
+      },
+      "DEF": {
+        "tackleSaving": 917,
+        "passCutReaction": 905,
+        "markOneOnOne": 891
+      },
+      "PHY": {
+        "jump": 881,
+        "contact": 930,
+        "stamina": 1068
+      },
+      "SPD": {
+        "speed": 961,
+        "agility": 1035
+      }
+    },
+    "tendencies": {
+      "attack": 1,
+      "defense": 0,
+      "dribble": 0,
+      "shoot": 0,
+      "longShoot": 0,
+      "shortPass": 2,
+      "longPass": -1,
+      "throughPass": 0,
+      "cutIn": 0,
+      "keep": 0,
+      "delay": 0,
+      "forwardRun": -1,
+      "feint": 0,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "攻撃の号令",
+        "skillId": "SK0091",
+        "skillRank": "銀",
+        "skillCategory": "パス"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "正確無比なキック",
+        "traitId": "TR0172",
+        "traitRank": "金",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "絶え間ないボールタッチ",
+        "traitId": "TR0110",
+        "traitRank": "銀",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "アジャイルターゲット",
+        "traitId": "TR0004",
+        "traitRank": "銅",
+        "traitDescription": "途中出場"
+      }
+    ]
+  },
+  {
+    "player_id": "P0614",
+    "playerId": "P0614",
+    "name": "佐野海舟〔2026 Ver.2〕",
+    "overall": 7486,
+    "maxUpgrade": 15988,
+    "policy": "ポゼッション",
+    "playStyle": "ハードマーカー",
+    "playStyleLv": 3,
+    "mainPosition": "DM",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "反撃の旗手",
+    "mainTrait": "無尽蔵のエンジン",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "DM"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 925,
+        "kickPower": 934,
+        "composure": 914
+      },
+      "PAS": {
+        "shortPass": 1005,
+        "longPass": 988,
+        "kickAccuracy": 963
+      },
+      "DRB": {
+        "breakthrough": 981,
+        "ballKeeping": 988,
+        "ballTouch": 973
+      },
+      "DEF": {
+        "tackleSaving": 1078,
+        "passCutReaction": 1089,
+        "markOneOnOne": 1071
+      },
+      "PHY": {
+        "jump": 995,
+        "contact": 1022,
+        "stamina": 1079
+      },
+      "SPD": {
+        "speed": 981,
+        "agility": 980
+      }
+    },
+    "tendencies": {
+      "attack": 0,
+      "defense": 0,
+      "dribble": 0,
+      "shoot": 0,
+      "longShoot": 0,
+      "shortPass": 1,
+      "longPass": 0,
+      "throughPass": 0,
+      "cutIn": 0,
+      "keep": 0,
+      "delay": 0,
+      "forwardRun": -1,
+      "feint": 0,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "反撃の旗手",
+        "skillId": "SK0092",
+        "skillRank": "金",
+        "skillCategory": "タックル"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "無尽蔵のエンジン",
+        "traitId": "TR0201",
+        "traitRank": "金",
+        "traitDescription": "なし"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "インターセプター",
+        "traitId": "TR0007",
+        "traitRank": "銀",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "ピッチの掃除屋",
+        "traitId": "TR0038",
+        "traitRank": "銀",
+        "traitDescription": "好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0615",
+    "playerId": "P0615",
+    "name": "鈴木淳之介〔2026〕",
+    "overall": 7001,
+    "maxUpgrade": 15768,
+    "policy": "ポゼッション",
+    "playStyle": "守備的FB",
+    "playStyleLv": 2,
+    "mainPosition": "LB",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "奪還",
+    "mainTrait": "ワイパーディフェンス",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "LB",
+      "CB"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 880,
+        "kickPower": 895,
+        "composure": 903
+      },
+      "PAS": {
+        "shortPass": 972,
+        "longPass": 958,
+        "kickAccuracy": 921
+      },
+      "DRB": {
+        "breakthrough": 975,
+        "ballKeeping": 972,
+        "ballTouch": 984
+      },
+      "DEF": {
+        "tackleSaving": 1043,
+        "passCutReaction": 1063,
+        "markOneOnOne": 1034
+      },
+      "PHY": {
+        "jump": 976,
+        "contact": 980,
+        "stamina": 1077
+      },
+      "SPD": {
+        "speed": 1043,
+        "agility": 1045
+      }
+    },
+    "tendencies": {
+      "attack": -1,
+      "defense": 1,
+      "dribble": -1,
+      "shoot": -1,
+      "longShoot": -1,
+      "shortPass": 0,
+      "longPass": 0,
+      "throughPass": -1,
+      "cutIn": -1,
+      "keep": -1,
+      "delay": 0,
+      "forwardRun": -1,
+      "feint": -1,
+      "press": 1
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "奪還",
+        "skillId": "SK0050",
+        "skillRank": "銀",
+        "skillCategory": "タックル"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "ワイパーディフェンス",
+        "traitId": "TR0202",
+        "traitRank": "金",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "アジャイルクラッシャー",
+        "traitId": "TR0002",
+        "traitRank": "銀",
+        "traitDescription": "絶好調"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "ストロングマーカー",
+        "traitId": "TR0019",
+        "traitRank": "銅",
+        "traitDescription": "好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0616",
+    "playerId": "P0616",
+    "name": "中野就斗〔2026〕",
+    "overall": 6851,
+    "maxUpgrade": 15355,
+    "policy": "ポゼッション",
+    "playStyle": "ウィングバック",
+    "playStyleLv": 2,
+    "mainPosition": "RB",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "遮断のアクション",
+    "mainTrait": "駆け引きの美学",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "RB",
+      "CB"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 854,
+        "kickPower": 862,
+        "composure": 854
+      },
+      "PAS": {
+        "shortPass": 1009,
+        "longPass": 1051,
+        "kickAccuracy": 1078
+      },
+      "DRB": {
+        "breakthrough": 956,
+        "ballKeeping": 929,
+        "ballTouch": 947
+      },
+      "DEF": {
+        "tackleSaving": 971,
+        "passCutReaction": 973,
+        "markOneOnOne": 1047
+      },
+      "PHY": {
+        "jump": 942,
+        "contact": 971,
+        "stamina": 1042
+      },
+      "SPD": {
+        "speed": 997,
+        "agility": 951
+      }
+    },
+    "tendencies": {
+      "attack": 1,
+      "defense": 1,
+      "dribble": 0,
+      "shoot": 0,
+      "longShoot": 0,
+      "shortPass": 1,
+      "longPass": 1,
+      "throughPass": 1,
+      "cutIn": -2,
+      "keep": -1,
+      "delay": 0,
+      "forwardRun": 1,
+      "feint": 0,
+      "press": 0
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "遮断のアクション",
+        "skillId": "SK0040",
+        "skillRank": "銀",
+        "skillCategory": "パスカット"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "駆け引きの美学",
+        "traitId": "TR0070",
+        "traitRank": "銀",
+        "traitDescription": "絶好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "走り切るロングパサー",
+        "traitId": "TR0116",
+        "traitRank": "銀",
+        "traitDescription": "途中出場"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "精緻なパサー",
+        "traitId": "TR0107",
+        "traitRank": "銅",
+        "traitDescription": "絶好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0617",
+    "playerId": "P0617",
+    "name": "伊藤洋輝〔2026 Ver.2〕",
+    "overall": 7115,
+    "maxUpgrade": 15915,
+    "policy": "ポゼッション",
+    "playStyle": "組立CB",
+    "playStyleLv": 2,
+    "mainPosition": "CB",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "指令のロングフィード",
+    "mainTrait": "パワークラッシャー",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "CB"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 796,
+        "kickPower": 814,
+        "composure": 826
+      },
+      "PAS": {
+        "shortPass": 1045,
+        "longPass": 1038,
+        "kickAccuracy": 972
+      },
+      "DRB": {
+        "breakthrough": 948,
+        "ballKeeping": 956,
+        "ballTouch": 966
+      },
+      "DEF": {
+        "tackleSaving": 1034,
+        "passCutReaction": 1081,
+        "markOneOnOne": 1079
+      },
+      "PHY": {
+        "jump": 1042,
+        "contact": 1055,
+        "stamina": 969
+      },
+      "SPD": {
+        "speed": 946,
+        "agility": 928
+      }
+    },
+    "tendencies": {
+      "attack": -1,
+      "defense": 1,
+      "dribble": -1,
+      "shoot": -1,
+      "longShoot": -1,
+      "shortPass": 0,
+      "longPass": 0,
+      "throughPass": -1,
+      "cutIn": -1,
+      "keep": -1,
+      "delay": 0,
+      "forwardRun": -1,
+      "feint": -1,
+      "press": 1
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "指令のロングフィード",
+        "skillId": "SK0038",
+        "skillRank": "銀",
+        "skillCategory": "ロングパス"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "パワークラッシャー",
+        "traitId": "TR0032",
+        "traitRank": "金",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "エアバトラー",
+        "traitId": "TR0008",
+        "traitRank": "銀",
+        "traitDescription": "絶好調"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "長短のキック",
+        "traitId": "TR0124",
+        "traitRank": "銅",
+        "traitDescription": "好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0618",
+    "playerId": "P0618",
+    "name": "瀬古歩夢〔2026〕",
+    "overall": 7224,
+    "maxUpgrade": 16023,
+    "policy": "ポゼッション",
+    "playStyle": "組立CB",
+    "playStyleLv": 2,
+    "mainPosition": "CB",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "鉄壁の号令",
+    "mainTrait": "強襲",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "CB"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 838,
+        "kickPower": 838,
+        "composure": 813
+      },
+      "PAS": {
+        "shortPass": 989,
+        "longPass": 1035,
+        "kickAccuracy": 959
+      },
+      "DRB": {
+        "breakthrough": 914,
+        "ballKeeping": 930,
+        "ballTouch": 963
+      },
+      "DEF": {
+        "tackleSaving": 1088,
+        "passCutReaction": 1050,
+        "markOneOnOne": 1086
+      },
+      "PHY": {
+        "jump": 1064,
+        "contact": 1121,
+        "stamina": 989
+      },
+      "SPD": {
+        "speed": 942,
+        "agility": 984
+      }
+    },
+    "tendencies": {
+      "attack": -1,
+      "defense": 1,
+      "dribble": -1,
+      "shoot": -1,
+      "longShoot": -1,
+      "shortPass": 0,
+      "longPass": 0,
+      "throughPass": -1,
+      "cutIn": -1,
+      "keep": -1,
+      "delay": 0,
+      "forwardRun": -1,
+      "feint": -1,
+      "press": 1
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "鉄壁の号令",
+        "skillId": "SK0093",
+        "skillRank": "金",
+        "skillCategory": "コンタクト"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "強襲",
+        "traitId": "TR0192",
+        "traitRank": "金",
+        "traitDescription": "絶好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "上空の寸断者",
+        "traitId": "TR0101",
+        "traitRank": "銀",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "競り合うロングパサー",
+        "traitId": "TR0064",
+        "traitRank": "銅",
+        "traitDescription": "好調"
+      }
+    ]
+  },
+  {
+    "player_id": "P0619",
+    "playerId": "P0619",
+    "name": "鈴木彩艶〔2026 Ver.2〕",
+    "overall": 7394,
+    "maxUpgrade": 16271,
+    "policy": "ポゼッション",
+    "playStyle": "スイーパーGK",
+    "playStyleLv": 3,
+    "mainPosition": "GK",
+    "acquisitionMethod": "ガチャ",
+    "acquisitionPlace": "日本代表SP選手スカウト（第3弾）",
+    "availablePeriod": "2027年2月3日まで",
+    "mainSkill": "難攻不落",
+    "mainTrait": "窮地からの反攻",
+    "category": "SP選手",
+    "nationality": "日本",
+    "growthType": "超早熟",
+    "implementedDate": "2026-12-28",
+    "rarity": "★3",
+    "available": true,
+    "suitablePositions": [
+      "GK"
+    ],
+    "stats": {
+      "SHO": {
+        "finishing": 733,
+        "kickPower": 835,
+        "composure": 780
+      },
+      "PAS": {
+        "shortPass": 1066,
+        "longPass": 1094,
+        "kickAccuracy": 1074
+      },
+      "DRB": {
+        "breakthrough": 846,
+        "ballKeeping": 842,
+        "ballTouch": 874
+      },
+      "DEF": {
+        "tackleSaving": 1074,
+        "passCutReaction": 1099,
+        "markOneOnOne": 1090
+      },
+      "PHY": {
+        "jump": 999,
+        "contact": 1067,
+        "stamina": 938
+      },
+      "SPD": {
+        "speed": 956,
+        "agility": 994
+      }
+    },
+    "tendencies": {
+      "attack": -1,
+      "defense": 1,
+      "dribble": -2,
+      "shoot": -1,
+      "longShoot": -1,
+      "shortPass": -1,
+      "longPass": 1,
+      "throughPass": -1,
+      "cutIn": -1,
+      "keep": -1,
+      "delay": -1,
+      "forwardRun": -1,
+      "feint": -1,
+      "press": -1
+    },
+    "skills": [
+      {
+        "skillNo": 1,
+        "skillName": "難攻不落",
+        "skillId": "SK0075",
+        "skillRank": "金",
+        "skillCategory": "セービング"
+      },
+      {
+        "skillNo": 2,
+        "skillName": "ガーディアンフィード",
+        "skillId": "SK0094",
+        "skillRank": "銀",
+        "skillCategory": "ロングパス"
+      }
+    ],
+    "traits": [
+      {
+        "traitNo": 1,
+        "traitName": "窮地からの反攻",
+        "traitId": "TR0203",
+        "traitRank": "金",
+        "traitDescription": "好調"
+      },
+      {
+        "traitNo": 2,
+        "traitName": "守護のキッカー",
+        "traitId": "TR0204",
+        "traitRank": "銀",
+        "traitDescription": "絶好調"
+      },
+      {
+        "traitNo": 3,
+        "traitName": "強靭なパサー",
+        "traitId": "TR0067",
+        "traitRank": "銀",
+        "traitDescription": "絶好調"
+      }
+    ]
   }
 ]
